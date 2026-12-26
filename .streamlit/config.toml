@@ -1,0 +1,21 @@
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+headingFont = "serif"
+baseFontSize = 16
+headingFontSizes = ["40px", "27px", "21px", "16px", "14px", "12px"]
+metricValueFontSize = "1.85rem"
+baseRadius = "large"
+buttonRadius = "full"
+showWidgetBorder = true
+paddingTop = "2.5rem"
+paddingBottom = "3rem"
+primaryColor = "#006753"
+backgroundColor = "#FBFAF5"
+secondaryBackgroundColor = "#EAF1EB"
+textColor = "#163C31"
+linkColor = "#9E401C"
+borderColor = "#CDD9CF"
+dataframeHeaderBackgroundColor = "#EAF1EB"

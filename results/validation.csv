@@ -1,0 +1,3909 @@
+id,fold,label,model,predicted
+20,0,Unripe,Logistic,Unripe
+23,0,Unripe,Logistic,Overripe
+26,0,Unripe,Logistic,Unripe
+28,0,Unripe,Logistic,Unripe
+44,0,Unripe,Logistic,Unripe
+45,0,Unripe,Logistic,Unripe
+46,0,Unripe,Logistic,Unripe
+53,0,Unripe,Logistic,Unripe
+65,0,Unripe,Logistic,Unripe
+66,0,Unripe,Logistic,Unripe
+71,0,Unripe,Logistic,Unripe
+91,0,Unripe,Logistic,Unripe
+94,0,Unripe,Logistic,Unripe
+107,0,Unripe,Logistic,Unripe
+111,0,Unripe,Logistic,Unripe
+117,0,Unripe,Logistic,Ripe
+123,0,Unripe,Logistic,Overripe
+126,0,Unripe,Logistic,Unripe
+128,0,Unripe,Logistic,Unripe
+134,0,Unripe,Logistic,Unripe
+142,0,Unripe,Logistic,Ripe
+151,0,Unripe,Logistic,Ripe
+157,0,Unripe,Logistic,Unripe
+160,0,Unripe,Logistic,Ripe
+166,0,Unripe,Logistic,Unripe
+187,0,Unripe,Logistic,Unripe
+192,0,Unripe,Logistic,Unripe
+195,0,Unripe,Logistic,Unripe
+196,0,Unripe,Logistic,Unripe
+197,0,Unripe,Logistic,Ripe
+213,0,Unripe,Logistic,Unripe
+219,0,Unripe,Logistic,Overripe
+223,0,Unripe,Logistic,Unripe
+225,0,Unripe,Logistic,Unripe
+226,0,Unripe,Logistic,Unripe
+229,0,Unripe,Logistic,Unripe
+232,0,Unripe,Logistic,Unripe
+233,0,Unripe,Logistic,Ripe
+236,0,Unripe,Logistic,Ripe
+238,0,Unripe,Logistic,Unripe
+239,0,Unripe,Logistic,Ripe
+244,0,Unripe,Logistic,Unripe
+248,0,Unripe,Logistic,Unripe
+250,0,Unripe,Logistic,Ripe
+254,0,Unripe,Logistic,Unripe
+255,0,Unripe,Logistic,Unripe
+267,0,Unripe,Logistic,Ripe
+271,0,Unripe,Logistic,Unripe
+275,0,Unripe,Logistic,Unripe
+282,0,Unripe,Logistic,Unripe
+292,0,Unripe,Logistic,Unripe
+304,0,Unripe,Logistic,Unripe
+319,0,Unripe,Logistic,Unripe
+334,0,Unripe,Logistic,Unripe
+335,0,Unripe,Logistic,Unripe
+341,0,Ripe,Logistic,Ripe
+344,0,Ripe,Logistic,Overripe
+353,0,Ripe,Logistic,Ripe
+356,0,Ripe,Logistic,Overripe
+364,0,Ripe,Logistic,Unripe
+367,0,Ripe,Logistic,Ripe
+368,0,Ripe,Logistic,Ripe
+377,0,Ripe,Logistic,Ripe
+379,0,Ripe,Logistic,Ripe
+382,0,Ripe,Logistic,Ripe
+384,0,Ripe,Logistic,Overripe
+390,0,Ripe,Logistic,Ripe
+391,0,Ripe,Logistic,Ripe
+392,0,Ripe,Logistic,Ripe
+397,0,Ripe,Logistic,Ripe
+399,0,Ripe,Logistic,Ripe
+400,0,Ripe,Logistic,Ripe
+408,0,Ripe,Logistic,Ripe
+410,0,Ripe,Logistic,Unripe
+416,0,Ripe,Logistic,Ripe
+429,0,Ripe,Logistic,Ripe
+430,0,Ripe,Logistic,Ripe
+437,0,Ripe,Logistic,Ripe
+445,0,Ripe,Logistic,Ripe
+452,0,Ripe,Logistic,Overripe
+464,0,Ripe,Logistic,Overripe
+471,0,Ripe,Logistic,Ripe
+474,0,Ripe,Logistic,Unripe
+491,0,Ripe,Logistic,Ripe
+497,0,Ripe,Logistic,Ripe
+500,0,Ripe,Logistic,Ripe
+510,0,Ripe,Logistic,Ripe
+525,0,Ripe,Logistic,Ripe
+533,0,Ripe,Logistic,Ripe
+534,0,Ripe,Logistic,Ripe
+540,0,Ripe,Logistic,Overripe
+541,0,Ripe,Logistic,Ripe
+543,0,Ripe,Logistic,Ripe
+544,0,Ripe,Logistic,Ripe
+556,0,Ripe,Logistic,Ripe
+557,0,Ripe,Logistic,Ripe
+558,0,Ripe,Logistic,Ripe
+559,0,Ripe,Logistic,Ripe
+568,0,Ripe,Logistic,Ripe
+575,0,Ripe,Logistic,Ripe
+579,0,Ripe,Logistic,Ripe
+583,0,Ripe,Logistic,Ripe
+601,0,Ripe,Logistic,Ripe
+602,0,Ripe,Logistic,Overripe
+607,0,Ripe,Logistic,Overripe
+614,0,Ripe,Logistic,Unripe
+624,0,Ripe,Logistic,Ripe
+640,0,Ripe,Logistic,Overripe
+649,0,Ripe,Logistic,Ripe
+658,0,Ripe,Logistic,Ripe
+681,0,Ripe,Logistic,Ripe
+692,0,Ripe,Logistic,Ripe
+695,0,Ripe,Logistic,Ripe
+699,0,Ripe,Logistic,Ripe
+710,0,Ripe,Logistic,Ripe
+718,0,Ripe,Logistic,Ripe
+725,0,Ripe,Logistic,Overripe
+731,0,Ripe,Logistic,Overripe
+737,0,Ripe,Logistic,Ripe
+738,0,Ripe,Logistic,Ripe
+744,0,Ripe,Logistic,Ripe
+751,0,Ripe,Logistic,Ripe
+755,0,Ripe,Logistic,Overripe
+766,0,Ripe,Logistic,Overripe
+769,0,Ripe,Logistic,Ripe
+774,0,Ripe,Logistic,Ripe
+783,0,Overripe,Logistic,Ripe
+787,0,Overripe,Logistic,Overripe
+792,0,Overripe,Logistic,Overripe
+793,0,Overripe,Logistic,Overripe
+795,0,Overripe,Logistic,Ripe
+808,0,Overripe,Logistic,Ripe
+821,0,Overripe,Logistic,Unripe
+825,0,Overripe,Logistic,Overripe
+827,0,Overripe,Logistic,Overripe
+830,0,Overripe,Logistic,Overripe
+839,0,Overripe,Logistic,Unripe
+840,0,Overripe,Logistic,Overripe
+841,0,Overripe,Logistic,Overripe
+847,0,Overripe,Logistic,Overripe
+858,0,Overripe,Logistic,Overripe
+862,0,Overripe,Logistic,Overripe
+863,0,Overripe,Logistic,Overripe
+866,0,Overripe,Logistic,Overripe
+873,0,Overripe,Logistic,Overripe
+879,0,Overripe,Logistic,Overripe
+885,0,Overripe,Logistic,Overripe
+887,0,Overripe,Logistic,Overripe
+913,0,Overripe,Logistic,Overripe
+920,0,Overripe,Logistic,Ripe
+929,0,Overripe,Logistic,Overripe
+946,0,Overripe,Logistic,Ripe
+952,0,Overripe,Logistic,Ripe
+957,0,Overripe,Logistic,Overripe
+964,0,Overripe,Logistic,Unripe
+975,0,Overripe,Logistic,Overripe
+976,0,Overripe,Logistic,Overripe
+977,0,Overripe,Logistic,Ripe
+981,0,Overripe,Logistic,Overripe
+989,0,Overripe,Logistic,Unripe
+995,0,Overripe,Logistic,Overripe
+996,0,Overripe,Logistic,Overripe
+998,0,Overripe,Logistic,Ripe
+1000,0,Overripe,Logistic,Ripe
+1002,0,Overripe,Logistic,Overripe
+1004,0,Overripe,Logistic,Ripe
+1035,0,Overripe,Logistic,Ripe
+1036,0,Overripe,Logistic,Ripe
+1042,0,Overripe,Logistic,Overripe
+1051,0,Overripe,Logistic,Ripe
+1055,0,Overripe,Logistic,Ripe
+1071,0,Overripe,Logistic,Ripe
+1080,0,Overripe,Logistic,Overripe
+1081,0,Overripe,Logistic,Unripe
+1094,0,Overripe,Logistic,Overripe
+1108,0,Overripe,Logistic,Overripe
+1117,0,Overripe,Logistic,Ripe
+1124,0,Overripe,Logistic,Unripe
+1130,0,Overripe,Logistic,Overripe
+1135,0,Overripe,Logistic,Overripe
+1138,0,Overripe,Logistic,Overripe
+1146,0,Overripe,Logistic,Ripe
+1149,0,Overripe,Logistic,Ripe
+1160,0,Overripe,Logistic,Ripe
+1161,0,Overripe,Logistic,Overripe
+1163,0,Overripe,Logistic,Overripe
+1164,0,Overripe,Logistic,Overripe
+1165,0,Overripe,Logistic,Overripe
+1168,0,Overripe,Logistic,Overripe
+1176,0,Overripe,Logistic,Overripe
+1178,0,Overripe,Logistic,Overripe
+1183,0,Overripe,Logistic,Ripe
+1196,0,Overripe,Logistic,Ripe
+1202,0,Overripe,Logistic,Overripe
+1203,0,Overripe,Logistic,Overripe
+1214,0,Overripe,Logistic,Overripe
+20,0,Unripe,Colour logistic,Unripe
+23,0,Unripe,Colour logistic,Unripe
+26,0,Unripe,Colour logistic,Unripe
+28,0,Unripe,Colour logistic,Unripe
+44,0,Unripe,Colour logistic,Unripe
+45,0,Unripe,Colour logistic,Unripe
+46,0,Unripe,Colour logistic,Unripe
+53,0,Unripe,Colour logistic,Unripe
+65,0,Unripe,Colour logistic,Unripe
+66,0,Unripe,Colour logistic,Unripe
+71,0,Unripe,Colour logistic,Unripe
+91,0,Unripe,Colour logistic,Unripe
+94,0,Unripe,Colour logistic,Unripe
+107,0,Unripe,Colour logistic,Unripe
+111,0,Unripe,Colour logistic,Unripe
+117,0,Unripe,Colour logistic,Unripe
+123,0,Unripe,Colour logistic,Ripe
+126,0,Unripe,Colour logistic,Unripe
+128,0,Unripe,Colour logistic,Unripe
+134,0,Unripe,Colour logistic,Unripe
+142,0,Unripe,Colour logistic,Unripe
+151,0,Unripe,Colour logistic,Unripe
+157,0,Unripe,Colour logistic,Unripe
+160,0,Unripe,Colour logistic,Unripe
+166,0,Unripe,Colour logistic,Unripe
+187,0,Unripe,Colour logistic,Unripe
+192,0,Unripe,Colour logistic,Unripe
+195,0,Unripe,Colour logistic,Unripe
+196,0,Unripe,Colour logistic,Unripe
+197,0,Unripe,Colour logistic,Unripe
+213,0,Unripe,Colour logistic,Unripe
+219,0,Unripe,Colour logistic,Unripe
+223,0,Unripe,Colour logistic,Unripe
+225,0,Unripe,Colour logistic,Unripe
+226,0,Unripe,Colour logistic,Unripe
+229,0,Unripe,Colour logistic,Unripe
+232,0,Unripe,Colour logistic,Unripe
+233,0,Unripe,Colour logistic,Unripe
+236,0,Unripe,Colour logistic,Unripe
+238,0,Unripe,Colour logistic,Unripe
+239,0,Unripe,Colour logistic,Unripe
+244,0,Unripe,Colour logistic,Unripe
+248,0,Unripe,Colour logistic,Unripe
+250,0,Unripe,Colour logistic,Unripe
+254,0,Unripe,Colour logistic,Unripe
+255,0,Unripe,Colour logistic,Unripe
+267,0,Unripe,Colour logistic,Unripe
+271,0,Unripe,Colour logistic,Unripe
+275,0,Unripe,Colour logistic,Unripe
+282,0,Unripe,Colour logistic,Unripe
+292,0,Unripe,Colour logistic,Unripe
+304,0,Unripe,Colour logistic,Unripe
+319,0,Unripe,Colour logistic,Unripe
+334,0,Unripe,Colour logistic,Unripe
+335,0,Unripe,Colour logistic,Unripe
+341,0,Ripe,Colour logistic,Ripe
+344,0,Ripe,Colour logistic,Ripe
+353,0,Ripe,Colour logistic,Ripe
+356,0,Ripe,Colour logistic,Overripe
+364,0,Ripe,Colour logistic,Unripe
+367,0,Ripe,Colour logistic,Ripe
+368,0,Ripe,Colour logistic,Ripe
+377,0,Ripe,Colour logistic,Ripe
+379,0,Ripe,Colour logistic,Ripe
+382,0,Ripe,Colour logistic,Ripe
+384,0,Ripe,Colour logistic,Unripe
+390,0,Ripe,Colour logistic,Ripe
+391,0,Ripe,Colour logistic,Ripe
+392,0,Ripe,Colour logistic,Ripe
+397,0,Ripe,Colour logistic,Ripe
+399,0,Ripe,Colour logistic,Ripe
+400,0,Ripe,Colour logistic,Ripe
+408,0,Ripe,Colour logistic,Ripe
+410,0,Ripe,Colour logistic,Ripe
+416,0,Ripe,Colour logistic,Ripe
+429,0,Ripe,Colour logistic,Ripe
+430,0,Ripe,Colour logistic,Ripe
+437,0,Ripe,Colour logistic,Ripe
+445,0,Ripe,Colour logistic,Ripe
+452,0,Ripe,Colour logistic,Ripe
+464,0,Ripe,Colour logistic,Ripe
+471,0,Ripe,Colour logistic,Ripe
+474,0,Ripe,Colour logistic,Ripe
+491,0,Ripe,Colour logistic,Ripe
+497,0,Ripe,Colour logistic,Ripe
+500,0,Ripe,Colour logistic,Ripe
+510,0,Ripe,Colour logistic,Ripe
+525,0,Ripe,Colour logistic,Ripe
+533,0,Ripe,Colour logistic,Ripe
+534,0,Ripe,Colour logistic,Ripe
+540,0,Ripe,Colour logistic,Ripe
+541,0,Ripe,Colour logistic,Ripe
+543,0,Ripe,Colour logistic,Ripe
+544,0,Ripe,Colour logistic,Ripe
+556,0,Ripe,Colour logistic,Ripe
+557,0,Ripe,Colour logistic,Ripe
+558,0,Ripe,Colour logistic,Ripe
+559,0,Ripe,Colour logistic,Ripe
+568,0,Ripe,Colour logistic,Ripe
+575,0,Ripe,Colour logistic,Ripe
+579,0,Ripe,Colour logistic,Ripe
+583,0,Ripe,Colour logistic,Ripe
+601,0,Ripe,Colour logistic,Overripe
+602,0,Ripe,Colour logistic,Ripe
+607,0,Ripe,Colour logistic,Overripe
+614,0,Ripe,Colour logistic,Ripe
+624,0,Ripe,Colour logistic,Ripe
+640,0,Ripe,Colour logistic,Ripe
+649,0,Ripe,Colour logistic,Ripe
+658,0,Ripe,Colour logistic,Ripe
+681,0,Ripe,Colour logistic,Ripe
+692,0,Ripe,Colour logistic,Ripe
+695,0,Ripe,Colour logistic,Ripe
+699,0,Ripe,Colour logistic,Ripe
+710,0,Ripe,Colour logistic,Ripe
+718,0,Ripe,Colour logistic,Ripe
+725,0,Ripe,Colour logistic,Ripe
+731,0,Ripe,Colour logistic,Ripe
+737,0,Ripe,Colour logistic,Ripe
+738,0,Ripe,Colour logistic,Ripe
+744,0,Ripe,Colour logistic,Ripe
+751,0,Ripe,Colour logistic,Ripe
+755,0,Ripe,Colour logistic,Ripe
+766,0,Ripe,Colour logistic,Overripe
+769,0,Ripe,Colour logistic,Overripe
+774,0,Ripe,Colour logistic,Ripe
+783,0,Overripe,Colour logistic,Overripe
+787,0,Overripe,Colour logistic,Overripe
+792,0,Overripe,Colour logistic,Overripe
+793,0,Overripe,Colour logistic,Overripe
+795,0,Overripe,Colour logistic,Overripe
+808,0,Overripe,Colour logistic,Overripe
+821,0,Overripe,Colour logistic,Overripe
+825,0,Overripe,Colour logistic,Overripe
+827,0,Overripe,Colour logistic,Ripe
+830,0,Overripe,Colour logistic,Overripe
+839,0,Overripe,Colour logistic,Overripe
+840,0,Overripe,Colour logistic,Overripe
+841,0,Overripe,Colour logistic,Overripe
+847,0,Overripe,Colour logistic,Overripe
+858,0,Overripe,Colour logistic,Overripe
+862,0,Overripe,Colour logistic,Overripe
+863,0,Overripe,Colour logistic,Overripe
+866,0,Overripe,Colour logistic,Overripe
+873,0,Overripe,Colour logistic,Overripe
+879,0,Overripe,Colour logistic,Overripe
+885,0,Overripe,Colour logistic,Ripe
+887,0,Overripe,Colour logistic,Overripe
+913,0,Overripe,Colour logistic,Overripe
+920,0,Overripe,Colour logistic,Overripe
+929,0,Overripe,Colour logistic,Overripe
+946,0,Overripe,Colour logistic,Ripe
+952,0,Overripe,Colour logistic,Overripe
+957,0,Overripe,Colour logistic,Overripe
+964,0,Overripe,Colour logistic,Ripe
+975,0,Overripe,Colour logistic,Overripe
+976,0,Overripe,Colour logistic,Overripe
+977,0,Overripe,Colour logistic,Overripe
+981,0,Overripe,Colour logistic,Overripe
+989,0,Overripe,Colour logistic,Ripe
+995,0,Overripe,Colour logistic,Overripe
+996,0,Overripe,Colour logistic,Ripe
+998,0,Overripe,Colour logistic,Overripe
+1000,0,Overripe,Colour logistic,Ripe
+1002,0,Overripe,Colour logistic,Overripe
+1004,0,Overripe,Colour logistic,Overripe
+1035,0,Overripe,Colour logistic,Overripe
+1036,0,Overripe,Colour logistic,Overripe
+1042,0,Overripe,Colour logistic,Overripe
+1051,0,Overripe,Colour logistic,Overripe
+1055,0,Overripe,Colour logistic,Overripe
+1071,0,Overripe,Colour logistic,Ripe
+1080,0,Overripe,Colour logistic,Overripe
+1081,0,Overripe,Colour logistic,Overripe
+1094,0,Overripe,Colour logistic,Overripe
+1108,0,Overripe,Colour logistic,Overripe
+1117,0,Overripe,Colour logistic,Overripe
+1124,0,Overripe,Colour logistic,Overripe
+1130,0,Overripe,Colour logistic,Overripe
+1135,0,Overripe,Colour logistic,Overripe
+1138,0,Overripe,Colour logistic,Overripe
+1146,0,Overripe,Colour logistic,Overripe
+1149,0,Overripe,Colour logistic,Overripe
+1160,0,Overripe,Colour logistic,Overripe
+1161,0,Overripe,Colour logistic,Overripe
+1163,0,Overripe,Colour logistic,Overripe
+1164,0,Overripe,Colour logistic,Overripe
+1165,0,Overripe,Colour logistic,Overripe
+1168,0,Overripe,Colour logistic,Overripe
+1176,0,Overripe,Colour logistic,Overripe
+1178,0,Overripe,Colour logistic,Overripe
+1183,0,Overripe,Colour logistic,Overripe
+1196,0,Overripe,Colour logistic,Overripe
+1202,0,Overripe,Colour logistic,Overripe
+1203,0,Overripe,Colour logistic,Overripe
+1214,0,Overripe,Colour logistic,Overripe
+20,0,Unripe,Initial dense,Unripe
+23,0,Unripe,Initial dense,Unripe
+26,0,Unripe,Initial dense,Unripe
+28,0,Unripe,Initial dense,Unripe
+44,0,Unripe,Initial dense,Unripe
+45,0,Unripe,Initial dense,Unripe
+46,0,Unripe,Initial dense,Unripe
+53,0,Unripe,Initial dense,Unripe
+65,0,Unripe,Initial dense,Unripe
+66,0,Unripe,Initial dense,Unripe
+71,0,Unripe,Initial dense,Unripe
+91,0,Unripe,Initial dense,Unripe
+94,0,Unripe,Initial dense,Unripe
+107,0,Unripe,Initial dense,Unripe
+111,0,Unripe,Initial dense,Overripe
+117,0,Unripe,Initial dense,Ripe
+123,0,Unripe,Initial dense,Unripe
+126,0,Unripe,Initial dense,Unripe
+128,0,Unripe,Initial dense,Unripe
+134,0,Unripe,Initial dense,Unripe
+142,0,Unripe,Initial dense,Ripe
+151,0,Unripe,Initial dense,Unripe
+157,0,Unripe,Initial dense,Unripe
+160,0,Unripe,Initial dense,Unripe
+166,0,Unripe,Initial dense,Unripe
+187,0,Unripe,Initial dense,Unripe
+192,0,Unripe,Initial dense,Unripe
+195,0,Unripe,Initial dense,Unripe
+196,0,Unripe,Initial dense,Unripe
+197,0,Unripe,Initial dense,Unripe
+213,0,Unripe,Initial dense,Unripe
+219,0,Unripe,Initial dense,Unripe
+223,0,Unripe,Initial dense,Unripe
+225,0,Unripe,Initial dense,Unripe
+226,0,Unripe,Initial dense,Unripe
+229,0,Unripe,Initial dense,Unripe
+232,0,Unripe,Initial dense,Unripe
+233,0,Unripe,Initial dense,Unripe
+236,0,Unripe,Initial dense,Unripe
+238,0,Unripe,Initial dense,Unripe
+239,0,Unripe,Initial dense,Unripe
+244,0,Unripe,Initial dense,Unripe
+248,0,Unripe,Initial dense,Unripe
+250,0,Unripe,Initial dense,Unripe
+254,0,Unripe,Initial dense,Unripe
+255,0,Unripe,Initial dense,Unripe
+267,0,Unripe,Initial dense,Unripe
+271,0,Unripe,Initial dense,Unripe
+275,0,Unripe,Initial dense,Unripe
+282,0,Unripe,Initial dense,Unripe
+292,0,Unripe,Initial dense,Ripe
+304,0,Unripe,Initial dense,Unripe
+319,0,Unripe,Initial dense,Unripe
+334,0,Unripe,Initial dense,Unripe
+335,0,Unripe,Initial dense,Unripe
+341,0,Ripe,Initial dense,Ripe
+344,0,Ripe,Initial dense,Overripe
+353,0,Ripe,Initial dense,Ripe
+356,0,Ripe,Initial dense,Overripe
+364,0,Ripe,Initial dense,Ripe
+367,0,Ripe,Initial dense,Ripe
+368,0,Ripe,Initial dense,Ripe
+377,0,Ripe,Initial dense,Ripe
+379,0,Ripe,Initial dense,Ripe
+382,0,Ripe,Initial dense,Ripe
+384,0,Ripe,Initial dense,Ripe
+390,0,Ripe,Initial dense,Ripe
+391,0,Ripe,Initial dense,Ripe
+392,0,Ripe,Initial dense,Overripe
+397,0,Ripe,Initial dense,Ripe
+399,0,Ripe,Initial dense,Ripe
+400,0,Ripe,Initial dense,Ripe
+408,0,Ripe,Initial dense,Ripe
+410,0,Ripe,Initial dense,Ripe
+416,0,Ripe,Initial dense,Ripe
+429,0,Ripe,Initial dense,Ripe
+430,0,Ripe,Initial dense,Ripe
+437,0,Ripe,Initial dense,Unripe
+445,0,Ripe,Initial dense,Overripe
+452,0,Ripe,Initial dense,Ripe
+464,0,Ripe,Initial dense,Ripe
+471,0,Ripe,Initial dense,Ripe
+474,0,Ripe,Initial dense,Unripe
+491,0,Ripe,Initial dense,Ripe
+497,0,Ripe,Initial dense,Ripe
+500,0,Ripe,Initial dense,Ripe
+510,0,Ripe,Initial dense,Overripe
+525,0,Ripe,Initial dense,Ripe
+533,0,Ripe,Initial dense,Ripe
+534,0,Ripe,Initial dense,Ripe
+540,0,Ripe,Initial dense,Ripe
+541,0,Ripe,Initial dense,Ripe
+543,0,Ripe,Initial dense,Ripe
+544,0,Ripe,Initial dense,Ripe
+556,0,Ripe,Initial dense,Ripe
+557,0,Ripe,Initial dense,Ripe
+558,0,Ripe,Initial dense,Ripe
+559,0,Ripe,Initial dense,Ripe
+568,0,Ripe,Initial dense,Ripe
+575,0,Ripe,Initial dense,Ripe
+579,0,Ripe,Initial dense,Ripe
+583,0,Ripe,Initial dense,Ripe
+601,0,Ripe,Initial dense,Ripe
+602,0,Ripe,Initial dense,Unripe
+607,0,Ripe,Initial dense,Overripe
+614,0,Ripe,Initial dense,Unripe
+624,0,Ripe,Initial dense,Ripe
+640,0,Ripe,Initial dense,Overripe
+649,0,Ripe,Initial dense,Ripe
+658,0,Ripe,Initial dense,Ripe
+681,0,Ripe,Initial dense,Ripe
+692,0,Ripe,Initial dense,Ripe
+695,0,Ripe,Initial dense,Ripe
+699,0,Ripe,Initial dense,Ripe
+710,0,Ripe,Initial dense,Ripe
+718,0,Ripe,Initial dense,Overripe
+725,0,Ripe,Initial dense,Overripe
+731,0,Ripe,Initial dense,Ripe
+737,0,Ripe,Initial dense,Ripe
+738,0,Ripe,Initial dense,Ripe
+744,0,Ripe,Initial dense,Ripe
+751,0,Ripe,Initial dense,Ripe
+755,0,Ripe,Initial dense,Overripe
+766,0,Ripe,Initial dense,Ripe
+769,0,Ripe,Initial dense,Ripe
+774,0,Ripe,Initial dense,Ripe
+783,0,Overripe,Initial dense,Ripe
+787,0,Overripe,Initial dense,Overripe
+792,0,Overripe,Initial dense,Overripe
+793,0,Overripe,Initial dense,Overripe
+795,0,Overripe,Initial dense,Ripe
+808,0,Overripe,Initial dense,Unripe
+821,0,Overripe,Initial dense,Unripe
+825,0,Overripe,Initial dense,Overripe
+827,0,Overripe,Initial dense,Overripe
+830,0,Overripe,Initial dense,Overripe
+839,0,Overripe,Initial dense,Overripe
+840,0,Overripe,Initial dense,Overripe
+841,0,Overripe,Initial dense,Overripe
+847,0,Overripe,Initial dense,Overripe
+858,0,Overripe,Initial dense,Overripe
+862,0,Overripe,Initial dense,Overripe
+863,0,Overripe,Initial dense,Overripe
+866,0,Overripe,Initial dense,Overripe
+873,0,Overripe,Initial dense,Overripe
+879,0,Overripe,Initial dense,Overripe
+885,0,Overripe,Initial dense,Overripe
+887,0,Overripe,Initial dense,Overripe
+913,0,Overripe,Initial dense,Overripe
+920,0,Overripe,Initial dense,Overripe
+929,0,Overripe,Initial dense,Overripe
+946,0,Overripe,Initial dense,Overripe
+952,0,Overripe,Initial dense,Ripe
+957,0,Overripe,Initial dense,Overripe
+964,0,Overripe,Initial dense,Ripe
+975,0,Overripe,Initial dense,Overripe
+976,0,Overripe,Initial dense,Overripe
+977,0,Overripe,Initial dense,Overripe
+981,0,Overripe,Initial dense,Overripe
+989,0,Overripe,Initial dense,Unripe
+995,0,Overripe,Initial dense,Ripe
+996,0,Overripe,Initial dense,Ripe
+998,0,Overripe,Initial dense,Ripe
+1000,0,Overripe,Initial dense,Ripe
+1002,0,Overripe,Initial dense,Overripe
+1004,0,Overripe,Initial dense,Ripe
+1035,0,Overripe,Initial dense,Ripe
+1036,0,Overripe,Initial dense,Ripe
+1042,0,Overripe,Initial dense,Overripe
+1051,0,Overripe,Initial dense,Ripe
+1055,0,Overripe,Initial dense,Overripe
+1071,0,Overripe,Initial dense,Ripe
+1080,0,Overripe,Initial dense,Overripe
+1081,0,Overripe,Initial dense,Overripe
+1094,0,Overripe,Initial dense,Overripe
+1108,0,Overripe,Initial dense,Overripe
+1117,0,Overripe,Initial dense,Unripe
+1124,0,Overripe,Initial dense,Overripe
+1130,0,Overripe,Initial dense,Overripe
+1135,0,Overripe,Initial dense,Overripe
+1138,0,Overripe,Initial dense,Overripe
+1146,0,Overripe,Initial dense,Overripe
+1149,0,Overripe,Initial dense,Overripe
+1160,0,Overripe,Initial dense,Overripe
+1161,0,Overripe,Initial dense,Overripe
+1163,0,Overripe,Initial dense,Overripe
+1164,0,Overripe,Initial dense,Overripe
+1165,0,Overripe,Initial dense,Overripe
+1168,0,Overripe,Initial dense,Overripe
+1176,0,Overripe,Initial dense,Overripe
+1178,0,Overripe,Initial dense,Ripe
+1183,0,Overripe,Initial dense,Ripe
+1196,0,Overripe,Initial dense,Overripe
+1202,0,Overripe,Initial dense,Overripe
+1203,0,Overripe,Initial dense,Overripe
+1214,0,Overripe,Initial dense,Overripe
+20,0,Unripe,Tuned dense,Unripe
+23,0,Unripe,Tuned dense,Unripe
+26,0,Unripe,Tuned dense,Unripe
+28,0,Unripe,Tuned dense,Unripe
+44,0,Unripe,Tuned dense,Unripe
+45,0,Unripe,Tuned dense,Unripe
+46,0,Unripe,Tuned dense,Unripe
+53,0,Unripe,Tuned dense,Unripe
+65,0,Unripe,Tuned dense,Unripe
+66,0,Unripe,Tuned dense,Unripe
+71,0,Unripe,Tuned dense,Unripe
+91,0,Unripe,Tuned dense,Unripe
+94,0,Unripe,Tuned dense,Unripe
+107,0,Unripe,Tuned dense,Unripe
+111,0,Unripe,Tuned dense,Unripe
+117,0,Unripe,Tuned dense,Overripe
+123,0,Unripe,Tuned dense,Ripe
+126,0,Unripe,Tuned dense,Unripe
+128,0,Unripe,Tuned dense,Unripe
+134,0,Unripe,Tuned dense,Unripe
+142,0,Unripe,Tuned dense,Unripe
+151,0,Unripe,Tuned dense,Unripe
+157,0,Unripe,Tuned dense,Unripe
+160,0,Unripe,Tuned dense,Unripe
+166,0,Unripe,Tuned dense,Unripe
+187,0,Unripe,Tuned dense,Unripe
+192,0,Unripe,Tuned dense,Unripe
+195,0,Unripe,Tuned dense,Unripe
+196,0,Unripe,Tuned dense,Unripe
+197,0,Unripe,Tuned dense,Unripe
+213,0,Unripe,Tuned dense,Unripe
+219,0,Unripe,Tuned dense,Unripe
+223,0,Unripe,Tuned dense,Unripe
+225,0,Unripe,Tuned dense,Unripe
+226,0,Unripe,Tuned dense,Unripe
+229,0,Unripe,Tuned dense,Unripe
+232,0,Unripe,Tuned dense,Unripe
+233,0,Unripe,Tuned dense,Unripe
+236,0,Unripe,Tuned dense,Unripe
+238,0,Unripe,Tuned dense,Unripe
+239,0,Unripe,Tuned dense,Unripe
+244,0,Unripe,Tuned dense,Unripe
+248,0,Unripe,Tuned dense,Unripe
+250,0,Unripe,Tuned dense,Unripe
+254,0,Unripe,Tuned dense,Unripe
+255,0,Unripe,Tuned dense,Unripe
+267,0,Unripe,Tuned dense,Unripe
+271,0,Unripe,Tuned dense,Unripe
+275,0,Unripe,Tuned dense,Unripe
+282,0,Unripe,Tuned dense,Unripe
+292,0,Unripe,Tuned dense,Unripe
+304,0,Unripe,Tuned dense,Unripe
+319,0,Unripe,Tuned dense,Unripe
+334,0,Unripe,Tuned dense,Unripe
+335,0,Unripe,Tuned dense,Unripe
+341,0,Ripe,Tuned dense,Ripe
+344,0,Ripe,Tuned dense,Ripe
+353,0,Ripe,Tuned dense,Ripe
+356,0,Ripe,Tuned dense,Ripe
+364,0,Ripe,Tuned dense,Unripe
+367,0,Ripe,Tuned dense,Ripe
+368,0,Ripe,Tuned dense,Ripe
+377,0,Ripe,Tuned dense,Ripe
+379,0,Ripe,Tuned dense,Ripe
+382,0,Ripe,Tuned dense,Ripe
+384,0,Ripe,Tuned dense,Unripe
+390,0,Ripe,Tuned dense,Ripe
+391,0,Ripe,Tuned dense,Ripe
+392,0,Ripe,Tuned dense,Ripe
+397,0,Ripe,Tuned dense,Ripe
+399,0,Ripe,Tuned dense,Ripe
+400,0,Ripe,Tuned dense,Ripe
+408,0,Ripe,Tuned dense,Ripe
+410,0,Ripe,Tuned dense,Ripe
+416,0,Ripe,Tuned dense,Ripe
+429,0,Ripe,Tuned dense,Ripe
+430,0,Ripe,Tuned dense,Ripe
+437,0,Ripe,Tuned dense,Ripe
+445,0,Ripe,Tuned dense,Ripe
+452,0,Ripe,Tuned dense,Ripe
+464,0,Ripe,Tuned dense,Ripe
+471,0,Ripe,Tuned dense,Ripe
+474,0,Ripe,Tuned dense,Ripe
+491,0,Ripe,Tuned dense,Ripe
+497,0,Ripe,Tuned dense,Ripe
+500,0,Ripe,Tuned dense,Ripe
+510,0,Ripe,Tuned dense,Overripe
+525,0,Ripe,Tuned dense,Ripe
+533,0,Ripe,Tuned dense,Ripe
+534,0,Ripe,Tuned dense,Ripe
+540,0,Ripe,Tuned dense,Ripe
+541,0,Ripe,Tuned dense,Ripe
+543,0,Ripe,Tuned dense,Ripe
+544,0,Ripe,Tuned dense,Ripe
+556,0,Ripe,Tuned dense,Ripe
+557,0,Ripe,Tuned dense,Ripe
+558,0,Ripe,Tuned dense,Ripe
+559,0,Ripe,Tuned dense,Ripe
+568,0,Ripe,Tuned dense,Ripe
+575,0,Ripe,Tuned dense,Ripe
+579,0,Ripe,Tuned dense,Ripe
+583,0,Ripe,Tuned dense,Ripe
+601,0,Ripe,Tuned dense,Overripe
+602,0,Ripe,Tuned dense,Unripe
+607,0,Ripe,Tuned dense,Ripe
+614,0,Ripe,Tuned dense,Ripe
+624,0,Ripe,Tuned dense,Ripe
+640,0,Ripe,Tuned dense,Ripe
+649,0,Ripe,Tuned dense,Ripe
+658,0,Ripe,Tuned dense,Ripe
+681,0,Ripe,Tuned dense,Ripe
+692,0,Ripe,Tuned dense,Ripe
+695,0,Ripe,Tuned dense,Ripe
+699,0,Ripe,Tuned dense,Ripe
+710,0,Ripe,Tuned dense,Ripe
+718,0,Ripe,Tuned dense,Ripe
+725,0,Ripe,Tuned dense,Ripe
+731,0,Ripe,Tuned dense,Ripe
+737,0,Ripe,Tuned dense,Ripe
+738,0,Ripe,Tuned dense,Ripe
+744,0,Ripe,Tuned dense,Ripe
+751,0,Ripe,Tuned dense,Ripe
+755,0,Ripe,Tuned dense,Overripe
+766,0,Ripe,Tuned dense,Ripe
+769,0,Ripe,Tuned dense,Ripe
+774,0,Ripe,Tuned dense,Ripe
+783,0,Overripe,Tuned dense,Overripe
+787,0,Overripe,Tuned dense,Overripe
+792,0,Overripe,Tuned dense,Overripe
+793,0,Overripe,Tuned dense,Overripe
+795,0,Overripe,Tuned dense,Overripe
+808,0,Overripe,Tuned dense,Overripe
+821,0,Overripe,Tuned dense,Overripe
+825,0,Overripe,Tuned dense,Overripe
+827,0,Overripe,Tuned dense,Overripe
+830,0,Overripe,Tuned dense,Overripe
+839,0,Overripe,Tuned dense,Overripe
+840,0,Overripe,Tuned dense,Overripe
+841,0,Overripe,Tuned dense,Overripe
+847,0,Overripe,Tuned dense,Overripe
+858,0,Overripe,Tuned dense,Overripe
+862,0,Overripe,Tuned dense,Overripe
+863,0,Overripe,Tuned dense,Overripe
+866,0,Overripe,Tuned dense,Overripe
+873,0,Overripe,Tuned dense,Overripe
+879,0,Overripe,Tuned dense,Overripe
+885,0,Overripe,Tuned dense,Overripe
+887,0,Overripe,Tuned dense,Overripe
+913,0,Overripe,Tuned dense,Overripe
+920,0,Overripe,Tuned dense,Overripe
+929,0,Overripe,Tuned dense,Overripe
+946,0,Overripe,Tuned dense,Overripe
+952,0,Overripe,Tuned dense,Overripe
+957,0,Overripe,Tuned dense,Overripe
+964,0,Overripe,Tuned dense,Ripe
+975,0,Overripe,Tuned dense,Overripe
+976,0,Overripe,Tuned dense,Overripe
+977,0,Overripe,Tuned dense,Overripe
+981,0,Overripe,Tuned dense,Overripe
+989,0,Overripe,Tuned dense,Overripe
+995,0,Overripe,Tuned dense,Overripe
+996,0,Overripe,Tuned dense,Ripe
+998,0,Overripe,Tuned dense,Overripe
+1000,0,Overripe,Tuned dense,Ripe
+1002,0,Overripe,Tuned dense,Overripe
+1004,0,Overripe,Tuned dense,Overripe
+1035,0,Overripe,Tuned dense,Overripe
+1036,0,Overripe,Tuned dense,Overripe
+1042,0,Overripe,Tuned dense,Overripe
+1051,0,Overripe,Tuned dense,Overripe
+1055,0,Overripe,Tuned dense,Overripe
+1071,0,Overripe,Tuned dense,Ripe
+1080,0,Overripe,Tuned dense,Overripe
+1081,0,Overripe,Tuned dense,Overripe
+1094,0,Overripe,Tuned dense,Overripe
+1108,0,Overripe,Tuned dense,Overripe
+1117,0,Overripe,Tuned dense,Overripe
+1124,0,Overripe,Tuned dense,Overripe
+1130,0,Overripe,Tuned dense,Overripe
+1135,0,Overripe,Tuned dense,Overripe
+1138,0,Overripe,Tuned dense,Overripe
+1146,0,Overripe,Tuned dense,Overripe
+1149,0,Overripe,Tuned dense,Overripe
+1160,0,Overripe,Tuned dense,Overripe
+1161,0,Overripe,Tuned dense,Overripe
+1163,0,Overripe,Tuned dense,Overripe
+1164,0,Overripe,Tuned dense,Overripe
+1165,0,Overripe,Tuned dense,Overripe
+1168,0,Overripe,Tuned dense,Overripe
+1176,0,Overripe,Tuned dense,Overripe
+1178,0,Overripe,Tuned dense,Overripe
+1183,0,Overripe,Tuned dense,Overripe
+1196,0,Overripe,Tuned dense,Overripe
+1202,0,Overripe,Tuned dense,Overripe
+1203,0,Overripe,Tuned dense,Overripe
+1214,0,Overripe,Tuned dense,Overripe
+4,1,Unripe,Logistic,Unripe
+9,1,Unripe,Logistic,Ripe
+27,1,Unripe,Logistic,Unripe
+29,1,Unripe,Logistic,Unripe
+30,1,Unripe,Logistic,Unripe
+38,1,Unripe,Logistic,Unripe
+39,1,Unripe,Logistic,Unripe
+40,1,Unripe,Logistic,Unripe
+48,1,Unripe,Logistic,Unripe
+54,1,Unripe,Logistic,Unripe
+64,1,Unripe,Logistic,Unripe
+67,1,Unripe,Logistic,Ripe
+80,1,Unripe,Logistic,Unripe
+87,1,Unripe,Logistic,Unripe
+92,1,Unripe,Logistic,Unripe
+103,1,Unripe,Logistic,Unripe
+108,1,Unripe,Logistic,Overripe
+121,1,Unripe,Logistic,Ripe
+122,1,Unripe,Logistic,Unripe
+127,1,Unripe,Logistic,Unripe
+131,1,Unripe,Logistic,Ripe
+136,1,Unripe,Logistic,Unripe
+137,1,Unripe,Logistic,Unripe
+152,1,Unripe,Logistic,Unripe
+173,1,Unripe,Logistic,Unripe
+174,1,Unripe,Logistic,Unripe
+185,1,Unripe,Logistic,Unripe
+191,1,Unripe,Logistic,Unripe
+193,1,Unripe,Logistic,Unripe
+199,1,Unripe,Logistic,Unripe
+206,1,Unripe,Logistic,Unripe
+211,1,Unripe,Logistic,Ripe
+234,1,Unripe,Logistic,Unripe
+235,1,Unripe,Logistic,Unripe
+237,1,Unripe,Logistic,Unripe
+241,1,Unripe,Logistic,Unripe
+253,1,Unripe,Logistic,Unripe
+256,1,Unripe,Logistic,Unripe
+259,1,Unripe,Logistic,Unripe
+265,1,Unripe,Logistic,Overripe
+270,1,Unripe,Logistic,Overripe
+272,1,Unripe,Logistic,Unripe
+281,1,Unripe,Logistic,Unripe
+289,1,Unripe,Logistic,Ripe
+291,1,Unripe,Logistic,Unripe
+293,1,Unripe,Logistic,Ripe
+295,1,Unripe,Logistic,Overripe
+296,1,Unripe,Logistic,Unripe
+307,1,Unripe,Logistic,Unripe
+310,1,Unripe,Logistic,Unripe
+316,1,Unripe,Logistic,Unripe
+317,1,Unripe,Logistic,Unripe
+321,1,Unripe,Logistic,Unripe
+323,1,Unripe,Logistic,Unripe
+329,1,Unripe,Logistic,Unripe
+347,1,Ripe,Logistic,Unripe
+348,1,Ripe,Logistic,Unripe
+349,1,Ripe,Logistic,Ripe
+350,1,Ripe,Logistic,Ripe
+351,1,Ripe,Logistic,Overripe
+366,1,Ripe,Logistic,Ripe
+370,1,Ripe,Logistic,Overripe
+375,1,Ripe,Logistic,Ripe
+378,1,Ripe,Logistic,Ripe
+385,1,Ripe,Logistic,Overripe
+398,1,Ripe,Logistic,Ripe
+402,1,Ripe,Logistic,Ripe
+411,1,Ripe,Logistic,Unripe
+443,1,Ripe,Logistic,Overripe
+446,1,Ripe,Logistic,Ripe
+449,1,Ripe,Logistic,Ripe
+456,1,Ripe,Logistic,Overripe
+469,1,Ripe,Logistic,Ripe
+476,1,Ripe,Logistic,Overripe
+486,1,Ripe,Logistic,Ripe
+488,1,Ripe,Logistic,Ripe
+499,1,Ripe,Logistic,Ripe
+502,1,Ripe,Logistic,Unripe
+503,1,Ripe,Logistic,Ripe
+511,1,Ripe,Logistic,Ripe
+522,1,Ripe,Logistic,Ripe
+529,1,Ripe,Logistic,Overripe
+532,1,Ripe,Logistic,Ripe
+536,1,Ripe,Logistic,Overripe
+561,1,Ripe,Logistic,Overripe
+569,1,Ripe,Logistic,Ripe
+570,1,Ripe,Logistic,Ripe
+571,1,Ripe,Logistic,Ripe
+581,1,Ripe,Logistic,Ripe
+582,1,Ripe,Logistic,Overripe
+584,1,Ripe,Logistic,Ripe
+586,1,Ripe,Logistic,Overripe
+588,1,Ripe,Logistic,Ripe
+592,1,Ripe,Logistic,Ripe
+593,1,Ripe,Logistic,Overripe
+600,1,Ripe,Logistic,Ripe
+616,1,Ripe,Logistic,Unripe
+620,1,Ripe,Logistic,Ripe
+622,1,Ripe,Logistic,Overripe
+626,1,Ripe,Logistic,Ripe
+634,1,Ripe,Logistic,Overripe
+635,1,Ripe,Logistic,Ripe
+639,1,Ripe,Logistic,Overripe
+654,1,Ripe,Logistic,Ripe
+661,1,Ripe,Logistic,Unripe
+664,1,Ripe,Logistic,Ripe
+666,1,Ripe,Logistic,Ripe
+670,1,Ripe,Logistic,Ripe
+674,1,Ripe,Logistic,Unripe
+682,1,Ripe,Logistic,Unripe
+685,1,Ripe,Logistic,Overripe
+691,1,Ripe,Logistic,Ripe
+706,1,Ripe,Logistic,Overripe
+707,1,Ripe,Logistic,Ripe
+721,1,Ripe,Logistic,Ripe
+722,1,Ripe,Logistic,Unripe
+727,1,Ripe,Logistic,Ripe
+728,1,Ripe,Logistic,Ripe
+735,1,Ripe,Logistic,Overripe
+736,1,Ripe,Logistic,Ripe
+740,1,Ripe,Logistic,Overripe
+753,1,Ripe,Logistic,Overripe
+754,1,Ripe,Logistic,Ripe
+757,1,Ripe,Logistic,Overripe
+773,1,Ripe,Logistic,Ripe
+781,1,Ripe,Logistic,Ripe
+782,1,Overripe,Logistic,Overripe
+794,1,Overripe,Logistic,Overripe
+799,1,Overripe,Logistic,Unripe
+806,1,Overripe,Logistic,Overripe
+814,1,Overripe,Logistic,Overripe
+823,1,Overripe,Logistic,Overripe
+826,1,Overripe,Logistic,Overripe
+829,1,Overripe,Logistic,Overripe
+831,1,Overripe,Logistic,Overripe
+832,1,Overripe,Logistic,Overripe
+837,1,Overripe,Logistic,Overripe
+842,1,Overripe,Logistic,Unripe
+848,1,Overripe,Logistic,Overripe
+853,1,Overripe,Logistic,Ripe
+867,1,Overripe,Logistic,Overripe
+874,1,Overripe,Logistic,Overripe
+876,1,Overripe,Logistic,Overripe
+893,1,Overripe,Logistic,Overripe
+894,1,Overripe,Logistic,Overripe
+895,1,Overripe,Logistic,Overripe
+901,1,Overripe,Logistic,Overripe
+902,1,Overripe,Logistic,Overripe
+908,1,Overripe,Logistic,Overripe
+914,1,Overripe,Logistic,Overripe
+916,1,Overripe,Logistic,Overripe
+919,1,Overripe,Logistic,Overripe
+923,1,Overripe,Logistic,Overripe
+925,1,Overripe,Logistic,Overripe
+927,1,Overripe,Logistic,Overripe
+937,1,Overripe,Logistic,Overripe
+939,1,Overripe,Logistic,Ripe
+943,1,Overripe,Logistic,Ripe
+963,1,Overripe,Logistic,Overripe
+968,1,Overripe,Logistic,Ripe
+980,1,Overripe,Logistic,Ripe
+992,1,Overripe,Logistic,Unripe
+1016,1,Overripe,Logistic,Ripe
+1017,1,Overripe,Logistic,Ripe
+1020,1,Overripe,Logistic,Overripe
+1021,1,Overripe,Logistic,Ripe
+1025,1,Overripe,Logistic,Unripe
+1030,1,Overripe,Logistic,Overripe
+1043,1,Overripe,Logistic,Overripe
+1047,1,Overripe,Logistic,Overripe
+1050,1,Overripe,Logistic,Ripe
+1058,1,Overripe,Logistic,Overripe
+1062,1,Overripe,Logistic,Overripe
+1072,1,Overripe,Logistic,Overripe
+1087,1,Overripe,Logistic,Ripe
+1092,1,Overripe,Logistic,Unripe
+1093,1,Overripe,Logistic,Overripe
+1097,1,Overripe,Logistic,Overripe
+1098,1,Overripe,Logistic,Overripe
+1102,1,Overripe,Logistic,Unripe
+1106,1,Overripe,Logistic,Overripe
+1111,1,Overripe,Logistic,Overripe
+1136,1,Overripe,Logistic,Overripe
+1141,1,Overripe,Logistic,Overripe
+1143,1,Overripe,Logistic,Overripe
+1148,1,Overripe,Logistic,Ripe
+1152,1,Overripe,Logistic,Overripe
+1154,1,Overripe,Logistic,Overripe
+1169,1,Overripe,Logistic,Overripe
+1170,1,Overripe,Logistic,Ripe
+1177,1,Overripe,Logistic,Overripe
+1185,1,Overripe,Logistic,Ripe
+1190,1,Overripe,Logistic,Overripe
+1207,1,Overripe,Logistic,Overripe
+1213,1,Overripe,Logistic,Unripe
+1219,1,Overripe,Logistic,Overripe
+4,1,Unripe,Colour logistic,Unripe
+9,1,Unripe,Colour logistic,Unripe
+27,1,Unripe,Colour logistic,Unripe
+29,1,Unripe,Colour logistic,Unripe
+30,1,Unripe,Colour logistic,Unripe
+38,1,Unripe,Colour logistic,Unripe
+39,1,Unripe,Colour logistic,Unripe
+40,1,Unripe,Colour logistic,Unripe
+48,1,Unripe,Colour logistic,Unripe
+54,1,Unripe,Colour logistic,Unripe
+64,1,Unripe,Colour logistic,Unripe
+67,1,Unripe,Colour logistic,Ripe
+80,1,Unripe,Colour logistic,Unripe
+87,1,Unripe,Colour logistic,Ripe
+92,1,Unripe,Colour logistic,Unripe
+103,1,Unripe,Colour logistic,Unripe
+108,1,Unripe,Colour logistic,Unripe
+121,1,Unripe,Colour logistic,Ripe
+122,1,Unripe,Colour logistic,Unripe
+127,1,Unripe,Colour logistic,Unripe
+131,1,Unripe,Colour logistic,Ripe
+136,1,Unripe,Colour logistic,Unripe
+137,1,Unripe,Colour logistic,Unripe
+152,1,Unripe,Colour logistic,Unripe
+173,1,Unripe,Colour logistic,Unripe
+174,1,Unripe,Colour logistic,Unripe
+185,1,Unripe,Colour logistic,Unripe
+191,1,Unripe,Colour logistic,Unripe
+193,1,Unripe,Colour logistic,Unripe
+199,1,Unripe,Colour logistic,Unripe
+206,1,Unripe,Colour logistic,Unripe
+211,1,Unripe,Colour logistic,Unripe
+234,1,Unripe,Colour logistic,Unripe
+235,1,Unripe,Colour logistic,Unripe
+237,1,Unripe,Colour logistic,Unripe
+241,1,Unripe,Colour logistic,Unripe
+253,1,Unripe,Colour logistic,Unripe
+256,1,Unripe,Colour logistic,Unripe
+259,1,Unripe,Colour logistic,Unripe
+265,1,Unripe,Colour logistic,Unripe
+270,1,Unripe,Colour logistic,Overripe
+272,1,Unripe,Colour logistic,Unripe
+281,1,Unripe,Colour logistic,Unripe
+289,1,Unripe,Colour logistic,Ripe
+291,1,Unripe,Colour logistic,Ripe
+293,1,Unripe,Colour logistic,Unripe
+295,1,Unripe,Colour logistic,Unripe
+296,1,Unripe,Colour logistic,Unripe
+307,1,Unripe,Colour logistic,Unripe
+310,1,Unripe,Colour logistic,Unripe
+316,1,Unripe,Colour logistic,Unripe
+317,1,Unripe,Colour logistic,Unripe
+321,1,Unripe,Colour logistic,Unripe
+323,1,Unripe,Colour logistic,Unripe
+329,1,Unripe,Colour logistic,Unripe
+347,1,Ripe,Colour logistic,Ripe
+348,1,Ripe,Colour logistic,Ripe
+349,1,Ripe,Colour logistic,Ripe
+350,1,Ripe,Colour logistic,Ripe
+351,1,Ripe,Colour logistic,Ripe
+366,1,Ripe,Colour logistic,Ripe
+370,1,Ripe,Colour logistic,Ripe
+375,1,Ripe,Colour logistic,Ripe
+378,1,Ripe,Colour logistic,Ripe
+385,1,Ripe,Colour logistic,Overripe
+398,1,Ripe,Colour logistic,Ripe
+402,1,Ripe,Colour logistic,Ripe
+411,1,Ripe,Colour logistic,Ripe
+443,1,Ripe,Colour logistic,Ripe
+446,1,Ripe,Colour logistic,Ripe
+449,1,Ripe,Colour logistic,Ripe
+456,1,Ripe,Colour logistic,Ripe
+469,1,Ripe,Colour logistic,Ripe
+476,1,Ripe,Colour logistic,Ripe
+486,1,Ripe,Colour logistic,Ripe
+488,1,Ripe,Colour logistic,Ripe
+499,1,Ripe,Colour logistic,Ripe
+502,1,Ripe,Colour logistic,Unripe
+503,1,Ripe,Colour logistic,Ripe
+511,1,Ripe,Colour logistic,Unripe
+522,1,Ripe,Colour logistic,Ripe
+529,1,Ripe,Colour logistic,Ripe
+532,1,Ripe,Colour logistic,Ripe
+536,1,Ripe,Colour logistic,Ripe
+561,1,Ripe,Colour logistic,Ripe
+569,1,Ripe,Colour logistic,Ripe
+570,1,Ripe,Colour logistic,Overripe
+571,1,Ripe,Colour logistic,Ripe
+581,1,Ripe,Colour logistic,Ripe
+582,1,Ripe,Colour logistic,Ripe
+584,1,Ripe,Colour logistic,Ripe
+586,1,Ripe,Colour logistic,Ripe
+588,1,Ripe,Colour logistic,Ripe
+592,1,Ripe,Colour logistic,Ripe
+593,1,Ripe,Colour logistic,Ripe
+600,1,Ripe,Colour logistic,Overripe
+616,1,Ripe,Colour logistic,Ripe
+620,1,Ripe,Colour logistic,Ripe
+622,1,Ripe,Colour logistic,Ripe
+626,1,Ripe,Colour logistic,Ripe
+634,1,Ripe,Colour logistic,Overripe
+635,1,Ripe,Colour logistic,Ripe
+639,1,Ripe,Colour logistic,Ripe
+654,1,Ripe,Colour logistic,Ripe
+661,1,Ripe,Colour logistic,Ripe
+664,1,Ripe,Colour logistic,Ripe
+666,1,Ripe,Colour logistic,Ripe
+670,1,Ripe,Colour logistic,Ripe
+674,1,Ripe,Colour logistic,Unripe
+682,1,Ripe,Colour logistic,Unripe
+685,1,Ripe,Colour logistic,Ripe
+691,1,Ripe,Colour logistic,Ripe
+706,1,Ripe,Colour logistic,Ripe
+707,1,Ripe,Colour logistic,Ripe
+721,1,Ripe,Colour logistic,Ripe
+722,1,Ripe,Colour logistic,Ripe
+727,1,Ripe,Colour logistic,Ripe
+728,1,Ripe,Colour logistic,Ripe
+735,1,Ripe,Colour logistic,Ripe
+736,1,Ripe,Colour logistic,Ripe
+740,1,Ripe,Colour logistic,Ripe
+753,1,Ripe,Colour logistic,Ripe
+754,1,Ripe,Colour logistic,Ripe
+757,1,Ripe,Colour logistic,Ripe
+773,1,Ripe,Colour logistic,Ripe
+781,1,Ripe,Colour logistic,Ripe
+782,1,Overripe,Colour logistic,Overripe
+794,1,Overripe,Colour logistic,Overripe
+799,1,Overripe,Colour logistic,Overripe
+806,1,Overripe,Colour logistic,Overripe
+814,1,Overripe,Colour logistic,Overripe
+823,1,Overripe,Colour logistic,Overripe
+826,1,Overripe,Colour logistic,Overripe
+829,1,Overripe,Colour logistic,Overripe
+831,1,Overripe,Colour logistic,Overripe
+832,1,Overripe,Colour logistic,Overripe
+837,1,Overripe,Colour logistic,Overripe
+842,1,Overripe,Colour logistic,Overripe
+848,1,Overripe,Colour logistic,Overripe
+853,1,Overripe,Colour logistic,Ripe
+867,1,Overripe,Colour logistic,Overripe
+874,1,Overripe,Colour logistic,Overripe
+876,1,Overripe,Colour logistic,Overripe
+893,1,Overripe,Colour logistic,Overripe
+894,1,Overripe,Colour logistic,Overripe
+895,1,Overripe,Colour logistic,Overripe
+901,1,Overripe,Colour logistic,Overripe
+902,1,Overripe,Colour logistic,Overripe
+908,1,Overripe,Colour logistic,Overripe
+914,1,Overripe,Colour logistic,Overripe
+916,1,Overripe,Colour logistic,Ripe
+919,1,Overripe,Colour logistic,Overripe
+923,1,Overripe,Colour logistic,Overripe
+925,1,Overripe,Colour logistic,Overripe
+927,1,Overripe,Colour logistic,Unripe
+937,1,Overripe,Colour logistic,Overripe
+939,1,Overripe,Colour logistic,Overripe
+943,1,Overripe,Colour logistic,Overripe
+963,1,Overripe,Colour logistic,Overripe
+968,1,Overripe,Colour logistic,Overripe
+980,1,Overripe,Colour logistic,Overripe
+992,1,Overripe,Colour logistic,Overripe
+1016,1,Overripe,Colour logistic,Overripe
+1017,1,Overripe,Colour logistic,Overripe
+1020,1,Overripe,Colour logistic,Overripe
+1021,1,Overripe,Colour logistic,Overripe
+1025,1,Overripe,Colour logistic,Overripe
+1030,1,Overripe,Colour logistic,Overripe
+1043,1,Overripe,Colour logistic,Overripe
+1047,1,Overripe,Colour logistic,Overripe
+1050,1,Overripe,Colour logistic,Overripe
+1058,1,Overripe,Colour logistic,Overripe
+1062,1,Overripe,Colour logistic,Overripe
+1072,1,Overripe,Colour logistic,Overripe
+1087,1,Overripe,Colour logistic,Overripe
+1092,1,Overripe,Colour logistic,Overripe
+1093,1,Overripe,Colour logistic,Overripe
+1097,1,Overripe,Colour logistic,Overripe
+1098,1,Overripe,Colour logistic,Overripe
+1102,1,Overripe,Colour logistic,Overripe
+1106,1,Overripe,Colour logistic,Overripe
+1111,1,Overripe,Colour logistic,Overripe
+1136,1,Overripe,Colour logistic,Overripe
+1141,1,Overripe,Colour logistic,Overripe
+1143,1,Overripe,Colour logistic,Overripe
+1148,1,Overripe,Colour logistic,Overripe
+1152,1,Overripe,Colour logistic,Overripe
+1154,1,Overripe,Colour logistic,Overripe
+1169,1,Overripe,Colour logistic,Overripe
+1170,1,Overripe,Colour logistic,Overripe
+1177,1,Overripe,Colour logistic,Overripe
+1185,1,Overripe,Colour logistic,Ripe
+1190,1,Overripe,Colour logistic,Overripe
+1207,1,Overripe,Colour logistic,Overripe
+1213,1,Overripe,Colour logistic,Ripe
+1219,1,Overripe,Colour logistic,Overripe
+4,1,Unripe,Initial dense,Unripe
+9,1,Unripe,Initial dense,Unripe
+27,1,Unripe,Initial dense,Unripe
+29,1,Unripe,Initial dense,Unripe
+30,1,Unripe,Initial dense,Unripe
+38,1,Unripe,Initial dense,Unripe
+39,1,Unripe,Initial dense,Unripe
+40,1,Unripe,Initial dense,Unripe
+48,1,Unripe,Initial dense,Unripe
+54,1,Unripe,Initial dense,Unripe
+64,1,Unripe,Initial dense,Unripe
+67,1,Unripe,Initial dense,Unripe
+80,1,Unripe,Initial dense,Unripe
+87,1,Unripe,Initial dense,Unripe
+92,1,Unripe,Initial dense,Unripe
+103,1,Unripe,Initial dense,Unripe
+108,1,Unripe,Initial dense,Unripe
+121,1,Unripe,Initial dense,Ripe
+122,1,Unripe,Initial dense,Unripe
+127,1,Unripe,Initial dense,Unripe
+131,1,Unripe,Initial dense,Overripe
+136,1,Unripe,Initial dense,Unripe
+137,1,Unripe,Initial dense,Unripe
+152,1,Unripe,Initial dense,Unripe
+173,1,Unripe,Initial dense,Unripe
+174,1,Unripe,Initial dense,Unripe
+185,1,Unripe,Initial dense,Unripe
+191,1,Unripe,Initial dense,Unripe
+193,1,Unripe,Initial dense,Unripe
+199,1,Unripe,Initial dense,Unripe
+206,1,Unripe,Initial dense,Unripe
+211,1,Unripe,Initial dense,Ripe
+234,1,Unripe,Initial dense,Unripe
+235,1,Unripe,Initial dense,Unripe
+237,1,Unripe,Initial dense,Unripe
+241,1,Unripe,Initial dense,Unripe
+253,1,Unripe,Initial dense,Unripe
+256,1,Unripe,Initial dense,Unripe
+259,1,Unripe,Initial dense,Unripe
+265,1,Unripe,Initial dense,Overripe
+270,1,Unripe,Initial dense,Overripe
+272,1,Unripe,Initial dense,Unripe
+281,1,Unripe,Initial dense,Ripe
+289,1,Unripe,Initial dense,Unripe
+291,1,Unripe,Initial dense,Unripe
+293,1,Unripe,Initial dense,Unripe
+295,1,Unripe,Initial dense,Unripe
+296,1,Unripe,Initial dense,Unripe
+307,1,Unripe,Initial dense,Unripe
+310,1,Unripe,Initial dense,Unripe
+316,1,Unripe,Initial dense,Unripe
+317,1,Unripe,Initial dense,Unripe
+321,1,Unripe,Initial dense,Overripe
+323,1,Unripe,Initial dense,Unripe
+329,1,Unripe,Initial dense,Unripe
+347,1,Ripe,Initial dense,Unripe
+348,1,Ripe,Initial dense,Ripe
+349,1,Ripe,Initial dense,Ripe
+350,1,Ripe,Initial dense,Ripe
+351,1,Ripe,Initial dense,Overripe
+366,1,Ripe,Initial dense,Ripe
+370,1,Ripe,Initial dense,Ripe
+375,1,Ripe,Initial dense,Ripe
+378,1,Ripe,Initial dense,Ripe
+385,1,Ripe,Initial dense,Ripe
+398,1,Ripe,Initial dense,Unripe
+402,1,Ripe,Initial dense,Ripe
+411,1,Ripe,Initial dense,Ripe
+443,1,Ripe,Initial dense,Ripe
+446,1,Ripe,Initial dense,Ripe
+449,1,Ripe,Initial dense,Ripe
+456,1,Ripe,Initial dense,Ripe
+469,1,Ripe,Initial dense,Ripe
+476,1,Ripe,Initial dense,Overripe
+486,1,Ripe,Initial dense,Ripe
+488,1,Ripe,Initial dense,Ripe
+499,1,Ripe,Initial dense,Ripe
+502,1,Ripe,Initial dense,Unripe
+503,1,Ripe,Initial dense,Ripe
+511,1,Ripe,Initial dense,Ripe
+522,1,Ripe,Initial dense,Ripe
+529,1,Ripe,Initial dense,Overripe
+532,1,Ripe,Initial dense,Ripe
+536,1,Ripe,Initial dense,Overripe
+561,1,Ripe,Initial dense,Overripe
+569,1,Ripe,Initial dense,Ripe
+570,1,Ripe,Initial dense,Ripe
+571,1,Ripe,Initial dense,Ripe
+581,1,Ripe,Initial dense,Ripe
+582,1,Ripe,Initial dense,Ripe
+584,1,Ripe,Initial dense,Ripe
+586,1,Ripe,Initial dense,Ripe
+588,1,Ripe,Initial dense,Ripe
+592,1,Ripe,Initial dense,Ripe
+593,1,Ripe,Initial dense,Overripe
+600,1,Ripe,Initial dense,Ripe
+616,1,Ripe,Initial dense,Overripe
+620,1,Ripe,Initial dense,Ripe
+622,1,Ripe,Initial dense,Ripe
+626,1,Ripe,Initial dense,Ripe
+634,1,Ripe,Initial dense,Overripe
+635,1,Ripe,Initial dense,Ripe
+639,1,Ripe,Initial dense,Ripe
+654,1,Ripe,Initial dense,Ripe
+661,1,Ripe,Initial dense,Ripe
+664,1,Ripe,Initial dense,Ripe
+666,1,Ripe,Initial dense,Ripe
+670,1,Ripe,Initial dense,Ripe
+674,1,Ripe,Initial dense,Overripe
+682,1,Ripe,Initial dense,Unripe
+685,1,Ripe,Initial dense,Overripe
+691,1,Ripe,Initial dense,Unripe
+706,1,Ripe,Initial dense,Ripe
+707,1,Ripe,Initial dense,Ripe
+721,1,Ripe,Initial dense,Ripe
+722,1,Ripe,Initial dense,Unripe
+727,1,Ripe,Initial dense,Ripe
+728,1,Ripe,Initial dense,Ripe
+735,1,Ripe,Initial dense,Ripe
+736,1,Ripe,Initial dense,Ripe
+740,1,Ripe,Initial dense,Ripe
+753,1,Ripe,Initial dense,Ripe
+754,1,Ripe,Initial dense,Ripe
+757,1,Ripe,Initial dense,Overripe
+773,1,Ripe,Initial dense,Ripe
+781,1,Ripe,Initial dense,Ripe
+782,1,Overripe,Initial dense,Overripe
+794,1,Overripe,Initial dense,Overripe
+799,1,Overripe,Initial dense,Overripe
+806,1,Overripe,Initial dense,Unripe
+814,1,Overripe,Initial dense,Overripe
+823,1,Overripe,Initial dense,Overripe
+826,1,Overripe,Initial dense,Overripe
+829,1,Overripe,Initial dense,Overripe
+831,1,Overripe,Initial dense,Overripe
+832,1,Overripe,Initial dense,Overripe
+837,1,Overripe,Initial dense,Overripe
+842,1,Overripe,Initial dense,Unripe
+848,1,Overripe,Initial dense,Overripe
+853,1,Overripe,Initial dense,Ripe
+867,1,Overripe,Initial dense,Overripe
+874,1,Overripe,Initial dense,Overripe
+876,1,Overripe,Initial dense,Overripe
+893,1,Overripe,Initial dense,Overripe
+894,1,Overripe,Initial dense,Overripe
+895,1,Overripe,Initial dense,Overripe
+901,1,Overripe,Initial dense,Overripe
+902,1,Overripe,Initial dense,Overripe
+908,1,Overripe,Initial dense,Overripe
+914,1,Overripe,Initial dense,Overripe
+916,1,Overripe,Initial dense,Overripe
+919,1,Overripe,Initial dense,Overripe
+923,1,Overripe,Initial dense,Overripe
+925,1,Overripe,Initial dense,Overripe
+927,1,Overripe,Initial dense,Ripe
+937,1,Overripe,Initial dense,Ripe
+939,1,Overripe,Initial dense,Ripe
+943,1,Overripe,Initial dense,Overripe
+963,1,Overripe,Initial dense,Ripe
+968,1,Overripe,Initial dense,Ripe
+980,1,Overripe,Initial dense,Overripe
+992,1,Overripe,Initial dense,Ripe
+1016,1,Overripe,Initial dense,Ripe
+1017,1,Overripe,Initial dense,Ripe
+1020,1,Overripe,Initial dense,Overripe
+1021,1,Overripe,Initial dense,Ripe
+1025,1,Overripe,Initial dense,Ripe
+1030,1,Overripe,Initial dense,Ripe
+1043,1,Overripe,Initial dense,Ripe
+1047,1,Overripe,Initial dense,Unripe
+1050,1,Overripe,Initial dense,Ripe
+1058,1,Overripe,Initial dense,Overripe
+1062,1,Overripe,Initial dense,Overripe
+1072,1,Overripe,Initial dense,Overripe
+1087,1,Overripe,Initial dense,Ripe
+1092,1,Overripe,Initial dense,Unripe
+1093,1,Overripe,Initial dense,Ripe
+1097,1,Overripe,Initial dense,Overripe
+1098,1,Overripe,Initial dense,Overripe
+1102,1,Overripe,Initial dense,Unripe
+1106,1,Overripe,Initial dense,Overripe
+1111,1,Overripe,Initial dense,Overripe
+1136,1,Overripe,Initial dense,Overripe
+1141,1,Overripe,Initial dense,Overripe
+1143,1,Overripe,Initial dense,Overripe
+1148,1,Overripe,Initial dense,Ripe
+1152,1,Overripe,Initial dense,Overripe
+1154,1,Overripe,Initial dense,Overripe
+1169,1,Overripe,Initial dense,Overripe
+1170,1,Overripe,Initial dense,Ripe
+1177,1,Overripe,Initial dense,Overripe
+1185,1,Overripe,Initial dense,Ripe
+1190,1,Overripe,Initial dense,Ripe
+1207,1,Overripe,Initial dense,Unripe
+1213,1,Overripe,Initial dense,Unripe
+1219,1,Overripe,Initial dense,Overripe
+4,1,Unripe,Tuned dense,Unripe
+9,1,Unripe,Tuned dense,Unripe
+27,1,Unripe,Tuned dense,Unripe
+29,1,Unripe,Tuned dense,Unripe
+30,1,Unripe,Tuned dense,Unripe
+38,1,Unripe,Tuned dense,Unripe
+39,1,Unripe,Tuned dense,Unripe
+40,1,Unripe,Tuned dense,Unripe
+48,1,Unripe,Tuned dense,Unripe
+54,1,Unripe,Tuned dense,Unripe
+64,1,Unripe,Tuned dense,Unripe
+67,1,Unripe,Tuned dense,Unripe
+80,1,Unripe,Tuned dense,Unripe
+87,1,Unripe,Tuned dense,Unripe
+92,1,Unripe,Tuned dense,Unripe
+103,1,Unripe,Tuned dense,Unripe
+108,1,Unripe,Tuned dense,Unripe
+121,1,Unripe,Tuned dense,Unripe
+122,1,Unripe,Tuned dense,Unripe
+127,1,Unripe,Tuned dense,Unripe
+131,1,Unripe,Tuned dense,Unripe
+136,1,Unripe,Tuned dense,Unripe
+137,1,Unripe,Tuned dense,Unripe
+152,1,Unripe,Tuned dense,Unripe
+173,1,Unripe,Tuned dense,Unripe
+174,1,Unripe,Tuned dense,Unripe
+185,1,Unripe,Tuned dense,Unripe
+191,1,Unripe,Tuned dense,Unripe
+193,1,Unripe,Tuned dense,Unripe
+199,1,Unripe,Tuned dense,Unripe
+206,1,Unripe,Tuned dense,Unripe
+211,1,Unripe,Tuned dense,Unripe
+234,1,Unripe,Tuned dense,Unripe
+235,1,Unripe,Tuned dense,Unripe
+237,1,Unripe,Tuned dense,Unripe
+241,1,Unripe,Tuned dense,Unripe
+253,1,Unripe,Tuned dense,Unripe
+256,1,Unripe,Tuned dense,Unripe
+259,1,Unripe,Tuned dense,Unripe
+265,1,Unripe,Tuned dense,Unripe
+270,1,Unripe,Tuned dense,Overripe
+272,1,Unripe,Tuned dense,Unripe
+281,1,Unripe,Tuned dense,Unripe
+289,1,Unripe,Tuned dense,Unripe
+291,1,Unripe,Tuned dense,Ripe
+293,1,Unripe,Tuned dense,Unripe
+295,1,Unripe,Tuned dense,Unripe
+296,1,Unripe,Tuned dense,Unripe
+307,1,Unripe,Tuned dense,Unripe
+310,1,Unripe,Tuned dense,Unripe
+316,1,Unripe,Tuned dense,Unripe
+317,1,Unripe,Tuned dense,Unripe
+321,1,Unripe,Tuned dense,Unripe
+323,1,Unripe,Tuned dense,Unripe
+329,1,Unripe,Tuned dense,Unripe
+347,1,Ripe,Tuned dense,Ripe
+348,1,Ripe,Tuned dense,Ripe
+349,1,Ripe,Tuned dense,Ripe
+350,1,Ripe,Tuned dense,Ripe
+351,1,Ripe,Tuned dense,Ripe
+366,1,Ripe,Tuned dense,Ripe
+370,1,Ripe,Tuned dense,Ripe
+375,1,Ripe,Tuned dense,Ripe
+378,1,Ripe,Tuned dense,Ripe
+385,1,Ripe,Tuned dense,Overripe
+398,1,Ripe,Tuned dense,Ripe
+402,1,Ripe,Tuned dense,Ripe
+411,1,Ripe,Tuned dense,Ripe
+443,1,Ripe,Tuned dense,Ripe
+446,1,Ripe,Tuned dense,Ripe
+449,1,Ripe,Tuned dense,Ripe
+456,1,Ripe,Tuned dense,Ripe
+469,1,Ripe,Tuned dense,Ripe
+476,1,Ripe,Tuned dense,Ripe
+486,1,Ripe,Tuned dense,Ripe
+488,1,Ripe,Tuned dense,Ripe
+499,1,Ripe,Tuned dense,Ripe
+502,1,Ripe,Tuned dense,Ripe
+503,1,Ripe,Tuned dense,Ripe
+511,1,Ripe,Tuned dense,Unripe
+522,1,Ripe,Tuned dense,Ripe
+529,1,Ripe,Tuned dense,Ripe
+532,1,Ripe,Tuned dense,Ripe
+536,1,Ripe,Tuned dense,Ripe
+561,1,Ripe,Tuned dense,Ripe
+569,1,Ripe,Tuned dense,Ripe
+570,1,Ripe,Tuned dense,Overripe
+571,1,Ripe,Tuned dense,Ripe
+581,1,Ripe,Tuned dense,Ripe
+582,1,Ripe,Tuned dense,Ripe
+584,1,Ripe,Tuned dense,Ripe
+586,1,Ripe,Tuned dense,Ripe
+588,1,Ripe,Tuned dense,Ripe
+592,1,Ripe,Tuned dense,Ripe
+593,1,Ripe,Tuned dense,Ripe
+600,1,Ripe,Tuned dense,Overripe
+616,1,Ripe,Tuned dense,Ripe
+620,1,Ripe,Tuned dense,Ripe
+622,1,Ripe,Tuned dense,Ripe
+626,1,Ripe,Tuned dense,Ripe
+634,1,Ripe,Tuned dense,Overripe
+635,1,Ripe,Tuned dense,Ripe
+639,1,Ripe,Tuned dense,Ripe
+654,1,Ripe,Tuned dense,Ripe
+661,1,Ripe,Tuned dense,Ripe
+664,1,Ripe,Tuned dense,Ripe
+666,1,Ripe,Tuned dense,Ripe
+670,1,Ripe,Tuned dense,Ripe
+674,1,Ripe,Tuned dense,Unripe
+682,1,Ripe,Tuned dense,Unripe
+685,1,Ripe,Tuned dense,Unripe
+691,1,Ripe,Tuned dense,Ripe
+706,1,Ripe,Tuned dense,Ripe
+707,1,Ripe,Tuned dense,Ripe
+721,1,Ripe,Tuned dense,Ripe
+722,1,Ripe,Tuned dense,Ripe
+727,1,Ripe,Tuned dense,Ripe
+728,1,Ripe,Tuned dense,Ripe
+735,1,Ripe,Tuned dense,Ripe
+736,1,Ripe,Tuned dense,Ripe
+740,1,Ripe,Tuned dense,Ripe
+753,1,Ripe,Tuned dense,Ripe
+754,1,Ripe,Tuned dense,Ripe
+757,1,Ripe,Tuned dense,Ripe
+773,1,Ripe,Tuned dense,Ripe
+781,1,Ripe,Tuned dense,Ripe
+782,1,Overripe,Tuned dense,Overripe
+794,1,Overripe,Tuned dense,Overripe
+799,1,Overripe,Tuned dense,Overripe
+806,1,Overripe,Tuned dense,Overripe
+814,1,Overripe,Tuned dense,Overripe
+823,1,Overripe,Tuned dense,Overripe
+826,1,Overripe,Tuned dense,Overripe
+829,1,Overripe,Tuned dense,Overripe
+831,1,Overripe,Tuned dense,Overripe
+832,1,Overripe,Tuned dense,Overripe
+837,1,Overripe,Tuned dense,Overripe
+842,1,Overripe,Tuned dense,Overripe
+848,1,Overripe,Tuned dense,Overripe
+853,1,Overripe,Tuned dense,Overripe
+867,1,Overripe,Tuned dense,Overripe
+874,1,Overripe,Tuned dense,Overripe
+876,1,Overripe,Tuned dense,Overripe
+893,1,Overripe,Tuned dense,Overripe
+894,1,Overripe,Tuned dense,Overripe
+895,1,Overripe,Tuned dense,Overripe
+901,1,Overripe,Tuned dense,Overripe
+902,1,Overripe,Tuned dense,Overripe
+908,1,Overripe,Tuned dense,Overripe
+914,1,Overripe,Tuned dense,Overripe
+916,1,Overripe,Tuned dense,Ripe
+919,1,Overripe,Tuned dense,Overripe
+923,1,Overripe,Tuned dense,Overripe
+925,1,Overripe,Tuned dense,Overripe
+927,1,Overripe,Tuned dense,Unripe
+937,1,Overripe,Tuned dense,Overripe
+939,1,Overripe,Tuned dense,Overripe
+943,1,Overripe,Tuned dense,Overripe
+963,1,Overripe,Tuned dense,Overripe
+968,1,Overripe,Tuned dense,Overripe
+980,1,Overripe,Tuned dense,Overripe
+992,1,Overripe,Tuned dense,Overripe
+1016,1,Overripe,Tuned dense,Overripe
+1017,1,Overripe,Tuned dense,Overripe
+1020,1,Overripe,Tuned dense,Overripe
+1021,1,Overripe,Tuned dense,Overripe
+1025,1,Overripe,Tuned dense,Overripe
+1030,1,Overripe,Tuned dense,Overripe
+1043,1,Overripe,Tuned dense,Overripe
+1047,1,Overripe,Tuned dense,Overripe
+1050,1,Overripe,Tuned dense,Overripe
+1058,1,Overripe,Tuned dense,Overripe
+1062,1,Overripe,Tuned dense,Overripe
+1072,1,Overripe,Tuned dense,Overripe
+1087,1,Overripe,Tuned dense,Overripe
+1092,1,Overripe,Tuned dense,Overripe
+1093,1,Overripe,Tuned dense,Overripe
+1097,1,Overripe,Tuned dense,Overripe
+1098,1,Overripe,Tuned dense,Overripe
+1102,1,Overripe,Tuned dense,Overripe
+1106,1,Overripe,Tuned dense,Overripe
+1111,1,Overripe,Tuned dense,Overripe
+1136,1,Overripe,Tuned dense,Overripe
+1141,1,Overripe,Tuned dense,Overripe
+1143,1,Overripe,Tuned dense,Overripe
+1148,1,Overripe,Tuned dense,Overripe
+1152,1,Overripe,Tuned dense,Overripe
+1154,1,Overripe,Tuned dense,Overripe
+1169,1,Overripe,Tuned dense,Overripe
+1170,1,Overripe,Tuned dense,Overripe
+1177,1,Overripe,Tuned dense,Overripe
+1185,1,Overripe,Tuned dense,Overripe
+1190,1,Overripe,Tuned dense,Overripe
+1207,1,Overripe,Tuned dense,Overripe
+1213,1,Overripe,Tuned dense,Overripe
+1219,1,Overripe,Tuned dense,Overripe
+6,2,Unripe,Logistic,Unripe
+7,2,Unripe,Logistic,Unripe
+10,2,Unripe,Logistic,Overripe
+12,2,Unripe,Logistic,Overripe
+13,2,Unripe,Logistic,Ripe
+14,2,Unripe,Logistic,Ripe
+25,2,Unripe,Logistic,Unripe
+35,2,Unripe,Logistic,Unripe
+43,2,Unripe,Logistic,Unripe
+51,2,Unripe,Logistic,Unripe
+73,2,Unripe,Logistic,Overripe
+77,2,Unripe,Logistic,Unripe
+78,2,Unripe,Logistic,Unripe
+84,2,Unripe,Logistic,Unripe
+85,2,Unripe,Logistic,Overripe
+95,2,Unripe,Logistic,Unripe
+99,2,Unripe,Logistic,Unripe
+105,2,Unripe,Logistic,Unripe
+109,2,Unripe,Logistic,Unripe
+112,2,Unripe,Logistic,Unripe
+118,2,Unripe,Logistic,Unripe
+119,2,Unripe,Logistic,Unripe
+120,2,Unripe,Logistic,Unripe
+124,2,Unripe,Logistic,Unripe
+135,2,Unripe,Logistic,Overripe
+147,2,Unripe,Logistic,Unripe
+153,2,Unripe,Logistic,Overripe
+155,2,Unripe,Logistic,Unripe
+158,2,Unripe,Logistic,Unripe
+159,2,Unripe,Logistic,Unripe
+161,2,Unripe,Logistic,Unripe
+162,2,Unripe,Logistic,Unripe
+167,2,Unripe,Logistic,Ripe
+170,2,Unripe,Logistic,Unripe
+179,2,Unripe,Logistic,Unripe
+180,2,Unripe,Logistic,Unripe
+182,2,Unripe,Logistic,Ripe
+190,2,Unripe,Logistic,Ripe
+198,2,Unripe,Logistic,Unripe
+245,2,Unripe,Logistic,Unripe
+249,2,Unripe,Logistic,Unripe
+258,2,Unripe,Logistic,Unripe
+264,2,Unripe,Logistic,Unripe
+268,2,Unripe,Logistic,Unripe
+283,2,Unripe,Logistic,Ripe
+287,2,Unripe,Logistic,Ripe
+288,2,Unripe,Logistic,Ripe
+301,2,Unripe,Logistic,Unripe
+302,2,Unripe,Logistic,Unripe
+305,2,Unripe,Logistic,Unripe
+315,2,Unripe,Logistic,Unripe
+324,2,Unripe,Logistic,Unripe
+330,2,Unripe,Logistic,Ripe
+339,2,Unripe,Logistic,Ripe
+342,2,Ripe,Logistic,Ripe
+345,2,Ripe,Logistic,Ripe
+352,2,Ripe,Logistic,Ripe
+357,2,Ripe,Logistic,Overripe
+359,2,Ripe,Logistic,Ripe
+369,2,Ripe,Logistic,Ripe
+372,2,Ripe,Logistic,Overripe
+376,2,Ripe,Logistic,Ripe
+381,2,Ripe,Logistic,Ripe
+383,2,Ripe,Logistic,Ripe
+386,2,Ripe,Logistic,Ripe
+394,2,Ripe,Logistic,Overripe
+413,2,Ripe,Logistic,Ripe
+420,2,Ripe,Logistic,Ripe
+426,2,Ripe,Logistic,Ripe
+440,2,Ripe,Logistic,Ripe
+454,2,Ripe,Logistic,Ripe
+455,2,Ripe,Logistic,Ripe
+459,2,Ripe,Logistic,Ripe
+460,2,Ripe,Logistic,Ripe
+461,2,Ripe,Logistic,Ripe
+463,2,Ripe,Logistic,Ripe
+465,2,Ripe,Logistic,Unripe
+466,2,Ripe,Logistic,Ripe
+487,2,Ripe,Logistic,Overripe
+513,2,Ripe,Logistic,Unripe
+514,2,Ripe,Logistic,Unripe
+531,2,Ripe,Logistic,Ripe
+535,2,Ripe,Logistic,Ripe
+539,2,Ripe,Logistic,Overripe
+542,2,Ripe,Logistic,Ripe
+552,2,Ripe,Logistic,Overripe
+554,2,Ripe,Logistic,Unripe
+560,2,Ripe,Logistic,Overripe
+563,2,Ripe,Logistic,Overripe
+572,2,Ripe,Logistic,Ripe
+576,2,Ripe,Logistic,Ripe
+596,2,Ripe,Logistic,Ripe
+597,2,Ripe,Logistic,Ripe
+603,2,Ripe,Logistic,Overripe
+610,2,Ripe,Logistic,Ripe
+618,2,Ripe,Logistic,Overripe
+627,2,Ripe,Logistic,Ripe
+632,2,Ripe,Logistic,Ripe
+642,2,Ripe,Logistic,Ripe
+645,2,Ripe,Logistic,Ripe
+650,2,Ripe,Logistic,Ripe
+652,2,Ripe,Logistic,Unripe
+660,2,Ripe,Logistic,Overripe
+662,2,Ripe,Logistic,Ripe
+663,2,Ripe,Logistic,Ripe
+678,2,Ripe,Logistic,Unripe
+680,2,Ripe,Logistic,Unripe
+687,2,Ripe,Logistic,Unripe
+701,2,Ripe,Logistic,Ripe
+702,2,Ripe,Logistic,Ripe
+704,2,Ripe,Logistic,Ripe
+709,2,Ripe,Logistic,Ripe
+712,2,Ripe,Logistic,Overripe
+714,2,Ripe,Logistic,Ripe
+726,2,Ripe,Logistic,Ripe
+739,2,Ripe,Logistic,Overripe
+741,2,Ripe,Logistic,Ripe
+747,2,Ripe,Logistic,Overripe
+748,2,Ripe,Logistic,Overripe
+756,2,Ripe,Logistic,Overripe
+760,2,Ripe,Logistic,Overripe
+763,2,Ripe,Logistic,Ripe
+778,2,Ripe,Logistic,Ripe
+780,2,Ripe,Logistic,Ripe
+788,2,Overripe,Logistic,Overripe
+789,2,Overripe,Logistic,Overripe
+803,2,Overripe,Logistic,Unripe
+805,2,Overripe,Logistic,Overripe
+809,2,Overripe,Logistic,Ripe
+812,2,Overripe,Logistic,Ripe
+813,2,Overripe,Logistic,Unripe
+818,2,Overripe,Logistic,Ripe
+820,2,Overripe,Logistic,Overripe
+835,2,Overripe,Logistic,Overripe
+838,2,Overripe,Logistic,Overripe
+844,2,Overripe,Logistic,Ripe
+845,2,Overripe,Logistic,Overripe
+846,2,Overripe,Logistic,Overripe
+850,2,Overripe,Logistic,Overripe
+864,2,Overripe,Logistic,Ripe
+869,2,Overripe,Logistic,Overripe
+870,2,Overripe,Logistic,Overripe
+877,2,Overripe,Logistic,Overripe
+878,2,Overripe,Logistic,Overripe
+880,2,Overripe,Logistic,Overripe
+883,2,Overripe,Logistic,Overripe
+884,2,Overripe,Logistic,Overripe
+891,2,Overripe,Logistic,Overripe
+899,2,Overripe,Logistic,Overripe
+904,2,Overripe,Logistic,Overripe
+907,2,Overripe,Logistic,Ripe
+909,2,Overripe,Logistic,Overripe
+918,2,Overripe,Logistic,Ripe
+933,2,Overripe,Logistic,Overripe
+936,2,Overripe,Logistic,Overripe
+941,2,Overripe,Logistic,Ripe
+944,2,Overripe,Logistic,Ripe
+948,2,Overripe,Logistic,Overripe
+949,2,Overripe,Logistic,Overripe
+955,2,Overripe,Logistic,Ripe
+973,2,Overripe,Logistic,Overripe
+974,2,Overripe,Logistic,Ripe
+978,2,Overripe,Logistic,Unripe
+979,2,Overripe,Logistic,Unripe
+982,2,Overripe,Logistic,Ripe
+1015,2,Overripe,Logistic,Ripe
+1026,2,Overripe,Logistic,Ripe
+1027,2,Overripe,Logistic,Ripe
+1029,2,Overripe,Logistic,Ripe
+1031,2,Overripe,Logistic,Overripe
+1053,2,Overripe,Logistic,Overripe
+1057,2,Overripe,Logistic,Overripe
+1059,2,Overripe,Logistic,Unripe
+1070,2,Overripe,Logistic,Overripe
+1074,2,Overripe,Logistic,Overripe
+1076,2,Overripe,Logistic,Overripe
+1077,2,Overripe,Logistic,Overripe
+1099,2,Overripe,Logistic,Overripe
+1115,2,Overripe,Logistic,Unripe
+1118,2,Overripe,Logistic,Overripe
+1125,2,Overripe,Logistic,Ripe
+1131,2,Overripe,Logistic,Overripe
+1142,2,Overripe,Logistic,Overripe
+1144,2,Overripe,Logistic,Overripe
+1157,2,Overripe,Logistic,Overripe
+1166,2,Overripe,Logistic,Overripe
+1167,2,Overripe,Logistic,Unripe
+1173,2,Overripe,Logistic,Overripe
+1179,2,Overripe,Logistic,Overripe
+1184,2,Overripe,Logistic,Overripe
+1201,2,Overripe,Logistic,Overripe
+1205,2,Overripe,Logistic,Overripe
+1208,2,Overripe,Logistic,Overripe
+1216,2,Overripe,Logistic,Overripe
+1218,2,Overripe,Logistic,Overripe
+6,2,Unripe,Colour logistic,Unripe
+7,2,Unripe,Colour logistic,Unripe
+10,2,Unripe,Colour logistic,Unripe
+12,2,Unripe,Colour logistic,Unripe
+13,2,Unripe,Colour logistic,Unripe
+14,2,Unripe,Colour logistic,Unripe
+25,2,Unripe,Colour logistic,Unripe
+35,2,Unripe,Colour logistic,Unripe
+43,2,Unripe,Colour logistic,Unripe
+51,2,Unripe,Colour logistic,Unripe
+73,2,Unripe,Colour logistic,Unripe
+77,2,Unripe,Colour logistic,Unripe
+78,2,Unripe,Colour logistic,Unripe
+84,2,Unripe,Colour logistic,Unripe
+85,2,Unripe,Colour logistic,Unripe
+95,2,Unripe,Colour logistic,Unripe
+99,2,Unripe,Colour logistic,Unripe
+105,2,Unripe,Colour logistic,Unripe
+109,2,Unripe,Colour logistic,Unripe
+112,2,Unripe,Colour logistic,Unripe
+118,2,Unripe,Colour logistic,Unripe
+119,2,Unripe,Colour logistic,Unripe
+120,2,Unripe,Colour logistic,Unripe
+124,2,Unripe,Colour logistic,Unripe
+135,2,Unripe,Colour logistic,Unripe
+147,2,Unripe,Colour logistic,Unripe
+153,2,Unripe,Colour logistic,Ripe
+155,2,Unripe,Colour logistic,Unripe
+158,2,Unripe,Colour logistic,Unripe
+159,2,Unripe,Colour logistic,Unripe
+161,2,Unripe,Colour logistic,Unripe
+162,2,Unripe,Colour logistic,Unripe
+167,2,Unripe,Colour logistic,Unripe
+170,2,Unripe,Colour logistic,Unripe
+179,2,Unripe,Colour logistic,Unripe
+180,2,Unripe,Colour logistic,Unripe
+182,2,Unripe,Colour logistic,Overripe
+190,2,Unripe,Colour logistic,Unripe
+198,2,Unripe,Colour logistic,Unripe
+245,2,Unripe,Colour logistic,Unripe
+249,2,Unripe,Colour logistic,Unripe
+258,2,Unripe,Colour logistic,Unripe
+264,2,Unripe,Colour logistic,Unripe
+268,2,Unripe,Colour logistic,Unripe
+283,2,Unripe,Colour logistic,Unripe
+287,2,Unripe,Colour logistic,Ripe
+288,2,Unripe,Colour logistic,Unripe
+301,2,Unripe,Colour logistic,Ripe
+302,2,Unripe,Colour logistic,Unripe
+305,2,Unripe,Colour logistic,Unripe
+315,2,Unripe,Colour logistic,Unripe
+324,2,Unripe,Colour logistic,Unripe
+330,2,Unripe,Colour logistic,Unripe
+339,2,Unripe,Colour logistic,Unripe
+342,2,Ripe,Colour logistic,Ripe
+345,2,Ripe,Colour logistic,Ripe
+352,2,Ripe,Colour logistic,Ripe
+357,2,Ripe,Colour logistic,Ripe
+359,2,Ripe,Colour logistic,Ripe
+369,2,Ripe,Colour logistic,Ripe
+372,2,Ripe,Colour logistic,Ripe
+376,2,Ripe,Colour logistic,Ripe
+381,2,Ripe,Colour logistic,Ripe
+383,2,Ripe,Colour logistic,Ripe
+386,2,Ripe,Colour logistic,Ripe
+394,2,Ripe,Colour logistic,Ripe
+413,2,Ripe,Colour logistic,Ripe
+420,2,Ripe,Colour logistic,Ripe
+426,2,Ripe,Colour logistic,Ripe
+440,2,Ripe,Colour logistic,Ripe
+454,2,Ripe,Colour logistic,Ripe
+455,2,Ripe,Colour logistic,Ripe
+459,2,Ripe,Colour logistic,Ripe
+460,2,Ripe,Colour logistic,Ripe
+461,2,Ripe,Colour logistic,Ripe
+463,2,Ripe,Colour logistic,Ripe
+465,2,Ripe,Colour logistic,Ripe
+466,2,Ripe,Colour logistic,Ripe
+487,2,Ripe,Colour logistic,Ripe
+513,2,Ripe,Colour logistic,Overripe
+514,2,Ripe,Colour logistic,Overripe
+531,2,Ripe,Colour logistic,Ripe
+535,2,Ripe,Colour logistic,Ripe
+539,2,Ripe,Colour logistic,Ripe
+542,2,Ripe,Colour logistic,Ripe
+552,2,Ripe,Colour logistic,Ripe
+554,2,Ripe,Colour logistic,Ripe
+560,2,Ripe,Colour logistic,Ripe
+563,2,Ripe,Colour logistic,Overripe
+572,2,Ripe,Colour logistic,Ripe
+576,2,Ripe,Colour logistic,Ripe
+596,2,Ripe,Colour logistic,Overripe
+597,2,Ripe,Colour logistic,Ripe
+603,2,Ripe,Colour logistic,Ripe
+610,2,Ripe,Colour logistic,Ripe
+618,2,Ripe,Colour logistic,Ripe
+627,2,Ripe,Colour logistic,Ripe
+632,2,Ripe,Colour logistic,Ripe
+642,2,Ripe,Colour logistic,Unripe
+645,2,Ripe,Colour logistic,Ripe
+650,2,Ripe,Colour logistic,Ripe
+652,2,Ripe,Colour logistic,Ripe
+660,2,Ripe,Colour logistic,Ripe
+662,2,Ripe,Colour logistic,Ripe
+663,2,Ripe,Colour logistic,Unripe
+678,2,Ripe,Colour logistic,Unripe
+680,2,Ripe,Colour logistic,Unripe
+687,2,Ripe,Colour logistic,Unripe
+701,2,Ripe,Colour logistic,Ripe
+702,2,Ripe,Colour logistic,Ripe
+704,2,Ripe,Colour logistic,Overripe
+709,2,Ripe,Colour logistic,Ripe
+712,2,Ripe,Colour logistic,Ripe
+714,2,Ripe,Colour logistic,Ripe
+726,2,Ripe,Colour logistic,Ripe
+739,2,Ripe,Colour logistic,Overripe
+741,2,Ripe,Colour logistic,Ripe
+747,2,Ripe,Colour logistic,Overripe
+748,2,Ripe,Colour logistic,Ripe
+756,2,Ripe,Colour logistic,Ripe
+760,2,Ripe,Colour logistic,Overripe
+763,2,Ripe,Colour logistic,Ripe
+778,2,Ripe,Colour logistic,Ripe
+780,2,Ripe,Colour logistic,Ripe
+788,2,Overripe,Colour logistic,Overripe
+789,2,Overripe,Colour logistic,Overripe
+803,2,Overripe,Colour logistic,Unripe
+805,2,Overripe,Colour logistic,Ripe
+809,2,Overripe,Colour logistic,Overripe
+812,2,Overripe,Colour logistic,Overripe
+813,2,Overripe,Colour logistic,Overripe
+818,2,Overripe,Colour logistic,Overripe
+820,2,Overripe,Colour logistic,Overripe
+835,2,Overripe,Colour logistic,Overripe
+838,2,Overripe,Colour logistic,Overripe
+844,2,Overripe,Colour logistic,Overripe
+845,2,Overripe,Colour logistic,Overripe
+846,2,Overripe,Colour logistic,Overripe
+850,2,Overripe,Colour logistic,Overripe
+864,2,Overripe,Colour logistic,Overripe
+869,2,Overripe,Colour logistic,Overripe
+870,2,Overripe,Colour logistic,Overripe
+877,2,Overripe,Colour logistic,Overripe
+878,2,Overripe,Colour logistic,Overripe
+880,2,Overripe,Colour logistic,Overripe
+883,2,Overripe,Colour logistic,Overripe
+884,2,Overripe,Colour logistic,Overripe
+891,2,Overripe,Colour logistic,Overripe
+899,2,Overripe,Colour logistic,Overripe
+904,2,Overripe,Colour logistic,Overripe
+907,2,Overripe,Colour logistic,Overripe
+909,2,Overripe,Colour logistic,Overripe
+918,2,Overripe,Colour logistic,Overripe
+933,2,Overripe,Colour logistic,Overripe
+936,2,Overripe,Colour logistic,Overripe
+941,2,Overripe,Colour logistic,Overripe
+944,2,Overripe,Colour logistic,Ripe
+948,2,Overripe,Colour logistic,Overripe
+949,2,Overripe,Colour logistic,Overripe
+955,2,Overripe,Colour logistic,Ripe
+973,2,Overripe,Colour logistic,Overripe
+974,2,Overripe,Colour logistic,Overripe
+978,2,Overripe,Colour logistic,Overripe
+979,2,Overripe,Colour logistic,Overripe
+982,2,Overripe,Colour logistic,Overripe
+1015,2,Overripe,Colour logistic,Overripe
+1026,2,Overripe,Colour logistic,Overripe
+1027,2,Overripe,Colour logistic,Overripe
+1029,2,Overripe,Colour logistic,Overripe
+1031,2,Overripe,Colour logistic,Overripe
+1053,2,Overripe,Colour logistic,Overripe
+1057,2,Overripe,Colour logistic,Overripe
+1059,2,Overripe,Colour logistic,Overripe
+1070,2,Overripe,Colour logistic,Overripe
+1074,2,Overripe,Colour logistic,Overripe
+1076,2,Overripe,Colour logistic,Overripe
+1077,2,Overripe,Colour logistic,Ripe
+1099,2,Overripe,Colour logistic,Overripe
+1115,2,Overripe,Colour logistic,Overripe
+1118,2,Overripe,Colour logistic,Overripe
+1125,2,Overripe,Colour logistic,Overripe
+1131,2,Overripe,Colour logistic,Overripe
+1142,2,Overripe,Colour logistic,Overripe
+1144,2,Overripe,Colour logistic,Overripe
+1157,2,Overripe,Colour logistic,Overripe
+1166,2,Overripe,Colour logistic,Overripe
+1167,2,Overripe,Colour logistic,Overripe
+1173,2,Overripe,Colour logistic,Overripe
+1179,2,Overripe,Colour logistic,Overripe
+1184,2,Overripe,Colour logistic,Ripe
+1201,2,Overripe,Colour logistic,Overripe
+1205,2,Overripe,Colour logistic,Overripe
+1208,2,Overripe,Colour logistic,Overripe
+1216,2,Overripe,Colour logistic,Overripe
+1218,2,Overripe,Colour logistic,Overripe
+6,2,Unripe,Initial dense,Unripe
+7,2,Unripe,Initial dense,Unripe
+10,2,Unripe,Initial dense,Unripe
+12,2,Unripe,Initial dense,Unripe
+13,2,Unripe,Initial dense,Unripe
+14,2,Unripe,Initial dense,Unripe
+25,2,Unripe,Initial dense,Unripe
+35,2,Unripe,Initial dense,Unripe
+43,2,Unripe,Initial dense,Unripe
+51,2,Unripe,Initial dense,Unripe
+73,2,Unripe,Initial dense,Unripe
+77,2,Unripe,Initial dense,Unripe
+78,2,Unripe,Initial dense,Unripe
+84,2,Unripe,Initial dense,Overripe
+85,2,Unripe,Initial dense,Overripe
+95,2,Unripe,Initial dense,Unripe
+99,2,Unripe,Initial dense,Unripe
+105,2,Unripe,Initial dense,Unripe
+109,2,Unripe,Initial dense,Unripe
+112,2,Unripe,Initial dense,Unripe
+118,2,Unripe,Initial dense,Unripe
+119,2,Unripe,Initial dense,Unripe
+120,2,Unripe,Initial dense,Unripe
+124,2,Unripe,Initial dense,Unripe
+135,2,Unripe,Initial dense,Overripe
+147,2,Unripe,Initial dense,Unripe
+153,2,Unripe,Initial dense,Ripe
+155,2,Unripe,Initial dense,Unripe
+158,2,Unripe,Initial dense,Unripe
+159,2,Unripe,Initial dense,Unripe
+161,2,Unripe,Initial dense,Unripe
+162,2,Unripe,Initial dense,Unripe
+167,2,Unripe,Initial dense,Unripe
+170,2,Unripe,Initial dense,Unripe
+179,2,Unripe,Initial dense,Unripe
+180,2,Unripe,Initial dense,Unripe
+182,2,Unripe,Initial dense,Ripe
+190,2,Unripe,Initial dense,Ripe
+198,2,Unripe,Initial dense,Unripe
+245,2,Unripe,Initial dense,Unripe
+249,2,Unripe,Initial dense,Unripe
+258,2,Unripe,Initial dense,Unripe
+264,2,Unripe,Initial dense,Overripe
+268,2,Unripe,Initial dense,Unripe
+283,2,Unripe,Initial dense,Ripe
+287,2,Unripe,Initial dense,Ripe
+288,2,Unripe,Initial dense,Unripe
+301,2,Unripe,Initial dense,Unripe
+302,2,Unripe,Initial dense,Unripe
+305,2,Unripe,Initial dense,Unripe
+315,2,Unripe,Initial dense,Unripe
+324,2,Unripe,Initial dense,Unripe
+330,2,Unripe,Initial dense,Ripe
+339,2,Unripe,Initial dense,Unripe
+342,2,Ripe,Initial dense,Overripe
+345,2,Ripe,Initial dense,Ripe
+352,2,Ripe,Initial dense,Ripe
+357,2,Ripe,Initial dense,Overripe
+359,2,Ripe,Initial dense,Overripe
+369,2,Ripe,Initial dense,Ripe
+372,2,Ripe,Initial dense,Ripe
+376,2,Ripe,Initial dense,Ripe
+381,2,Ripe,Initial dense,Ripe
+383,2,Ripe,Initial dense,Ripe
+386,2,Ripe,Initial dense,Ripe
+394,2,Ripe,Initial dense,Overripe
+413,2,Ripe,Initial dense,Ripe
+420,2,Ripe,Initial dense,Overripe
+426,2,Ripe,Initial dense,Overripe
+440,2,Ripe,Initial dense,Ripe
+454,2,Ripe,Initial dense,Ripe
+455,2,Ripe,Initial dense,Ripe
+459,2,Ripe,Initial dense,Ripe
+460,2,Ripe,Initial dense,Ripe
+461,2,Ripe,Initial dense,Ripe
+463,2,Ripe,Initial dense,Overripe
+465,2,Ripe,Initial dense,Unripe
+466,2,Ripe,Initial dense,Ripe
+487,2,Ripe,Initial dense,Ripe
+513,2,Ripe,Initial dense,Unripe
+514,2,Ripe,Initial dense,Unripe
+531,2,Ripe,Initial dense,Ripe
+535,2,Ripe,Initial dense,Ripe
+539,2,Ripe,Initial dense,Ripe
+542,2,Ripe,Initial dense,Ripe
+552,2,Ripe,Initial dense,Unripe
+554,2,Ripe,Initial dense,Unripe
+560,2,Ripe,Initial dense,Ripe
+563,2,Ripe,Initial dense,Overripe
+572,2,Ripe,Initial dense,Ripe
+576,2,Ripe,Initial dense,Ripe
+596,2,Ripe,Initial dense,Ripe
+597,2,Ripe,Initial dense,Overripe
+603,2,Ripe,Initial dense,Ripe
+610,2,Ripe,Initial dense,Ripe
+618,2,Ripe,Initial dense,Overripe
+627,2,Ripe,Initial dense,Ripe
+632,2,Ripe,Initial dense,Ripe
+642,2,Ripe,Initial dense,Overripe
+645,2,Ripe,Initial dense,Ripe
+650,2,Ripe,Initial dense,Ripe
+652,2,Ripe,Initial dense,Unripe
+660,2,Ripe,Initial dense,Unripe
+662,2,Ripe,Initial dense,Ripe
+663,2,Ripe,Initial dense,Overripe
+678,2,Ripe,Initial dense,Ripe
+680,2,Ripe,Initial dense,Unripe
+687,2,Ripe,Initial dense,Unripe
+701,2,Ripe,Initial dense,Ripe
+702,2,Ripe,Initial dense,Ripe
+704,2,Ripe,Initial dense,Ripe
+709,2,Ripe,Initial dense,Ripe
+712,2,Ripe,Initial dense,Overripe
+714,2,Ripe,Initial dense,Ripe
+726,2,Ripe,Initial dense,Ripe
+739,2,Ripe,Initial dense,Ripe
+741,2,Ripe,Initial dense,Ripe
+747,2,Ripe,Initial dense,Overripe
+748,2,Ripe,Initial dense,Overripe
+756,2,Ripe,Initial dense,Ripe
+760,2,Ripe,Initial dense,Ripe
+763,2,Ripe,Initial dense,Ripe
+778,2,Ripe,Initial dense,Ripe
+780,2,Ripe,Initial dense,Ripe
+788,2,Overripe,Initial dense,Overripe
+789,2,Overripe,Initial dense,Overripe
+803,2,Overripe,Initial dense,Unripe
+805,2,Overripe,Initial dense,Overripe
+809,2,Overripe,Initial dense,Unripe
+812,2,Overripe,Initial dense,Ripe
+813,2,Overripe,Initial dense,Unripe
+818,2,Overripe,Initial dense,Overripe
+820,2,Overripe,Initial dense,Unripe
+835,2,Overripe,Initial dense,Overripe
+838,2,Overripe,Initial dense,Overripe
+844,2,Overripe,Initial dense,Overripe
+845,2,Overripe,Initial dense,Overripe
+846,2,Overripe,Initial dense,Overripe
+850,2,Overripe,Initial dense,Overripe
+864,2,Overripe,Initial dense,Ripe
+869,2,Overripe,Initial dense,Overripe
+870,2,Overripe,Initial dense,Overripe
+877,2,Overripe,Initial dense,Overripe
+878,2,Overripe,Initial dense,Overripe
+880,2,Overripe,Initial dense,Overripe
+883,2,Overripe,Initial dense,Overripe
+884,2,Overripe,Initial dense,Overripe
+891,2,Overripe,Initial dense,Overripe
+899,2,Overripe,Initial dense,Overripe
+904,2,Overripe,Initial dense,Overripe
+907,2,Overripe,Initial dense,Overripe
+909,2,Overripe,Initial dense,Overripe
+918,2,Overripe,Initial dense,Overripe
+933,2,Overripe,Initial dense,Overripe
+936,2,Overripe,Initial dense,Ripe
+941,2,Overripe,Initial dense,Ripe
+944,2,Overripe,Initial dense,Overripe
+948,2,Overripe,Initial dense,Ripe
+949,2,Overripe,Initial dense,Overripe
+955,2,Overripe,Initial dense,Overripe
+973,2,Overripe,Initial dense,Overripe
+974,2,Overripe,Initial dense,Ripe
+978,2,Overripe,Initial dense,Overripe
+979,2,Overripe,Initial dense,Overripe
+982,2,Overripe,Initial dense,Overripe
+1015,2,Overripe,Initial dense,Ripe
+1026,2,Overripe,Initial dense,Ripe
+1027,2,Overripe,Initial dense,Ripe
+1029,2,Overripe,Initial dense,Ripe
+1031,2,Overripe,Initial dense,Ripe
+1053,2,Overripe,Initial dense,Overripe
+1057,2,Overripe,Initial dense,Overripe
+1059,2,Overripe,Initial dense,Unripe
+1070,2,Overripe,Initial dense,Ripe
+1074,2,Overripe,Initial dense,Overripe
+1076,2,Overripe,Initial dense,Ripe
+1077,2,Overripe,Initial dense,Overripe
+1099,2,Overripe,Initial dense,Overripe
+1115,2,Overripe,Initial dense,Overripe
+1118,2,Overripe,Initial dense,Overripe
+1125,2,Overripe,Initial dense,Overripe
+1131,2,Overripe,Initial dense,Overripe
+1142,2,Overripe,Initial dense,Overripe
+1144,2,Overripe,Initial dense,Overripe
+1157,2,Overripe,Initial dense,Overripe
+1166,2,Overripe,Initial dense,Overripe
+1167,2,Overripe,Initial dense,Overripe
+1173,2,Overripe,Initial dense,Overripe
+1179,2,Overripe,Initial dense,Ripe
+1184,2,Overripe,Initial dense,Overripe
+1201,2,Overripe,Initial dense,Overripe
+1205,2,Overripe,Initial dense,Overripe
+1208,2,Overripe,Initial dense,Overripe
+1216,2,Overripe,Initial dense,Overripe
+1218,2,Overripe,Initial dense,Overripe
+6,2,Unripe,Tuned dense,Unripe
+7,2,Unripe,Tuned dense,Unripe
+10,2,Unripe,Tuned dense,Unripe
+12,2,Unripe,Tuned dense,Unripe
+13,2,Unripe,Tuned dense,Unripe
+14,2,Unripe,Tuned dense,Unripe
+25,2,Unripe,Tuned dense,Unripe
+35,2,Unripe,Tuned dense,Unripe
+43,2,Unripe,Tuned dense,Unripe
+51,2,Unripe,Tuned dense,Unripe
+73,2,Unripe,Tuned dense,Unripe
+77,2,Unripe,Tuned dense,Unripe
+78,2,Unripe,Tuned dense,Unripe
+84,2,Unripe,Tuned dense,Unripe
+85,2,Unripe,Tuned dense,Unripe
+95,2,Unripe,Tuned dense,Unripe
+99,2,Unripe,Tuned dense,Unripe
+105,2,Unripe,Tuned dense,Unripe
+109,2,Unripe,Tuned dense,Unripe
+112,2,Unripe,Tuned dense,Unripe
+118,2,Unripe,Tuned dense,Unripe
+119,2,Unripe,Tuned dense,Unripe
+120,2,Unripe,Tuned dense,Unripe
+124,2,Unripe,Tuned dense,Unripe
+135,2,Unripe,Tuned dense,Unripe
+147,2,Unripe,Tuned dense,Unripe
+153,2,Unripe,Tuned dense,Ripe
+155,2,Unripe,Tuned dense,Unripe
+158,2,Unripe,Tuned dense,Unripe
+159,2,Unripe,Tuned dense,Unripe
+161,2,Unripe,Tuned dense,Unripe
+162,2,Unripe,Tuned dense,Unripe
+167,2,Unripe,Tuned dense,Unripe
+170,2,Unripe,Tuned dense,Unripe
+179,2,Unripe,Tuned dense,Unripe
+180,2,Unripe,Tuned dense,Unripe
+182,2,Unripe,Tuned dense,Unripe
+190,2,Unripe,Tuned dense,Unripe
+198,2,Unripe,Tuned dense,Unripe
+245,2,Unripe,Tuned dense,Unripe
+249,2,Unripe,Tuned dense,Unripe
+258,2,Unripe,Tuned dense,Unripe
+264,2,Unripe,Tuned dense,Unripe
+268,2,Unripe,Tuned dense,Unripe
+283,2,Unripe,Tuned dense,Unripe
+287,2,Unripe,Tuned dense,Ripe
+288,2,Unripe,Tuned dense,Unripe
+301,2,Unripe,Tuned dense,Unripe
+302,2,Unripe,Tuned dense,Unripe
+305,2,Unripe,Tuned dense,Unripe
+315,2,Unripe,Tuned dense,Unripe
+324,2,Unripe,Tuned dense,Unripe
+330,2,Unripe,Tuned dense,Unripe
+339,2,Unripe,Tuned dense,Unripe
+342,2,Ripe,Tuned dense,Ripe
+345,2,Ripe,Tuned dense,Ripe
+352,2,Ripe,Tuned dense,Ripe
+357,2,Ripe,Tuned dense,Ripe
+359,2,Ripe,Tuned dense,Ripe
+369,2,Ripe,Tuned dense,Ripe
+372,2,Ripe,Tuned dense,Ripe
+376,2,Ripe,Tuned dense,Ripe
+381,2,Ripe,Tuned dense,Ripe
+383,2,Ripe,Tuned dense,Ripe
+386,2,Ripe,Tuned dense,Ripe
+394,2,Ripe,Tuned dense,Ripe
+413,2,Ripe,Tuned dense,Ripe
+420,2,Ripe,Tuned dense,Ripe
+426,2,Ripe,Tuned dense,Ripe
+440,2,Ripe,Tuned dense,Ripe
+454,2,Ripe,Tuned dense,Ripe
+455,2,Ripe,Tuned dense,Ripe
+459,2,Ripe,Tuned dense,Ripe
+460,2,Ripe,Tuned dense,Ripe
+461,2,Ripe,Tuned dense,Ripe
+463,2,Ripe,Tuned dense,Ripe
+465,2,Ripe,Tuned dense,Ripe
+466,2,Ripe,Tuned dense,Ripe
+487,2,Ripe,Tuned dense,Ripe
+513,2,Ripe,Tuned dense,Overripe
+514,2,Ripe,Tuned dense,Overripe
+531,2,Ripe,Tuned dense,Ripe
+535,2,Ripe,Tuned dense,Ripe
+539,2,Ripe,Tuned dense,Ripe
+542,2,Ripe,Tuned dense,Ripe
+552,2,Ripe,Tuned dense,Ripe
+554,2,Ripe,Tuned dense,Ripe
+560,2,Ripe,Tuned dense,Ripe
+563,2,Ripe,Tuned dense,Overripe
+572,2,Ripe,Tuned dense,Ripe
+576,2,Ripe,Tuned dense,Ripe
+596,2,Ripe,Tuned dense,Ripe
+597,2,Ripe,Tuned dense,Ripe
+603,2,Ripe,Tuned dense,Ripe
+610,2,Ripe,Tuned dense,Ripe
+618,2,Ripe,Tuned dense,Ripe
+627,2,Ripe,Tuned dense,Ripe
+632,2,Ripe,Tuned dense,Ripe
+642,2,Ripe,Tuned dense,Ripe
+645,2,Ripe,Tuned dense,Ripe
+650,2,Ripe,Tuned dense,Ripe
+652,2,Ripe,Tuned dense,Ripe
+660,2,Ripe,Tuned dense,Ripe
+662,2,Ripe,Tuned dense,Ripe
+663,2,Ripe,Tuned dense,Ripe
+678,2,Ripe,Tuned dense,Unripe
+680,2,Ripe,Tuned dense,Unripe
+687,2,Ripe,Tuned dense,Unripe
+701,2,Ripe,Tuned dense,Ripe
+702,2,Ripe,Tuned dense,Overripe
+704,2,Ripe,Tuned dense,Overripe
+709,2,Ripe,Tuned dense,Ripe
+712,2,Ripe,Tuned dense,Ripe
+714,2,Ripe,Tuned dense,Overripe
+726,2,Ripe,Tuned dense,Ripe
+739,2,Ripe,Tuned dense,Overripe
+741,2,Ripe,Tuned dense,Ripe
+747,2,Ripe,Tuned dense,Overripe
+748,2,Ripe,Tuned dense,Ripe
+756,2,Ripe,Tuned dense,Ripe
+760,2,Ripe,Tuned dense,Overripe
+763,2,Ripe,Tuned dense,Ripe
+778,2,Ripe,Tuned dense,Ripe
+780,2,Ripe,Tuned dense,Ripe
+788,2,Overripe,Tuned dense,Overripe
+789,2,Overripe,Tuned dense,Overripe
+803,2,Overripe,Tuned dense,Unripe
+805,2,Overripe,Tuned dense,Ripe
+809,2,Overripe,Tuned dense,Overripe
+812,2,Overripe,Tuned dense,Overripe
+813,2,Overripe,Tuned dense,Overripe
+818,2,Overripe,Tuned dense,Overripe
+820,2,Overripe,Tuned dense,Overripe
+835,2,Overripe,Tuned dense,Overripe
+838,2,Overripe,Tuned dense,Overripe
+844,2,Overripe,Tuned dense,Overripe
+845,2,Overripe,Tuned dense,Overripe
+846,2,Overripe,Tuned dense,Overripe
+850,2,Overripe,Tuned dense,Overripe
+864,2,Overripe,Tuned dense,Overripe
+869,2,Overripe,Tuned dense,Overripe
+870,2,Overripe,Tuned dense,Overripe
+877,2,Overripe,Tuned dense,Overripe
+878,2,Overripe,Tuned dense,Overripe
+880,2,Overripe,Tuned dense,Overripe
+883,2,Overripe,Tuned dense,Overripe
+884,2,Overripe,Tuned dense,Overripe
+891,2,Overripe,Tuned dense,Overripe
+899,2,Overripe,Tuned dense,Overripe
+904,2,Overripe,Tuned dense,Overripe
+907,2,Overripe,Tuned dense,Overripe
+909,2,Overripe,Tuned dense,Overripe
+918,2,Overripe,Tuned dense,Overripe
+933,2,Overripe,Tuned dense,Overripe
+936,2,Overripe,Tuned dense,Overripe
+941,2,Overripe,Tuned dense,Overripe
+944,2,Overripe,Tuned dense,Overripe
+948,2,Overripe,Tuned dense,Overripe
+949,2,Overripe,Tuned dense,Overripe
+955,2,Overripe,Tuned dense,Overripe
+973,2,Overripe,Tuned dense,Ripe
+974,2,Overripe,Tuned dense,Overripe
+978,2,Overripe,Tuned dense,Overripe
+979,2,Overripe,Tuned dense,Overripe
+982,2,Overripe,Tuned dense,Overripe
+1015,2,Overripe,Tuned dense,Overripe
+1026,2,Overripe,Tuned dense,Overripe
+1027,2,Overripe,Tuned dense,Overripe
+1029,2,Overripe,Tuned dense,Overripe
+1031,2,Overripe,Tuned dense,Overripe
+1053,2,Overripe,Tuned dense,Overripe
+1057,2,Overripe,Tuned dense,Overripe
+1059,2,Overripe,Tuned dense,Overripe
+1070,2,Overripe,Tuned dense,Overripe
+1074,2,Overripe,Tuned dense,Overripe
+1076,2,Overripe,Tuned dense,Overripe
+1077,2,Overripe,Tuned dense,Ripe
+1099,2,Overripe,Tuned dense,Overripe
+1115,2,Overripe,Tuned dense,Overripe
+1118,2,Overripe,Tuned dense,Overripe
+1125,2,Overripe,Tuned dense,Overripe
+1131,2,Overripe,Tuned dense,Overripe
+1142,2,Overripe,Tuned dense,Overripe
+1144,2,Overripe,Tuned dense,Overripe
+1157,2,Overripe,Tuned dense,Overripe
+1166,2,Overripe,Tuned dense,Overripe
+1167,2,Overripe,Tuned dense,Overripe
+1173,2,Overripe,Tuned dense,Overripe
+1179,2,Overripe,Tuned dense,Overripe
+1184,2,Overripe,Tuned dense,Overripe
+1201,2,Overripe,Tuned dense,Overripe
+1205,2,Overripe,Tuned dense,Overripe
+1208,2,Overripe,Tuned dense,Overripe
+1216,2,Overripe,Tuned dense,Overripe
+1218,2,Overripe,Tuned dense,Overripe
+0,3,Unripe,Logistic,Overripe
+3,3,Unripe,Logistic,Unripe
+5,3,Unripe,Logistic,Unripe
+8,3,Unripe,Logistic,Ripe
+11,3,Unripe,Logistic,Unripe
+16,3,Unripe,Logistic,Unripe
+18,3,Unripe,Logistic,Unripe
+19,3,Unripe,Logistic,Ripe
+24,3,Unripe,Logistic,Unripe
+31,3,Unripe,Logistic,Unripe
+32,3,Unripe,Logistic,Unripe
+34,3,Unripe,Logistic,Unripe
+63,3,Unripe,Logistic,Unripe
+70,3,Unripe,Logistic,Unripe
+74,3,Unripe,Logistic,Unripe
+83,3,Unripe,Logistic,Unripe
+88,3,Unripe,Logistic,Unripe
+96,3,Unripe,Logistic,Unripe
+97,3,Unripe,Logistic,Unripe
+100,3,Unripe,Logistic,Unripe
+106,3,Unripe,Logistic,Unripe
+113,3,Unripe,Logistic,Unripe
+115,3,Unripe,Logistic,Unripe
+125,3,Unripe,Logistic,Unripe
+140,3,Unripe,Logistic,Unripe
+143,3,Unripe,Logistic,Unripe
+148,3,Unripe,Logistic,Unripe
+149,3,Unripe,Logistic,Unripe
+163,3,Unripe,Logistic,Unripe
+165,3,Unripe,Logistic,Unripe
+176,3,Unripe,Logistic,Ripe
+184,3,Unripe,Logistic,Ripe
+203,3,Unripe,Logistic,Unripe
+205,3,Unripe,Logistic,Overripe
+207,3,Unripe,Logistic,Unripe
+214,3,Unripe,Logistic,Unripe
+217,3,Unripe,Logistic,Ripe
+220,3,Unripe,Logistic,Unripe
+222,3,Unripe,Logistic,Unripe
+230,3,Unripe,Logistic,Unripe
+243,3,Unripe,Logistic,Unripe
+247,3,Unripe,Logistic,Unripe
+251,3,Unripe,Logistic,Unripe
+257,3,Unripe,Logistic,Unripe
+262,3,Unripe,Logistic,Overripe
+263,3,Unripe,Logistic,Unripe
+274,3,Unripe,Logistic,Ripe
+276,3,Unripe,Logistic,Ripe
+279,3,Unripe,Logistic,Unripe
+294,3,Unripe,Logistic,Unripe
+311,3,Unripe,Logistic,Ripe
+325,3,Unripe,Logistic,Unripe
+331,3,Unripe,Logistic,Unripe
+333,3,Unripe,Logistic,Unripe
+337,3,Unripe,Logistic,Unripe
+346,3,Ripe,Logistic,Ripe
+358,3,Ripe,Logistic,Ripe
+360,3,Ripe,Logistic,Overripe
+362,3,Ripe,Logistic,Overripe
+396,3,Ripe,Logistic,Ripe
+401,3,Ripe,Logistic,Overripe
+403,3,Ripe,Logistic,Ripe
+405,3,Ripe,Logistic,Unripe
+406,3,Ripe,Logistic,Unripe
+415,3,Ripe,Logistic,Ripe
+418,3,Ripe,Logistic,Overripe
+424,3,Ripe,Logistic,Ripe
+438,3,Ripe,Logistic,Ripe
+442,3,Ripe,Logistic,Overripe
+447,3,Ripe,Logistic,Ripe
+453,3,Ripe,Logistic,Overripe
+457,3,Ripe,Logistic,Ripe
+458,3,Ripe,Logistic,Overripe
+462,3,Ripe,Logistic,Ripe
+470,3,Ripe,Logistic,Ripe
+473,3,Ripe,Logistic,Overripe
+475,3,Ripe,Logistic,Ripe
+477,3,Ripe,Logistic,Overripe
+478,3,Ripe,Logistic,Ripe
+479,3,Ripe,Logistic,Ripe
+483,3,Ripe,Logistic,Ripe
+485,3,Ripe,Logistic,Ripe
+489,3,Ripe,Logistic,Ripe
+493,3,Ripe,Logistic,Ripe
+495,3,Ripe,Logistic,Ripe
+524,3,Ripe,Logistic,Ripe
+526,3,Ripe,Logistic,Ripe
+527,3,Ripe,Logistic,Ripe
+528,3,Ripe,Logistic,Overripe
+545,3,Ripe,Logistic,Ripe
+546,3,Ripe,Logistic,Overripe
+549,3,Ripe,Logistic,Ripe
+562,3,Ripe,Logistic,Unripe
+564,3,Ripe,Logistic,Overripe
+599,3,Ripe,Logistic,Ripe
+604,3,Ripe,Logistic,Overripe
+609,3,Ripe,Logistic,Ripe
+612,3,Ripe,Logistic,Overripe
+615,3,Ripe,Logistic,Overripe
+619,3,Ripe,Logistic,Unripe
+629,3,Ripe,Logistic,Overripe
+631,3,Ripe,Logistic,Ripe
+637,3,Ripe,Logistic,Ripe
+644,3,Ripe,Logistic,Ripe
+648,3,Ripe,Logistic,Ripe
+656,3,Ripe,Logistic,Ripe
+659,3,Ripe,Logistic,Ripe
+668,3,Ripe,Logistic,Ripe
+669,3,Ripe,Logistic,Ripe
+676,3,Ripe,Logistic,Ripe
+677,3,Ripe,Logistic,Ripe
+690,3,Ripe,Logistic,Ripe
+694,3,Ripe,Logistic,Ripe
+697,3,Ripe,Logistic,Ripe
+708,3,Ripe,Logistic,Ripe
+713,3,Ripe,Logistic,Overripe
+715,3,Ripe,Logistic,Ripe
+720,3,Ripe,Logistic,Ripe
+723,3,Ripe,Logistic,Ripe
+729,3,Ripe,Logistic,Ripe
+734,3,Ripe,Logistic,Overripe
+743,3,Ripe,Logistic,Overripe
+745,3,Ripe,Logistic,Ripe
+759,3,Ripe,Logistic,Overripe
+776,3,Ripe,Logistic,Ripe
+797,3,Overripe,Logistic,Overripe
+804,3,Overripe,Logistic,Overripe
+815,3,Overripe,Logistic,Unripe
+816,3,Overripe,Logistic,Overripe
+817,3,Overripe,Logistic,Overripe
+819,3,Overripe,Logistic,Overripe
+852,3,Overripe,Logistic,Overripe
+854,3,Overripe,Logistic,Overripe
+859,3,Overripe,Logistic,Overripe
+861,3,Overripe,Logistic,Overripe
+871,3,Overripe,Logistic,Overripe
+875,3,Overripe,Logistic,Overripe
+882,3,Overripe,Logistic,Overripe
+886,3,Overripe,Logistic,Overripe
+890,3,Overripe,Logistic,Overripe
+906,3,Overripe,Logistic,Overripe
+911,3,Overripe,Logistic,Overripe
+921,3,Overripe,Logistic,Overripe
+928,3,Overripe,Logistic,Overripe
+930,3,Overripe,Logistic,Overripe
+932,3,Overripe,Logistic,Ripe
+934,3,Overripe,Logistic,Ripe
+945,3,Overripe,Logistic,Overripe
+947,3,Overripe,Logistic,Overripe
+954,3,Overripe,Logistic,Ripe
+956,3,Overripe,Logistic,Ripe
+958,3,Overripe,Logistic,Ripe
+959,3,Overripe,Logistic,Ripe
+961,3,Overripe,Logistic,Ripe
+969,3,Overripe,Logistic,Ripe
+970,3,Overripe,Logistic,Ripe
+972,3,Overripe,Logistic,Ripe
+987,3,Overripe,Logistic,Ripe
+988,3,Overripe,Logistic,Ripe
+999,3,Overripe,Logistic,Ripe
+1001,3,Overripe,Logistic,Overripe
+1003,3,Overripe,Logistic,Overripe
+1005,3,Overripe,Logistic,Overripe
+1006,3,Overripe,Logistic,Overripe
+1012,3,Overripe,Logistic,Overripe
+1019,3,Overripe,Logistic,Ripe
+1022,3,Overripe,Logistic,Ripe
+1023,3,Overripe,Logistic,Overripe
+1024,3,Overripe,Logistic,Ripe
+1038,3,Overripe,Logistic,Ripe
+1046,3,Overripe,Logistic,Overripe
+1056,3,Overripe,Logistic,Ripe
+1060,3,Overripe,Logistic,Ripe
+1061,3,Overripe,Logistic,Overripe
+1066,3,Overripe,Logistic,Overripe
+1079,3,Overripe,Logistic,Overripe
+1088,3,Overripe,Logistic,Overripe
+1090,3,Overripe,Logistic,Ripe
+1101,3,Overripe,Logistic,Overripe
+1105,3,Overripe,Logistic,Overripe
+1113,3,Overripe,Logistic,Overripe
+1119,3,Overripe,Logistic,Overripe
+1127,3,Overripe,Logistic,Overripe
+1145,3,Overripe,Logistic,Ripe
+1151,3,Overripe,Logistic,Overripe
+1155,3,Overripe,Logistic,Ripe
+1158,3,Overripe,Logistic,Overripe
+1159,3,Overripe,Logistic,Ripe
+1162,3,Overripe,Logistic,Overripe
+1172,3,Overripe,Logistic,Overripe
+1191,3,Overripe,Logistic,Overripe
+1195,3,Overripe,Logistic,Overripe
+1204,3,Overripe,Logistic,Overripe
+1210,3,Overripe,Logistic,Overripe
+1215,3,Overripe,Logistic,Overripe
+0,3,Unripe,Colour logistic,Unripe
+3,3,Unripe,Colour logistic,Unripe
+5,3,Unripe,Colour logistic,Unripe
+8,3,Unripe,Colour logistic,Unripe
+11,3,Unripe,Colour logistic,Unripe
+16,3,Unripe,Colour logistic,Unripe
+18,3,Unripe,Colour logistic,Unripe
+19,3,Unripe,Colour logistic,Unripe
+24,3,Unripe,Colour logistic,Unripe
+31,3,Unripe,Colour logistic,Unripe
+32,3,Unripe,Colour logistic,Unripe
+34,3,Unripe,Colour logistic,Unripe
+63,3,Unripe,Colour logistic,Unripe
+70,3,Unripe,Colour logistic,Unripe
+74,3,Unripe,Colour logistic,Unripe
+83,3,Unripe,Colour logistic,Unripe
+88,3,Unripe,Colour logistic,Unripe
+96,3,Unripe,Colour logistic,Unripe
+97,3,Unripe,Colour logistic,Unripe
+100,3,Unripe,Colour logistic,Unripe
+106,3,Unripe,Colour logistic,Unripe
+113,3,Unripe,Colour logistic,Unripe
+115,3,Unripe,Colour logistic,Overripe
+125,3,Unripe,Colour logistic,Unripe
+140,3,Unripe,Colour logistic,Unripe
+143,3,Unripe,Colour logistic,Unripe
+148,3,Unripe,Colour logistic,Unripe
+149,3,Unripe,Colour logistic,Unripe
+163,3,Unripe,Colour logistic,Unripe
+165,3,Unripe,Colour logistic,Unripe
+176,3,Unripe,Colour logistic,Unripe
+184,3,Unripe,Colour logistic,Unripe
+203,3,Unripe,Colour logistic,Unripe
+205,3,Unripe,Colour logistic,Unripe
+207,3,Unripe,Colour logistic,Unripe
+214,3,Unripe,Colour logistic,Unripe
+217,3,Unripe,Colour logistic,Ripe
+220,3,Unripe,Colour logistic,Unripe
+222,3,Unripe,Colour logistic,Unripe
+230,3,Unripe,Colour logistic,Unripe
+243,3,Unripe,Colour logistic,Unripe
+247,3,Unripe,Colour logistic,Unripe
+251,3,Unripe,Colour logistic,Unripe
+257,3,Unripe,Colour logistic,Unripe
+262,3,Unripe,Colour logistic,Unripe
+263,3,Unripe,Colour logistic,Unripe
+274,3,Unripe,Colour logistic,Unripe
+276,3,Unripe,Colour logistic,Unripe
+279,3,Unripe,Colour logistic,Ripe
+294,3,Unripe,Colour logistic,Ripe
+311,3,Unripe,Colour logistic,Ripe
+325,3,Unripe,Colour logistic,Unripe
+331,3,Unripe,Colour logistic,Unripe
+333,3,Unripe,Colour logistic,Ripe
+337,3,Unripe,Colour logistic,Unripe
+346,3,Ripe,Colour logistic,Ripe
+358,3,Ripe,Colour logistic,Ripe
+360,3,Ripe,Colour logistic,Ripe
+362,3,Ripe,Colour logistic,Ripe
+396,3,Ripe,Colour logistic,Ripe
+401,3,Ripe,Colour logistic,Ripe
+403,3,Ripe,Colour logistic,Ripe
+405,3,Ripe,Colour logistic,Overripe
+406,3,Ripe,Colour logistic,Overripe
+415,3,Ripe,Colour logistic,Ripe
+418,3,Ripe,Colour logistic,Overripe
+424,3,Ripe,Colour logistic,Ripe
+438,3,Ripe,Colour logistic,Ripe
+442,3,Ripe,Colour logistic,Ripe
+447,3,Ripe,Colour logistic,Ripe
+453,3,Ripe,Colour logistic,Ripe
+457,3,Ripe,Colour logistic,Ripe
+458,3,Ripe,Colour logistic,Ripe
+462,3,Ripe,Colour logistic,Ripe
+470,3,Ripe,Colour logistic,Ripe
+473,3,Ripe,Colour logistic,Ripe
+475,3,Ripe,Colour logistic,Ripe
+477,3,Ripe,Colour logistic,Unripe
+478,3,Ripe,Colour logistic,Ripe
+479,3,Ripe,Colour logistic,Ripe
+483,3,Ripe,Colour logistic,Ripe
+485,3,Ripe,Colour logistic,Ripe
+489,3,Ripe,Colour logistic,Ripe
+493,3,Ripe,Colour logistic,Ripe
+495,3,Ripe,Colour logistic,Ripe
+524,3,Ripe,Colour logistic,Ripe
+526,3,Ripe,Colour logistic,Overripe
+527,3,Ripe,Colour logistic,Overripe
+528,3,Ripe,Colour logistic,Overripe
+545,3,Ripe,Colour logistic,Ripe
+546,3,Ripe,Colour logistic,Ripe
+549,3,Ripe,Colour logistic,Ripe
+562,3,Ripe,Colour logistic,Ripe
+564,3,Ripe,Colour logistic,Ripe
+599,3,Ripe,Colour logistic,Ripe
+604,3,Ripe,Colour logistic,Overripe
+609,3,Ripe,Colour logistic,Ripe
+612,3,Ripe,Colour logistic,Ripe
+615,3,Ripe,Colour logistic,Unripe
+619,3,Ripe,Colour logistic,Ripe
+629,3,Ripe,Colour logistic,Ripe
+631,3,Ripe,Colour logistic,Ripe
+637,3,Ripe,Colour logistic,Ripe
+644,3,Ripe,Colour logistic,Ripe
+648,3,Ripe,Colour logistic,Ripe
+656,3,Ripe,Colour logistic,Ripe
+659,3,Ripe,Colour logistic,Ripe
+668,3,Ripe,Colour logistic,Ripe
+669,3,Ripe,Colour logistic,Ripe
+676,3,Ripe,Colour logistic,Ripe
+677,3,Ripe,Colour logistic,Ripe
+690,3,Ripe,Colour logistic,Ripe
+694,3,Ripe,Colour logistic,Ripe
+697,3,Ripe,Colour logistic,Ripe
+708,3,Ripe,Colour logistic,Ripe
+713,3,Ripe,Colour logistic,Ripe
+715,3,Ripe,Colour logistic,Ripe
+720,3,Ripe,Colour logistic,Ripe
+723,3,Ripe,Colour logistic,Ripe
+729,3,Ripe,Colour logistic,Ripe
+734,3,Ripe,Colour logistic,Ripe
+743,3,Ripe,Colour logistic,Ripe
+745,3,Ripe,Colour logistic,Overripe
+759,3,Ripe,Colour logistic,Ripe
+776,3,Ripe,Colour logistic,Overripe
+797,3,Overripe,Colour logistic,Overripe
+804,3,Overripe,Colour logistic,Overripe
+815,3,Overripe,Colour logistic,Overripe
+816,3,Overripe,Colour logistic,Overripe
+817,3,Overripe,Colour logistic,Overripe
+819,3,Overripe,Colour logistic,Overripe
+852,3,Overripe,Colour logistic,Overripe
+854,3,Overripe,Colour logistic,Overripe
+859,3,Overripe,Colour logistic,Overripe
+861,3,Overripe,Colour logistic,Overripe
+871,3,Overripe,Colour logistic,Overripe
+875,3,Overripe,Colour logistic,Overripe
+882,3,Overripe,Colour logistic,Overripe
+886,3,Overripe,Colour logistic,Overripe
+890,3,Overripe,Colour logistic,Unripe
+906,3,Overripe,Colour logistic,Overripe
+911,3,Overripe,Colour logistic,Overripe
+921,3,Overripe,Colour logistic,Overripe
+928,3,Overripe,Colour logistic,Overripe
+930,3,Overripe,Colour logistic,Overripe
+932,3,Overripe,Colour logistic,Overripe
+934,3,Overripe,Colour logistic,Overripe
+945,3,Overripe,Colour logistic,Overripe
+947,3,Overripe,Colour logistic,Overripe
+954,3,Overripe,Colour logistic,Overripe
+956,3,Overripe,Colour logistic,Overripe
+958,3,Overripe,Colour logistic,Overripe
+959,3,Overripe,Colour logistic,Overripe
+961,3,Overripe,Colour logistic,Overripe
+969,3,Overripe,Colour logistic,Overripe
+970,3,Overripe,Colour logistic,Overripe
+972,3,Overripe,Colour logistic,Overripe
+987,3,Overripe,Colour logistic,Overripe
+988,3,Overripe,Colour logistic,Overripe
+999,3,Overripe,Colour logistic,Overripe
+1001,3,Overripe,Colour logistic,Overripe
+1003,3,Overripe,Colour logistic,Overripe
+1005,3,Overripe,Colour logistic,Overripe
+1006,3,Overripe,Colour logistic,Overripe
+1012,3,Overripe,Colour logistic,Overripe
+1019,3,Overripe,Colour logistic,Overripe
+1022,3,Overripe,Colour logistic,Overripe
+1023,3,Overripe,Colour logistic,Overripe
+1024,3,Overripe,Colour logistic,Overripe
+1038,3,Overripe,Colour logistic,Ripe
+1046,3,Overripe,Colour logistic,Overripe
+1056,3,Overripe,Colour logistic,Overripe
+1060,3,Overripe,Colour logistic,Overripe
+1061,3,Overripe,Colour logistic,Overripe
+1066,3,Overripe,Colour logistic,Overripe
+1079,3,Overripe,Colour logistic,Overripe
+1088,3,Overripe,Colour logistic,Ripe
+1090,3,Overripe,Colour logistic,Ripe
+1101,3,Overripe,Colour logistic,Overripe
+1105,3,Overripe,Colour logistic,Overripe
+1113,3,Overripe,Colour logistic,Overripe
+1119,3,Overripe,Colour logistic,Overripe
+1127,3,Overripe,Colour logistic,Overripe
+1145,3,Overripe,Colour logistic,Overripe
+1151,3,Overripe,Colour logistic,Overripe
+1155,3,Overripe,Colour logistic,Overripe
+1158,3,Overripe,Colour logistic,Overripe
+1159,3,Overripe,Colour logistic,Overripe
+1162,3,Overripe,Colour logistic,Overripe
+1172,3,Overripe,Colour logistic,Overripe
+1191,3,Overripe,Colour logistic,Overripe
+1195,3,Overripe,Colour logistic,Overripe
+1204,3,Overripe,Colour logistic,Overripe
+1210,3,Overripe,Colour logistic,Overripe
+1215,3,Overripe,Colour logistic,Overripe
+0,3,Unripe,Initial dense,Overripe
+3,3,Unripe,Initial dense,Unripe
+5,3,Unripe,Initial dense,Unripe
+8,3,Unripe,Initial dense,Overripe
+11,3,Unripe,Initial dense,Unripe
+16,3,Unripe,Initial dense,Unripe
+18,3,Unripe,Initial dense,Unripe
+19,3,Unripe,Initial dense,Unripe
+24,3,Unripe,Initial dense,Unripe
+31,3,Unripe,Initial dense,Unripe
+32,3,Unripe,Initial dense,Unripe
+34,3,Unripe,Initial dense,Unripe
+63,3,Unripe,Initial dense,Unripe
+70,3,Unripe,Initial dense,Unripe
+74,3,Unripe,Initial dense,Unripe
+83,3,Unripe,Initial dense,Unripe
+88,3,Unripe,Initial dense,Unripe
+96,3,Unripe,Initial dense,Unripe
+97,3,Unripe,Initial dense,Unripe
+100,3,Unripe,Initial dense,Unripe
+106,3,Unripe,Initial dense,Unripe
+113,3,Unripe,Initial dense,Unripe
+115,3,Unripe,Initial dense,Overripe
+125,3,Unripe,Initial dense,Unripe
+140,3,Unripe,Initial dense,Unripe
+143,3,Unripe,Initial dense,Unripe
+148,3,Unripe,Initial dense,Unripe
+149,3,Unripe,Initial dense,Unripe
+163,3,Unripe,Initial dense,Unripe
+165,3,Unripe,Initial dense,Unripe
+176,3,Unripe,Initial dense,Unripe
+184,3,Unripe,Initial dense,Ripe
+203,3,Unripe,Initial dense,Unripe
+205,3,Unripe,Initial dense,Overripe
+207,3,Unripe,Initial dense,Ripe
+214,3,Unripe,Initial dense,Unripe
+217,3,Unripe,Initial dense,Overripe
+220,3,Unripe,Initial dense,Unripe
+222,3,Unripe,Initial dense,Unripe
+230,3,Unripe,Initial dense,Unripe
+243,3,Unripe,Initial dense,Unripe
+247,3,Unripe,Initial dense,Unripe
+251,3,Unripe,Initial dense,Unripe
+257,3,Unripe,Initial dense,Unripe
+262,3,Unripe,Initial dense,Overripe
+263,3,Unripe,Initial dense,Unripe
+274,3,Unripe,Initial dense,Unripe
+276,3,Unripe,Initial dense,Unripe
+279,3,Unripe,Initial dense,Unripe
+294,3,Unripe,Initial dense,Ripe
+311,3,Unripe,Initial dense,Overripe
+325,3,Unripe,Initial dense,Unripe
+331,3,Unripe,Initial dense,Unripe
+333,3,Unripe,Initial dense,Unripe
+337,3,Unripe,Initial dense,Unripe
+346,3,Ripe,Initial dense,Ripe
+358,3,Ripe,Initial dense,Ripe
+360,3,Ripe,Initial dense,Ripe
+362,3,Ripe,Initial dense,Ripe
+396,3,Ripe,Initial dense,Ripe
+401,3,Ripe,Initial dense,Overripe
+403,3,Ripe,Initial dense,Overripe
+405,3,Ripe,Initial dense,Unripe
+406,3,Ripe,Initial dense,Unripe
+415,3,Ripe,Initial dense,Ripe
+418,3,Ripe,Initial dense,Overripe
+424,3,Ripe,Initial dense,Ripe
+438,3,Ripe,Initial dense,Ripe
+442,3,Ripe,Initial dense,Ripe
+447,3,Ripe,Initial dense,Overripe
+453,3,Ripe,Initial dense,Ripe
+457,3,Ripe,Initial dense,Ripe
+458,3,Ripe,Initial dense,Ripe
+462,3,Ripe,Initial dense,Ripe
+470,3,Ripe,Initial dense,Ripe
+473,3,Ripe,Initial dense,Overripe
+475,3,Ripe,Initial dense,Ripe
+477,3,Ripe,Initial dense,Overripe
+478,3,Ripe,Initial dense,Ripe
+479,3,Ripe,Initial dense,Ripe
+483,3,Ripe,Initial dense,Ripe
+485,3,Ripe,Initial dense,Ripe
+489,3,Ripe,Initial dense,Ripe
+493,3,Ripe,Initial dense,Ripe
+495,3,Ripe,Initial dense,Ripe
+524,3,Ripe,Initial dense,Ripe
+526,3,Ripe,Initial dense,Ripe
+527,3,Ripe,Initial dense,Ripe
+528,3,Ripe,Initial dense,Ripe
+545,3,Ripe,Initial dense,Ripe
+546,3,Ripe,Initial dense,Ripe
+549,3,Ripe,Initial dense,Ripe
+562,3,Ripe,Initial dense,Overripe
+564,3,Ripe,Initial dense,Ripe
+599,3,Ripe,Initial dense,Unripe
+604,3,Ripe,Initial dense,Overripe
+609,3,Ripe,Initial dense,Ripe
+612,3,Ripe,Initial dense,Overripe
+615,3,Ripe,Initial dense,Overripe
+619,3,Ripe,Initial dense,Unripe
+629,3,Ripe,Initial dense,Overripe
+631,3,Ripe,Initial dense,Ripe
+637,3,Ripe,Initial dense,Unripe
+644,3,Ripe,Initial dense,Overripe
+648,3,Ripe,Initial dense,Ripe
+656,3,Ripe,Initial dense,Ripe
+659,3,Ripe,Initial dense,Ripe
+668,3,Ripe,Initial dense,Ripe
+669,3,Ripe,Initial dense,Ripe
+676,3,Ripe,Initial dense,Ripe
+677,3,Ripe,Initial dense,Ripe
+690,3,Ripe,Initial dense,Ripe
+694,3,Ripe,Initial dense,Ripe
+697,3,Ripe,Initial dense,Ripe
+708,3,Ripe,Initial dense,Ripe
+713,3,Ripe,Initial dense,Ripe
+715,3,Ripe,Initial dense,Ripe
+720,3,Ripe,Initial dense,Ripe
+723,3,Ripe,Initial dense,Ripe
+729,3,Ripe,Initial dense,Ripe
+734,3,Ripe,Initial dense,Overripe
+743,3,Ripe,Initial dense,Overripe
+745,3,Ripe,Initial dense,Overripe
+759,3,Ripe,Initial dense,Overripe
+776,3,Ripe,Initial dense,Overripe
+797,3,Overripe,Initial dense,Overripe
+804,3,Overripe,Initial dense,Overripe
+815,3,Overripe,Initial dense,Overripe
+816,3,Overripe,Initial dense,Overripe
+817,3,Overripe,Initial dense,Overripe
+819,3,Overripe,Initial dense,Overripe
+852,3,Overripe,Initial dense,Overripe
+854,3,Overripe,Initial dense,Overripe
+859,3,Overripe,Initial dense,Overripe
+861,3,Overripe,Initial dense,Overripe
+871,3,Overripe,Initial dense,Overripe
+875,3,Overripe,Initial dense,Overripe
+882,3,Overripe,Initial dense,Overripe
+886,3,Overripe,Initial dense,Overripe
+890,3,Overripe,Initial dense,Overripe
+906,3,Overripe,Initial dense,Overripe
+911,3,Overripe,Initial dense,Overripe
+921,3,Overripe,Initial dense,Overripe
+928,3,Overripe,Initial dense,Overripe
+930,3,Overripe,Initial dense,Overripe
+932,3,Overripe,Initial dense,Ripe
+934,3,Overripe,Initial dense,Ripe
+945,3,Overripe,Initial dense,Overripe
+947,3,Overripe,Initial dense,Ripe
+954,3,Overripe,Initial dense,Ripe
+956,3,Overripe,Initial dense,Overripe
+958,3,Overripe,Initial dense,Ripe
+959,3,Overripe,Initial dense,Ripe
+961,3,Overripe,Initial dense,Overripe
+969,3,Overripe,Initial dense,Ripe
+970,3,Overripe,Initial dense,Ripe
+972,3,Overripe,Initial dense,Ripe
+987,3,Overripe,Initial dense,Ripe
+988,3,Overripe,Initial dense,Ripe
+999,3,Overripe,Initial dense,Overripe
+1001,3,Overripe,Initial dense,Ripe
+1003,3,Overripe,Initial dense,Overripe
+1005,3,Overripe,Initial dense,Overripe
+1006,3,Overripe,Initial dense,Overripe
+1012,3,Overripe,Initial dense,Ripe
+1019,3,Overripe,Initial dense,Ripe
+1022,3,Overripe,Initial dense,Ripe
+1023,3,Overripe,Initial dense,Overripe
+1024,3,Overripe,Initial dense,Overripe
+1038,3,Overripe,Initial dense,Ripe
+1046,3,Overripe,Initial dense,Overripe
+1056,3,Overripe,Initial dense,Overripe
+1060,3,Overripe,Initial dense,Ripe
+1061,3,Overripe,Initial dense,Overripe
+1066,3,Overripe,Initial dense,Overripe
+1079,3,Overripe,Initial dense,Overripe
+1088,3,Overripe,Initial dense,Overripe
+1090,3,Overripe,Initial dense,Overripe
+1101,3,Overripe,Initial dense,Overripe
+1105,3,Overripe,Initial dense,Overripe
+1113,3,Overripe,Initial dense,Overripe
+1119,3,Overripe,Initial dense,Overripe
+1127,3,Overripe,Initial dense,Overripe
+1145,3,Overripe,Initial dense,Overripe
+1151,3,Overripe,Initial dense,Overripe
+1155,3,Overripe,Initial dense,Overripe
+1158,3,Overripe,Initial dense,Overripe
+1159,3,Overripe,Initial dense,Ripe
+1162,3,Overripe,Initial dense,Overripe
+1172,3,Overripe,Initial dense,Overripe
+1191,3,Overripe,Initial dense,Overripe
+1195,3,Overripe,Initial dense,Unripe
+1204,3,Overripe,Initial dense,Unripe
+1210,3,Overripe,Initial dense,Overripe
+1215,3,Overripe,Initial dense,Overripe
+0,3,Unripe,Tuned dense,Unripe
+3,3,Unripe,Tuned dense,Unripe
+5,3,Unripe,Tuned dense,Unripe
+8,3,Unripe,Tuned dense,Unripe
+11,3,Unripe,Tuned dense,Unripe
+16,3,Unripe,Tuned dense,Unripe
+18,3,Unripe,Tuned dense,Unripe
+19,3,Unripe,Tuned dense,Unripe
+24,3,Unripe,Tuned dense,Unripe
+31,3,Unripe,Tuned dense,Unripe
+32,3,Unripe,Tuned dense,Unripe
+34,3,Unripe,Tuned dense,Unripe
+63,3,Unripe,Tuned dense,Unripe
+70,3,Unripe,Tuned dense,Unripe
+74,3,Unripe,Tuned dense,Unripe
+83,3,Unripe,Tuned dense,Unripe
+88,3,Unripe,Tuned dense,Unripe
+96,3,Unripe,Tuned dense,Unripe
+97,3,Unripe,Tuned dense,Unripe
+100,3,Unripe,Tuned dense,Unripe
+106,3,Unripe,Tuned dense,Unripe
+113,3,Unripe,Tuned dense,Ripe
+115,3,Unripe,Tuned dense,Overripe
+125,3,Unripe,Tuned dense,Unripe
+140,3,Unripe,Tuned dense,Unripe
+143,3,Unripe,Tuned dense,Unripe
+148,3,Unripe,Tuned dense,Unripe
+149,3,Unripe,Tuned dense,Unripe
+163,3,Unripe,Tuned dense,Unripe
+165,3,Unripe,Tuned dense,Unripe
+176,3,Unripe,Tuned dense,Unripe
+184,3,Unripe,Tuned dense,Unripe
+203,3,Unripe,Tuned dense,Unripe
+205,3,Unripe,Tuned dense,Unripe
+207,3,Unripe,Tuned dense,Unripe
+214,3,Unripe,Tuned dense,Unripe
+217,3,Unripe,Tuned dense,Unripe
+220,3,Unripe,Tuned dense,Unripe
+222,3,Unripe,Tuned dense,Unripe
+230,3,Unripe,Tuned dense,Unripe
+243,3,Unripe,Tuned dense,Unripe
+247,3,Unripe,Tuned dense,Unripe
+251,3,Unripe,Tuned dense,Unripe
+257,3,Unripe,Tuned dense,Unripe
+262,3,Unripe,Tuned dense,Unripe
+263,3,Unripe,Tuned dense,Unripe
+274,3,Unripe,Tuned dense,Unripe
+276,3,Unripe,Tuned dense,Unripe
+279,3,Unripe,Tuned dense,Unripe
+294,3,Unripe,Tuned dense,Ripe
+311,3,Unripe,Tuned dense,Unripe
+325,3,Unripe,Tuned dense,Unripe
+331,3,Unripe,Tuned dense,Unripe
+333,3,Unripe,Tuned dense,Unripe
+337,3,Unripe,Tuned dense,Unripe
+346,3,Ripe,Tuned dense,Ripe
+358,3,Ripe,Tuned dense,Ripe
+360,3,Ripe,Tuned dense,Ripe
+362,3,Ripe,Tuned dense,Ripe
+396,3,Ripe,Tuned dense,Ripe
+401,3,Ripe,Tuned dense,Ripe
+403,3,Ripe,Tuned dense,Ripe
+405,3,Ripe,Tuned dense,Unripe
+406,3,Ripe,Tuned dense,Unripe
+415,3,Ripe,Tuned dense,Ripe
+418,3,Ripe,Tuned dense,Ripe
+424,3,Ripe,Tuned dense,Ripe
+438,3,Ripe,Tuned dense,Ripe
+442,3,Ripe,Tuned dense,Ripe
+447,3,Ripe,Tuned dense,Ripe
+453,3,Ripe,Tuned dense,Ripe
+457,3,Ripe,Tuned dense,Ripe
+458,3,Ripe,Tuned dense,Ripe
+462,3,Ripe,Tuned dense,Ripe
+470,3,Ripe,Tuned dense,Ripe
+473,3,Ripe,Tuned dense,Ripe
+475,3,Ripe,Tuned dense,Ripe
+477,3,Ripe,Tuned dense,Ripe
+478,3,Ripe,Tuned dense,Ripe
+479,3,Ripe,Tuned dense,Ripe
+483,3,Ripe,Tuned dense,Ripe
+485,3,Ripe,Tuned dense,Ripe
+489,3,Ripe,Tuned dense,Ripe
+493,3,Ripe,Tuned dense,Ripe
+495,3,Ripe,Tuned dense,Ripe
+524,3,Ripe,Tuned dense,Ripe
+526,3,Ripe,Tuned dense,Overripe
+527,3,Ripe,Tuned dense,Overripe
+528,3,Ripe,Tuned dense,Ripe
+545,3,Ripe,Tuned dense,Ripe
+546,3,Ripe,Tuned dense,Ripe
+549,3,Ripe,Tuned dense,Ripe
+562,3,Ripe,Tuned dense,Ripe
+564,3,Ripe,Tuned dense,Ripe
+599,3,Ripe,Tuned dense,Ripe
+604,3,Ripe,Tuned dense,Overripe
+609,3,Ripe,Tuned dense,Ripe
+612,3,Ripe,Tuned dense,Overripe
+615,3,Ripe,Tuned dense,Unripe
+619,3,Ripe,Tuned dense,Ripe
+629,3,Ripe,Tuned dense,Ripe
+631,3,Ripe,Tuned dense,Ripe
+637,3,Ripe,Tuned dense,Ripe
+644,3,Ripe,Tuned dense,Ripe
+648,3,Ripe,Tuned dense,Ripe
+656,3,Ripe,Tuned dense,Ripe
+659,3,Ripe,Tuned dense,Ripe
+668,3,Ripe,Tuned dense,Ripe
+669,3,Ripe,Tuned dense,Ripe
+676,3,Ripe,Tuned dense,Ripe
+677,3,Ripe,Tuned dense,Ripe
+690,3,Ripe,Tuned dense,Ripe
+694,3,Ripe,Tuned dense,Ripe
+697,3,Ripe,Tuned dense,Ripe
+708,3,Ripe,Tuned dense,Ripe
+713,3,Ripe,Tuned dense,Ripe
+715,3,Ripe,Tuned dense,Ripe
+720,3,Ripe,Tuned dense,Ripe
+723,3,Ripe,Tuned dense,Ripe
+729,3,Ripe,Tuned dense,Ripe
+734,3,Ripe,Tuned dense,Ripe
+743,3,Ripe,Tuned dense,Ripe
+745,3,Ripe,Tuned dense,Ripe
+759,3,Ripe,Tuned dense,Overripe
+776,3,Ripe,Tuned dense,Ripe
+797,3,Overripe,Tuned dense,Overripe
+804,3,Overripe,Tuned dense,Overripe
+815,3,Overripe,Tuned dense,Overripe
+816,3,Overripe,Tuned dense,Overripe
+817,3,Overripe,Tuned dense,Overripe
+819,3,Overripe,Tuned dense,Overripe
+852,3,Overripe,Tuned dense,Overripe
+854,3,Overripe,Tuned dense,Overripe
+859,3,Overripe,Tuned dense,Overripe
+861,3,Overripe,Tuned dense,Overripe
+871,3,Overripe,Tuned dense,Overripe
+875,3,Overripe,Tuned dense,Overripe
+882,3,Overripe,Tuned dense,Overripe
+886,3,Overripe,Tuned dense,Overripe
+890,3,Overripe,Tuned dense,Overripe
+906,3,Overripe,Tuned dense,Overripe
+911,3,Overripe,Tuned dense,Overripe
+921,3,Overripe,Tuned dense,Overripe
+928,3,Overripe,Tuned dense,Overripe
+930,3,Overripe,Tuned dense,Overripe
+932,3,Overripe,Tuned dense,Overripe
+934,3,Overripe,Tuned dense,Overripe
+945,3,Overripe,Tuned dense,Overripe
+947,3,Overripe,Tuned dense,Ripe
+954,3,Overripe,Tuned dense,Overripe
+956,3,Overripe,Tuned dense,Overripe
+958,3,Overripe,Tuned dense,Overripe
+959,3,Overripe,Tuned dense,Ripe
+961,3,Overripe,Tuned dense,Overripe
+969,3,Overripe,Tuned dense,Overripe
+970,3,Overripe,Tuned dense,Overripe
+972,3,Overripe,Tuned dense,Ripe
+987,3,Overripe,Tuned dense,Ripe
+988,3,Overripe,Tuned dense,Overripe
+999,3,Overripe,Tuned dense,Overripe
+1001,3,Overripe,Tuned dense,Overripe
+1003,3,Overripe,Tuned dense,Overripe
+1005,3,Overripe,Tuned dense,Overripe
+1006,3,Overripe,Tuned dense,Overripe
+1012,3,Overripe,Tuned dense,Overripe
+1019,3,Overripe,Tuned dense,Overripe
+1022,3,Overripe,Tuned dense,Ripe
+1023,3,Overripe,Tuned dense,Ripe
+1024,3,Overripe,Tuned dense,Overripe
+1038,3,Overripe,Tuned dense,Ripe
+1046,3,Overripe,Tuned dense,Overripe
+1056,3,Overripe,Tuned dense,Overripe
+1060,3,Overripe,Tuned dense,Overripe
+1061,3,Overripe,Tuned dense,Overripe
+1066,3,Overripe,Tuned dense,Overripe
+1079,3,Overripe,Tuned dense,Overripe
+1088,3,Overripe,Tuned dense,Overripe
+1090,3,Overripe,Tuned dense,Ripe
+1101,3,Overripe,Tuned dense,Overripe
+1105,3,Overripe,Tuned dense,Overripe
+1113,3,Overripe,Tuned dense,Overripe
+1119,3,Overripe,Tuned dense,Overripe
+1127,3,Overripe,Tuned dense,Overripe
+1145,3,Overripe,Tuned dense,Overripe
+1151,3,Overripe,Tuned dense,Overripe
+1155,3,Overripe,Tuned dense,Overripe
+1158,3,Overripe,Tuned dense,Overripe
+1159,3,Overripe,Tuned dense,Overripe
+1162,3,Overripe,Tuned dense,Overripe
+1172,3,Overripe,Tuned dense,Overripe
+1191,3,Overripe,Tuned dense,Overripe
+1195,3,Overripe,Tuned dense,Overripe
+1204,3,Overripe,Tuned dense,Overripe
+1210,3,Overripe,Tuned dense,Overripe
+1215,3,Overripe,Tuned dense,Overripe
+1,4,Unripe,Logistic,Unripe
+2,4,Unripe,Logistic,Unripe
+15,4,Unripe,Logistic,Overripe
+33,4,Unripe,Logistic,Unripe
+37,4,Unripe,Logistic,Unripe
+58,4,Unripe,Logistic,Unripe
+59,4,Unripe,Logistic,Unripe
+69,4,Unripe,Logistic,Unripe
+76,4,Unripe,Logistic,Overripe
+81,4,Unripe,Logistic,Unripe
+86,4,Unripe,Logistic,Overripe
+90,4,Unripe,Logistic,Unripe
+93,4,Unripe,Logistic,Unripe
+101,4,Unripe,Logistic,Unripe
+104,4,Unripe,Logistic,Unripe
+110,4,Unripe,Logistic,Unripe
+116,4,Unripe,Logistic,Ripe
+129,4,Unripe,Logistic,Overripe
+132,4,Unripe,Logistic,Unripe
+133,4,Unripe,Logistic,Unripe
+138,4,Unripe,Logistic,Overripe
+139,4,Unripe,Logistic,Unripe
+144,4,Unripe,Logistic,Overripe
+145,4,Unripe,Logistic,Ripe
+150,4,Unripe,Logistic,Unripe
+156,4,Unripe,Logistic,Unripe
+164,4,Unripe,Logistic,Ripe
+168,4,Unripe,Logistic,Ripe
+171,4,Unripe,Logistic,Unripe
+175,4,Unripe,Logistic,Unripe
+181,4,Unripe,Logistic,Unripe
+194,4,Unripe,Logistic,Unripe
+201,4,Unripe,Logistic,Unripe
+204,4,Unripe,Logistic,Ripe
+208,4,Unripe,Logistic,Unripe
+209,4,Unripe,Logistic,Unripe
+212,4,Unripe,Logistic,Ripe
+218,4,Unripe,Logistic,Unripe
+227,4,Unripe,Logistic,Unripe
+246,4,Unripe,Logistic,Ripe
+252,4,Unripe,Logistic,Unripe
+278,4,Unripe,Logistic,Ripe
+280,4,Unripe,Logistic,Unripe
+284,4,Unripe,Logistic,Unripe
+285,4,Unripe,Logistic,Ripe
+286,4,Unripe,Logistic,Unripe
+290,4,Unripe,Logistic,Unripe
+297,4,Unripe,Logistic,Ripe
+318,4,Unripe,Logistic,Unripe
+322,4,Unripe,Logistic,Unripe
+332,4,Unripe,Logistic,Unripe
+336,4,Unripe,Logistic,Unripe
+338,4,Unripe,Logistic,Unripe
+340,4,Unripe,Logistic,Unripe
+343,4,Ripe,Logistic,Ripe
+355,4,Ripe,Logistic,Overripe
+363,4,Ripe,Logistic,Unripe
+365,4,Ripe,Logistic,Ripe
+371,4,Ripe,Logistic,Overripe
+388,4,Ripe,Logistic,Ripe
+404,4,Ripe,Logistic,Overripe
+409,4,Ripe,Logistic,Unripe
+417,4,Ripe,Logistic,Ripe
+421,4,Ripe,Logistic,Ripe
+422,4,Ripe,Logistic,Ripe
+431,4,Ripe,Logistic,Overripe
+432,4,Ripe,Logistic,Overripe
+435,4,Ripe,Logistic,Overripe
+448,4,Ripe,Logistic,Ripe
+467,4,Ripe,Logistic,Ripe
+480,4,Ripe,Logistic,Unripe
+490,4,Ripe,Logistic,Unripe
+492,4,Ripe,Logistic,Ripe
+494,4,Ripe,Logistic,Ripe
+501,4,Ripe,Logistic,Ripe
+508,4,Ripe,Logistic,Overripe
+509,4,Ripe,Logistic,Unripe
+530,4,Ripe,Logistic,Ripe
+537,4,Ripe,Logistic,Ripe
+550,4,Ripe,Logistic,Ripe
+551,4,Ripe,Logistic,Ripe
+565,4,Ripe,Logistic,Ripe
+567,4,Ripe,Logistic,Ripe
+573,4,Ripe,Logistic,Overripe
+585,4,Ripe,Logistic,Ripe
+587,4,Ripe,Logistic,Ripe
+589,4,Ripe,Logistic,Overripe
+590,4,Ripe,Logistic,Ripe
+591,4,Ripe,Logistic,Ripe
+595,4,Ripe,Logistic,Ripe
+598,4,Ripe,Logistic,Overripe
+606,4,Ripe,Logistic,Ripe
+608,4,Ripe,Logistic,Ripe
+613,4,Ripe,Logistic,Overripe
+621,4,Ripe,Logistic,Ripe
+623,4,Ripe,Logistic,Ripe
+633,4,Ripe,Logistic,Ripe
+636,4,Ripe,Logistic,Ripe
+641,4,Ripe,Logistic,Ripe
+643,4,Ripe,Logistic,Ripe
+646,4,Ripe,Logistic,Ripe
+655,4,Ripe,Logistic,Ripe
+667,4,Ripe,Logistic,Ripe
+672,4,Ripe,Logistic,Ripe
+673,4,Ripe,Logistic,Ripe
+675,4,Ripe,Logistic,Ripe
+679,4,Ripe,Logistic,Unripe
+683,4,Ripe,Logistic,Overripe
+684,4,Ripe,Logistic,Ripe
+686,4,Ripe,Logistic,Unripe
+688,4,Ripe,Logistic,Ripe
+689,4,Ripe,Logistic,Ripe
+693,4,Ripe,Logistic,Ripe
+696,4,Ripe,Logistic,Ripe
+724,4,Ripe,Logistic,Ripe
+730,4,Ripe,Logistic,Ripe
+732,4,Ripe,Logistic,Ripe
+733,4,Ripe,Logistic,Ripe
+742,4,Ripe,Logistic,Ripe
+746,4,Ripe,Logistic,Ripe
+750,4,Ripe,Logistic,Overripe
+767,4,Ripe,Logistic,Ripe
+768,4,Ripe,Logistic,Ripe
+772,4,Ripe,Logistic,Ripe
+784,4,Overripe,Logistic,Overripe
+785,4,Overripe,Logistic,Overripe
+798,4,Overripe,Logistic,Overripe
+800,4,Overripe,Logistic,Unripe
+801,4,Overripe,Logistic,Overripe
+802,4,Overripe,Logistic,Overripe
+810,4,Overripe,Logistic,Overripe
+828,4,Overripe,Logistic,Overripe
+834,4,Overripe,Logistic,Overripe
+836,4,Overripe,Logistic,Overripe
+843,4,Overripe,Logistic,Overripe
+851,4,Overripe,Logistic,Overripe
+857,4,Overripe,Logistic,Ripe
+865,4,Overripe,Logistic,Overripe
+868,4,Overripe,Logistic,Overripe
+881,4,Overripe,Logistic,Overripe
+888,4,Overripe,Logistic,Overripe
+889,4,Overripe,Logistic,Overripe
+898,4,Overripe,Logistic,Overripe
+900,4,Overripe,Logistic,Overripe
+912,4,Overripe,Logistic,Overripe
+915,4,Overripe,Logistic,Overripe
+931,4,Overripe,Logistic,Overripe
+935,4,Overripe,Logistic,Ripe
+942,4,Overripe,Logistic,Ripe
+951,4,Overripe,Logistic,Ripe
+953,4,Overripe,Logistic,Overripe
+962,4,Overripe,Logistic,Overripe
+971,4,Overripe,Logistic,Unripe
+985,4,Overripe,Logistic,Overripe
+986,4,Overripe,Logistic,Overripe
+993,4,Overripe,Logistic,Unripe
+994,4,Overripe,Logistic,Unripe
+1008,4,Overripe,Logistic,Ripe
+1009,4,Overripe,Logistic,Ripe
+1013,4,Overripe,Logistic,Ripe
+1014,4,Overripe,Logistic,Ripe
+1018,4,Overripe,Logistic,Ripe
+1032,4,Overripe,Logistic,Unripe
+1039,4,Overripe,Logistic,Ripe
+1041,4,Overripe,Logistic,Ripe
+1064,4,Overripe,Logistic,Overripe
+1069,4,Overripe,Logistic,Ripe
+1075,4,Overripe,Logistic,Ripe
+1078,4,Overripe,Logistic,Overripe
+1082,4,Overripe,Logistic,Overripe
+1084,4,Overripe,Logistic,Overripe
+1085,4,Overripe,Logistic,Ripe
+1091,4,Overripe,Logistic,Overripe
+1095,4,Overripe,Logistic,Unripe
+1103,4,Overripe,Logistic,Unripe
+1110,4,Overripe,Logistic,Overripe
+1112,4,Overripe,Logistic,Overripe
+1116,4,Overripe,Logistic,Overripe
+1120,4,Overripe,Logistic,Overripe
+1121,4,Overripe,Logistic,Unripe
+1128,4,Overripe,Logistic,Overripe
+1134,4,Overripe,Logistic,Overripe
+1139,4,Overripe,Logistic,Overripe
+1147,4,Overripe,Logistic,Overripe
+1156,4,Overripe,Logistic,Ripe
+1171,4,Overripe,Logistic,Ripe
+1175,4,Overripe,Logistic,Overripe
+1181,4,Overripe,Logistic,Ripe
+1188,4,Overripe,Logistic,Overripe
+1193,4,Overripe,Logistic,Ripe
+1197,4,Overripe,Logistic,Overripe
+1199,4,Overripe,Logistic,Ripe
+1209,4,Overripe,Logistic,Unripe
+1212,4,Overripe,Logistic,Unripe
+1217,4,Overripe,Logistic,Ripe
+1,4,Unripe,Colour logistic,Unripe
+2,4,Unripe,Colour logistic,Unripe
+15,4,Unripe,Colour logistic,Unripe
+33,4,Unripe,Colour logistic,Unripe
+37,4,Unripe,Colour logistic,Unripe
+58,4,Unripe,Colour logistic,Unripe
+59,4,Unripe,Colour logistic,Unripe
+69,4,Unripe,Colour logistic,Unripe
+76,4,Unripe,Colour logistic,Unripe
+81,4,Unripe,Colour logistic,Unripe
+86,4,Unripe,Colour logistic,Unripe
+90,4,Unripe,Colour logistic,Unripe
+93,4,Unripe,Colour logistic,Unripe
+101,4,Unripe,Colour logistic,Unripe
+104,4,Unripe,Colour logistic,Unripe
+110,4,Unripe,Colour logistic,Unripe
+116,4,Unripe,Colour logistic,Unripe
+129,4,Unripe,Colour logistic,Unripe
+132,4,Unripe,Colour logistic,Unripe
+133,4,Unripe,Colour logistic,Unripe
+138,4,Unripe,Colour logistic,Unripe
+139,4,Unripe,Colour logistic,Unripe
+144,4,Unripe,Colour logistic,Unripe
+145,4,Unripe,Colour logistic,Unripe
+150,4,Unripe,Colour logistic,Unripe
+156,4,Unripe,Colour logistic,Unripe
+164,4,Unripe,Colour logistic,Unripe
+168,4,Unripe,Colour logistic,Unripe
+171,4,Unripe,Colour logistic,Unripe
+175,4,Unripe,Colour logistic,Unripe
+181,4,Unripe,Colour logistic,Unripe
+194,4,Unripe,Colour logistic,Unripe
+201,4,Unripe,Colour logistic,Unripe
+204,4,Unripe,Colour logistic,Unripe
+208,4,Unripe,Colour logistic,Unripe
+209,4,Unripe,Colour logistic,Unripe
+212,4,Unripe,Colour logistic,Unripe
+218,4,Unripe,Colour logistic,Unripe
+227,4,Unripe,Colour logistic,Unripe
+246,4,Unripe,Colour logistic,Unripe
+252,4,Unripe,Colour logistic,Unripe
+278,4,Unripe,Colour logistic,Unripe
+280,4,Unripe,Colour logistic,Unripe
+284,4,Unripe,Colour logistic,Unripe
+285,4,Unripe,Colour logistic,Unripe
+286,4,Unripe,Colour logistic,Unripe
+290,4,Unripe,Colour logistic,Unripe
+297,4,Unripe,Colour logistic,Unripe
+318,4,Unripe,Colour logistic,Unripe
+322,4,Unripe,Colour logistic,Unripe
+332,4,Unripe,Colour logistic,Unripe
+336,4,Unripe,Colour logistic,Unripe
+338,4,Unripe,Colour logistic,Unripe
+340,4,Unripe,Colour logistic,Unripe
+343,4,Ripe,Colour logistic,Ripe
+355,4,Ripe,Colour logistic,Ripe
+363,4,Ripe,Colour logistic,Ripe
+365,4,Ripe,Colour logistic,Ripe
+371,4,Ripe,Colour logistic,Ripe
+388,4,Ripe,Colour logistic,Ripe
+404,4,Ripe,Colour logistic,Ripe
+409,4,Ripe,Colour logistic,Ripe
+417,4,Ripe,Colour logistic,Ripe
+421,4,Ripe,Colour logistic,Ripe
+422,4,Ripe,Colour logistic,Ripe
+431,4,Ripe,Colour logistic,Ripe
+432,4,Ripe,Colour logistic,Ripe
+435,4,Ripe,Colour logistic,Ripe
+448,4,Ripe,Colour logistic,Ripe
+467,4,Ripe,Colour logistic,Ripe
+480,4,Ripe,Colour logistic,Unripe
+490,4,Ripe,Colour logistic,Ripe
+492,4,Ripe,Colour logistic,Ripe
+494,4,Ripe,Colour logistic,Ripe
+501,4,Ripe,Colour logistic,Unripe
+508,4,Ripe,Colour logistic,Unripe
+509,4,Ripe,Colour logistic,Unripe
+530,4,Ripe,Colour logistic,Ripe
+537,4,Ripe,Colour logistic,Ripe
+550,4,Ripe,Colour logistic,Ripe
+551,4,Ripe,Colour logistic,Ripe
+565,4,Ripe,Colour logistic,Ripe
+567,4,Ripe,Colour logistic,Ripe
+573,4,Ripe,Colour logistic,Ripe
+585,4,Ripe,Colour logistic,Overripe
+587,4,Ripe,Colour logistic,Ripe
+589,4,Ripe,Colour logistic,Ripe
+590,4,Ripe,Colour logistic,Ripe
+591,4,Ripe,Colour logistic,Ripe
+595,4,Ripe,Colour logistic,Ripe
+598,4,Ripe,Colour logistic,Ripe
+606,4,Ripe,Colour logistic,Ripe
+608,4,Ripe,Colour logistic,Ripe
+613,4,Ripe,Colour logistic,Ripe
+621,4,Ripe,Colour logistic,Ripe
+623,4,Ripe,Colour logistic,Ripe
+633,4,Ripe,Colour logistic,Ripe
+636,4,Ripe,Colour logistic,Ripe
+641,4,Ripe,Colour logistic,Ripe
+643,4,Ripe,Colour logistic,Ripe
+646,4,Ripe,Colour logistic,Ripe
+655,4,Ripe,Colour logistic,Ripe
+667,4,Ripe,Colour logistic,Ripe
+672,4,Ripe,Colour logistic,Ripe
+673,4,Ripe,Colour logistic,Ripe
+675,4,Ripe,Colour logistic,Ripe
+679,4,Ripe,Colour logistic,Ripe
+683,4,Ripe,Colour logistic,Ripe
+684,4,Ripe,Colour logistic,Overripe
+686,4,Ripe,Colour logistic,Unripe
+688,4,Ripe,Colour logistic,Ripe
+689,4,Ripe,Colour logistic,Ripe
+693,4,Ripe,Colour logistic,Ripe
+696,4,Ripe,Colour logistic,Ripe
+724,4,Ripe,Colour logistic,Ripe
+730,4,Ripe,Colour logistic,Ripe
+732,4,Ripe,Colour logistic,Ripe
+733,4,Ripe,Colour logistic,Ripe
+742,4,Ripe,Colour logistic,Ripe
+746,4,Ripe,Colour logistic,Ripe
+750,4,Ripe,Colour logistic,Ripe
+767,4,Ripe,Colour logistic,Ripe
+768,4,Ripe,Colour logistic,Ripe
+772,4,Ripe,Colour logistic,Ripe
+784,4,Overripe,Colour logistic,Overripe
+785,4,Overripe,Colour logistic,Overripe
+798,4,Overripe,Colour logistic,Overripe
+800,4,Overripe,Colour logistic,Overripe
+801,4,Overripe,Colour logistic,Overripe
+802,4,Overripe,Colour logistic,Overripe
+810,4,Overripe,Colour logistic,Overripe
+828,4,Overripe,Colour logistic,Overripe
+834,4,Overripe,Colour logistic,Overripe
+836,4,Overripe,Colour logistic,Ripe
+843,4,Overripe,Colour logistic,Overripe
+851,4,Overripe,Colour logistic,Overripe
+857,4,Overripe,Colour logistic,Overripe
+865,4,Overripe,Colour logistic,Overripe
+868,4,Overripe,Colour logistic,Overripe
+881,4,Overripe,Colour logistic,Overripe
+888,4,Overripe,Colour logistic,Overripe
+889,4,Overripe,Colour logistic,Overripe
+898,4,Overripe,Colour logistic,Overripe
+900,4,Overripe,Colour logistic,Overripe
+912,4,Overripe,Colour logistic,Overripe
+915,4,Overripe,Colour logistic,Overripe
+931,4,Overripe,Colour logistic,Overripe
+935,4,Overripe,Colour logistic,Overripe
+942,4,Overripe,Colour logistic,Ripe
+951,4,Overripe,Colour logistic,Overripe
+953,4,Overripe,Colour logistic,Overripe
+962,4,Overripe,Colour logistic,Overripe
+971,4,Overripe,Colour logistic,Overripe
+985,4,Overripe,Colour logistic,Overripe
+986,4,Overripe,Colour logistic,Overripe
+993,4,Overripe,Colour logistic,Overripe
+994,4,Overripe,Colour logistic,Overripe
+1008,4,Overripe,Colour logistic,Overripe
+1009,4,Overripe,Colour logistic,Overripe
+1013,4,Overripe,Colour logistic,Ripe
+1014,4,Overripe,Colour logistic,Overripe
+1018,4,Overripe,Colour logistic,Overripe
+1032,4,Overripe,Colour logistic,Overripe
+1039,4,Overripe,Colour logistic,Overripe
+1041,4,Overripe,Colour logistic,Overripe
+1064,4,Overripe,Colour logistic,Overripe
+1069,4,Overripe,Colour logistic,Overripe
+1075,4,Overripe,Colour logistic,Overripe
+1078,4,Overripe,Colour logistic,Overripe
+1082,4,Overripe,Colour logistic,Overripe
+1084,4,Overripe,Colour logistic,Overripe
+1085,4,Overripe,Colour logistic,Overripe
+1091,4,Overripe,Colour logistic,Overripe
+1095,4,Overripe,Colour logistic,Overripe
+1103,4,Overripe,Colour logistic,Overripe
+1110,4,Overripe,Colour logistic,Overripe
+1112,4,Overripe,Colour logistic,Overripe
+1116,4,Overripe,Colour logistic,Overripe
+1120,4,Overripe,Colour logistic,Overripe
+1121,4,Overripe,Colour logistic,Overripe
+1128,4,Overripe,Colour logistic,Overripe
+1134,4,Overripe,Colour logistic,Overripe
+1139,4,Overripe,Colour logistic,Overripe
+1147,4,Overripe,Colour logistic,Overripe
+1156,4,Overripe,Colour logistic,Overripe
+1171,4,Overripe,Colour logistic,Ripe
+1175,4,Overripe,Colour logistic,Overripe
+1181,4,Overripe,Colour logistic,Overripe
+1188,4,Overripe,Colour logistic,Overripe
+1193,4,Overripe,Colour logistic,Ripe
+1197,4,Overripe,Colour logistic,Overripe
+1199,4,Overripe,Colour logistic,Ripe
+1209,4,Overripe,Colour logistic,Unripe
+1212,4,Overripe,Colour logistic,Overripe
+1217,4,Overripe,Colour logistic,Overripe
+1,4,Unripe,Initial dense,Unripe
+2,4,Unripe,Initial dense,Unripe
+15,4,Unripe,Initial dense,Overripe
+33,4,Unripe,Initial dense,Unripe
+37,4,Unripe,Initial dense,Unripe
+58,4,Unripe,Initial dense,Unripe
+59,4,Unripe,Initial dense,Unripe
+69,4,Unripe,Initial dense,Unripe
+76,4,Unripe,Initial dense,Unripe
+81,4,Unripe,Initial dense,Unripe
+86,4,Unripe,Initial dense,Overripe
+90,4,Unripe,Initial dense,Unripe
+93,4,Unripe,Initial dense,Unripe
+101,4,Unripe,Initial dense,Unripe
+104,4,Unripe,Initial dense,Unripe
+110,4,Unripe,Initial dense,Unripe
+116,4,Unripe,Initial dense,Ripe
+129,4,Unripe,Initial dense,Unripe
+132,4,Unripe,Initial dense,Unripe
+133,4,Unripe,Initial dense,Unripe
+138,4,Unripe,Initial dense,Unripe
+139,4,Unripe,Initial dense,Unripe
+144,4,Unripe,Initial dense,Unripe
+145,4,Unripe,Initial dense,Ripe
+150,4,Unripe,Initial dense,Unripe
+156,4,Unripe,Initial dense,Unripe
+164,4,Unripe,Initial dense,Ripe
+168,4,Unripe,Initial dense,Ripe
+171,4,Unripe,Initial dense,Unripe
+175,4,Unripe,Initial dense,Unripe
+181,4,Unripe,Initial dense,Unripe
+194,4,Unripe,Initial dense,Ripe
+201,4,Unripe,Initial dense,Unripe
+204,4,Unripe,Initial dense,Overripe
+208,4,Unripe,Initial dense,Ripe
+209,4,Unripe,Initial dense,Unripe
+212,4,Unripe,Initial dense,Overripe
+218,4,Unripe,Initial dense,Unripe
+227,4,Unripe,Initial dense,Unripe
+246,4,Unripe,Initial dense,Unripe
+252,4,Unripe,Initial dense,Unripe
+278,4,Unripe,Initial dense,Unripe
+280,4,Unripe,Initial dense,Unripe
+284,4,Unripe,Initial dense,Unripe
+285,4,Unripe,Initial dense,Unripe
+286,4,Unripe,Initial dense,Unripe
+290,4,Unripe,Initial dense,Unripe
+297,4,Unripe,Initial dense,Unripe
+318,4,Unripe,Initial dense,Unripe
+322,4,Unripe,Initial dense,Unripe
+332,4,Unripe,Initial dense,Unripe
+336,4,Unripe,Initial dense,Unripe
+338,4,Unripe,Initial dense,Unripe
+340,4,Unripe,Initial dense,Unripe
+343,4,Ripe,Initial dense,Overripe
+355,4,Ripe,Initial dense,Overripe
+363,4,Ripe,Initial dense,Ripe
+365,4,Ripe,Initial dense,Ripe
+371,4,Ripe,Initial dense,Ripe
+388,4,Ripe,Initial dense,Ripe
+404,4,Ripe,Initial dense,Overripe
+409,4,Ripe,Initial dense,Overripe
+417,4,Ripe,Initial dense,Ripe
+421,4,Ripe,Initial dense,Ripe
+422,4,Ripe,Initial dense,Ripe
+431,4,Ripe,Initial dense,Overripe
+432,4,Ripe,Initial dense,Overripe
+435,4,Ripe,Initial dense,Overripe
+448,4,Ripe,Initial dense,Ripe
+467,4,Ripe,Initial dense,Ripe
+480,4,Ripe,Initial dense,Unripe
+490,4,Ripe,Initial dense,Ripe
+492,4,Ripe,Initial dense,Ripe
+494,4,Ripe,Initial dense,Ripe
+501,4,Ripe,Initial dense,Ripe
+508,4,Ripe,Initial dense,Unripe
+509,4,Ripe,Initial dense,Unripe
+530,4,Ripe,Initial dense,Ripe
+537,4,Ripe,Initial dense,Overripe
+550,4,Ripe,Initial dense,Ripe
+551,4,Ripe,Initial dense,Ripe
+565,4,Ripe,Initial dense,Ripe
+567,4,Ripe,Initial dense,Overripe
+573,4,Ripe,Initial dense,Overripe
+585,4,Ripe,Initial dense,Ripe
+587,4,Ripe,Initial dense,Ripe
+589,4,Ripe,Initial dense,Ripe
+590,4,Ripe,Initial dense,Ripe
+591,4,Ripe,Initial dense,Ripe
+595,4,Ripe,Initial dense,Ripe
+598,4,Ripe,Initial dense,Ripe
+606,4,Ripe,Initial dense,Ripe
+608,4,Ripe,Initial dense,Ripe
+613,4,Ripe,Initial dense,Overripe
+621,4,Ripe,Initial dense,Ripe
+623,4,Ripe,Initial dense,Ripe
+633,4,Ripe,Initial dense,Unripe
+636,4,Ripe,Initial dense,Ripe
+641,4,Ripe,Initial dense,Ripe
+643,4,Ripe,Initial dense,Ripe
+646,4,Ripe,Initial dense,Ripe
+655,4,Ripe,Initial dense,Ripe
+667,4,Ripe,Initial dense,Ripe
+672,4,Ripe,Initial dense,Ripe
+673,4,Ripe,Initial dense,Ripe
+675,4,Ripe,Initial dense,Ripe
+679,4,Ripe,Initial dense,Ripe
+683,4,Ripe,Initial dense,Overripe
+684,4,Ripe,Initial dense,Ripe
+686,4,Ripe,Initial dense,Unripe
+688,4,Ripe,Initial dense,Ripe
+689,4,Ripe,Initial dense,Ripe
+693,4,Ripe,Initial dense,Ripe
+696,4,Ripe,Initial dense,Ripe
+724,4,Ripe,Initial dense,Ripe
+730,4,Ripe,Initial dense,Ripe
+732,4,Ripe,Initial dense,Ripe
+733,4,Ripe,Initial dense,Ripe
+742,4,Ripe,Initial dense,Ripe
+746,4,Ripe,Initial dense,Ripe
+750,4,Ripe,Initial dense,Overripe
+767,4,Ripe,Initial dense,Ripe
+768,4,Ripe,Initial dense,Ripe
+772,4,Ripe,Initial dense,Ripe
+784,4,Overripe,Initial dense,Overripe
+785,4,Overripe,Initial dense,Overripe
+798,4,Overripe,Initial dense,Overripe
+800,4,Overripe,Initial dense,Unripe
+801,4,Overripe,Initial dense,Overripe
+802,4,Overripe,Initial dense,Overripe
+810,4,Overripe,Initial dense,Overripe
+828,4,Overripe,Initial dense,Overripe
+834,4,Overripe,Initial dense,Overripe
+836,4,Overripe,Initial dense,Overripe
+843,4,Overripe,Initial dense,Overripe
+851,4,Overripe,Initial dense,Overripe
+857,4,Overripe,Initial dense,Overripe
+865,4,Overripe,Initial dense,Overripe
+868,4,Overripe,Initial dense,Overripe
+881,4,Overripe,Initial dense,Overripe
+888,4,Overripe,Initial dense,Overripe
+889,4,Overripe,Initial dense,Overripe
+898,4,Overripe,Initial dense,Overripe
+900,4,Overripe,Initial dense,Overripe
+912,4,Overripe,Initial dense,Overripe
+915,4,Overripe,Initial dense,Overripe
+931,4,Overripe,Initial dense,Overripe
+935,4,Overripe,Initial dense,Overripe
+942,4,Overripe,Initial dense,Overripe
+951,4,Overripe,Initial dense,Overripe
+953,4,Overripe,Initial dense,Ripe
+962,4,Overripe,Initial dense,Ripe
+971,4,Overripe,Initial dense,Ripe
+985,4,Overripe,Initial dense,Overripe
+986,4,Overripe,Initial dense,Overripe
+993,4,Overripe,Initial dense,Ripe
+994,4,Overripe,Initial dense,Ripe
+1008,4,Overripe,Initial dense,Overripe
+1009,4,Overripe,Initial dense,Ripe
+1013,4,Overripe,Initial dense,Ripe
+1014,4,Overripe,Initial dense,Ripe
+1018,4,Overripe,Initial dense,Ripe
+1032,4,Overripe,Initial dense,Ripe
+1039,4,Overripe,Initial dense,Ripe
+1041,4,Overripe,Initial dense,Overripe
+1064,4,Overripe,Initial dense,Overripe
+1069,4,Overripe,Initial dense,Overripe
+1075,4,Overripe,Initial dense,Overripe
+1078,4,Overripe,Initial dense,Overripe
+1082,4,Overripe,Initial dense,Overripe
+1084,4,Overripe,Initial dense,Overripe
+1085,4,Overripe,Initial dense,Ripe
+1091,4,Overripe,Initial dense,Overripe
+1095,4,Overripe,Initial dense,Overripe
+1103,4,Overripe,Initial dense,Overripe
+1110,4,Overripe,Initial dense,Overripe
+1112,4,Overripe,Initial dense,Overripe
+1116,4,Overripe,Initial dense,Ripe
+1120,4,Overripe,Initial dense,Overripe
+1121,4,Overripe,Initial dense,Unripe
+1128,4,Overripe,Initial dense,Overripe
+1134,4,Overripe,Initial dense,Overripe
+1139,4,Overripe,Initial dense,Overripe
+1147,4,Overripe,Initial dense,Overripe
+1156,4,Overripe,Initial dense,Overripe
+1171,4,Overripe,Initial dense,Ripe
+1175,4,Overripe,Initial dense,Overripe
+1181,4,Overripe,Initial dense,Overripe
+1188,4,Overripe,Initial dense,Overripe
+1193,4,Overripe,Initial dense,Ripe
+1197,4,Overripe,Initial dense,Overripe
+1199,4,Overripe,Initial dense,Ripe
+1209,4,Overripe,Initial dense,Unripe
+1212,4,Overripe,Initial dense,Overripe
+1217,4,Overripe,Initial dense,Ripe
+1,4,Unripe,Tuned dense,Unripe
+2,4,Unripe,Tuned dense,Unripe
+15,4,Unripe,Tuned dense,Unripe
+33,4,Unripe,Tuned dense,Unripe
+37,4,Unripe,Tuned dense,Unripe
+58,4,Unripe,Tuned dense,Unripe
+59,4,Unripe,Tuned dense,Unripe
+69,4,Unripe,Tuned dense,Unripe
+76,4,Unripe,Tuned dense,Unripe
+81,4,Unripe,Tuned dense,Unripe
+86,4,Unripe,Tuned dense,Unripe
+90,4,Unripe,Tuned dense,Unripe
+93,4,Unripe,Tuned dense,Unripe
+101,4,Unripe,Tuned dense,Unripe
+104,4,Unripe,Tuned dense,Unripe
+110,4,Unripe,Tuned dense,Unripe
+116,4,Unripe,Tuned dense,Unripe
+129,4,Unripe,Tuned dense,Unripe
+132,4,Unripe,Tuned dense,Unripe
+133,4,Unripe,Tuned dense,Unripe
+138,4,Unripe,Tuned dense,Unripe
+139,4,Unripe,Tuned dense,Unripe
+144,4,Unripe,Tuned dense,Unripe
+145,4,Unripe,Tuned dense,Unripe
+150,4,Unripe,Tuned dense,Unripe
+156,4,Unripe,Tuned dense,Unripe
+164,4,Unripe,Tuned dense,Unripe
+168,4,Unripe,Tuned dense,Unripe
+171,4,Unripe,Tuned dense,Unripe
+175,4,Unripe,Tuned dense,Unripe
+181,4,Unripe,Tuned dense,Unripe
+194,4,Unripe,Tuned dense,Unripe
+201,4,Unripe,Tuned dense,Unripe
+204,4,Unripe,Tuned dense,Unripe
+208,4,Unripe,Tuned dense,Unripe
+209,4,Unripe,Tuned dense,Unripe
+212,4,Unripe,Tuned dense,Unripe
+218,4,Unripe,Tuned dense,Unripe
+227,4,Unripe,Tuned dense,Unripe
+246,4,Unripe,Tuned dense,Unripe
+252,4,Unripe,Tuned dense,Unripe
+278,4,Unripe,Tuned dense,Unripe
+280,4,Unripe,Tuned dense,Unripe
+284,4,Unripe,Tuned dense,Unripe
+285,4,Unripe,Tuned dense,Unripe
+286,4,Unripe,Tuned dense,Unripe
+290,4,Unripe,Tuned dense,Unripe
+297,4,Unripe,Tuned dense,Unripe
+318,4,Unripe,Tuned dense,Unripe
+322,4,Unripe,Tuned dense,Unripe
+332,4,Unripe,Tuned dense,Unripe
+336,4,Unripe,Tuned dense,Unripe
+338,4,Unripe,Tuned dense,Unripe
+340,4,Unripe,Tuned dense,Unripe
+343,4,Ripe,Tuned dense,Ripe
+355,4,Ripe,Tuned dense,Ripe
+363,4,Ripe,Tuned dense,Ripe
+365,4,Ripe,Tuned dense,Ripe
+371,4,Ripe,Tuned dense,Ripe
+388,4,Ripe,Tuned dense,Ripe
+404,4,Ripe,Tuned dense,Ripe
+409,4,Ripe,Tuned dense,Ripe
+417,4,Ripe,Tuned dense,Ripe
+421,4,Ripe,Tuned dense,Ripe
+422,4,Ripe,Tuned dense,Ripe
+431,4,Ripe,Tuned dense,Ripe
+432,4,Ripe,Tuned dense,Ripe
+435,4,Ripe,Tuned dense,Ripe
+448,4,Ripe,Tuned dense,Ripe
+467,4,Ripe,Tuned dense,Ripe
+480,4,Ripe,Tuned dense,Unripe
+490,4,Ripe,Tuned dense,Ripe
+492,4,Ripe,Tuned dense,Ripe
+494,4,Ripe,Tuned dense,Ripe
+501,4,Ripe,Tuned dense,Unripe
+508,4,Ripe,Tuned dense,Unripe
+509,4,Ripe,Tuned dense,Unripe
+530,4,Ripe,Tuned dense,Ripe
+537,4,Ripe,Tuned dense,Ripe
+550,4,Ripe,Tuned dense,Ripe
+551,4,Ripe,Tuned dense,Ripe
+565,4,Ripe,Tuned dense,Ripe
+567,4,Ripe,Tuned dense,Ripe
+573,4,Ripe,Tuned dense,Ripe
+585,4,Ripe,Tuned dense,Overripe
+587,4,Ripe,Tuned dense,Ripe
+589,4,Ripe,Tuned dense,Ripe
+590,4,Ripe,Tuned dense,Ripe
+591,4,Ripe,Tuned dense,Ripe
+595,4,Ripe,Tuned dense,Ripe
+598,4,Ripe,Tuned dense,Ripe
+606,4,Ripe,Tuned dense,Ripe
+608,4,Ripe,Tuned dense,Ripe
+613,4,Ripe,Tuned dense,Ripe
+621,4,Ripe,Tuned dense,Ripe
+623,4,Ripe,Tuned dense,Ripe
+633,4,Ripe,Tuned dense,Unripe
+636,4,Ripe,Tuned dense,Ripe
+641,4,Ripe,Tuned dense,Ripe
+643,4,Ripe,Tuned dense,Ripe
+646,4,Ripe,Tuned dense,Ripe
+655,4,Ripe,Tuned dense,Ripe
+667,4,Ripe,Tuned dense,Ripe
+672,4,Ripe,Tuned dense,Ripe
+673,4,Ripe,Tuned dense,Ripe
+675,4,Ripe,Tuned dense,Ripe
+679,4,Ripe,Tuned dense,Ripe
+683,4,Ripe,Tuned dense,Ripe
+684,4,Ripe,Tuned dense,Ripe
+686,4,Ripe,Tuned dense,Unripe
+688,4,Ripe,Tuned dense,Ripe
+689,4,Ripe,Tuned dense,Ripe
+693,4,Ripe,Tuned dense,Ripe
+696,4,Ripe,Tuned dense,Ripe
+724,4,Ripe,Tuned dense,Ripe
+730,4,Ripe,Tuned dense,Ripe
+732,4,Ripe,Tuned dense,Ripe
+733,4,Ripe,Tuned dense,Ripe
+742,4,Ripe,Tuned dense,Ripe
+746,4,Ripe,Tuned dense,Ripe
+750,4,Ripe,Tuned dense,Ripe
+767,4,Ripe,Tuned dense,Ripe
+768,4,Ripe,Tuned dense,Ripe
+772,4,Ripe,Tuned dense,Ripe
+784,4,Overripe,Tuned dense,Overripe
+785,4,Overripe,Tuned dense,Overripe
+798,4,Overripe,Tuned dense,Overripe
+800,4,Overripe,Tuned dense,Overripe
+801,4,Overripe,Tuned dense,Overripe
+802,4,Overripe,Tuned dense,Overripe
+810,4,Overripe,Tuned dense,Overripe
+828,4,Overripe,Tuned dense,Overripe
+834,4,Overripe,Tuned dense,Overripe
+836,4,Overripe,Tuned dense,Overripe
+843,4,Overripe,Tuned dense,Overripe
+851,4,Overripe,Tuned dense,Overripe
+857,4,Overripe,Tuned dense,Overripe
+865,4,Overripe,Tuned dense,Overripe
+868,4,Overripe,Tuned dense,Overripe
+881,4,Overripe,Tuned dense,Overripe
+888,4,Overripe,Tuned dense,Overripe
+889,4,Overripe,Tuned dense,Overripe
+898,4,Overripe,Tuned dense,Overripe
+900,4,Overripe,Tuned dense,Overripe
+912,4,Overripe,Tuned dense,Overripe
+915,4,Overripe,Tuned dense,Overripe
+931,4,Overripe,Tuned dense,Overripe
+935,4,Overripe,Tuned dense,Overripe
+942,4,Overripe,Tuned dense,Overripe
+951,4,Overripe,Tuned dense,Overripe
+953,4,Overripe,Tuned dense,Overripe
+962,4,Overripe,Tuned dense,Overripe
+971,4,Overripe,Tuned dense,Overripe
+985,4,Overripe,Tuned dense,Overripe
+986,4,Overripe,Tuned dense,Overripe
+993,4,Overripe,Tuned dense,Overripe
+994,4,Overripe,Tuned dense,Overripe
+1008,4,Overripe,Tuned dense,Overripe
+1009,4,Overripe,Tuned dense,Overripe
+1013,4,Overripe,Tuned dense,Overripe
+1014,4,Overripe,Tuned dense,Overripe
+1018,4,Overripe,Tuned dense,Overripe
+1032,4,Overripe,Tuned dense,Overripe
+1039,4,Overripe,Tuned dense,Overripe
+1041,4,Overripe,Tuned dense,Overripe
+1064,4,Overripe,Tuned dense,Overripe
+1069,4,Overripe,Tuned dense,Overripe
+1075,4,Overripe,Tuned dense,Overripe
+1078,4,Overripe,Tuned dense,Overripe
+1082,4,Overripe,Tuned dense,Overripe
+1084,4,Overripe,Tuned dense,Overripe
+1085,4,Overripe,Tuned dense,Overripe
+1091,4,Overripe,Tuned dense,Overripe
+1095,4,Overripe,Tuned dense,Overripe
+1103,4,Overripe,Tuned dense,Overripe
+1110,4,Overripe,Tuned dense,Overripe
+1112,4,Overripe,Tuned dense,Overripe
+1116,4,Overripe,Tuned dense,Overripe
+1120,4,Overripe,Tuned dense,Overripe
+1121,4,Overripe,Tuned dense,Overripe
+1128,4,Overripe,Tuned dense,Overripe
+1134,4,Overripe,Tuned dense,Overripe
+1139,4,Overripe,Tuned dense,Overripe
+1147,4,Overripe,Tuned dense,Overripe
+1156,4,Overripe,Tuned dense,Overripe
+1171,4,Overripe,Tuned dense,Overripe
+1175,4,Overripe,Tuned dense,Overripe
+1181,4,Overripe,Tuned dense,Overripe
+1188,4,Overripe,Tuned dense,Overripe
+1193,4,Overripe,Tuned dense,Ripe
+1197,4,Overripe,Tuned dense,Overripe
+1199,4,Overripe,Tuned dense,Ripe
+1209,4,Overripe,Tuned dense,Overripe
+1212,4,Overripe,Tuned dense,Overripe
+1217,4,Overripe,Tuned dense,Overripe

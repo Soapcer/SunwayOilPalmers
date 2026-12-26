@@ -1,0 +1,981 @@
+id,fold,label,model,predicted,confidence
+17,-1,Unripe,Logistic,Unripe,0.9985257
+21,-1,Unripe,Logistic,Unripe,0.9975842
+22,-1,Unripe,Logistic,Unripe,0.99151343
+36,-1,Unripe,Logistic,Unripe,0.9867279
+41,-1,Unripe,Logistic,Unripe,0.9908489
+42,-1,Unripe,Logistic,Unripe,0.99996924
+47,-1,Unripe,Logistic,Unripe,0.99154156
+49,-1,Unripe,Logistic,Unripe,0.99333596
+50,-1,Unripe,Logistic,Overripe,0.6951536
+52,-1,Unripe,Logistic,Unripe,0.8147708
+55,-1,Unripe,Logistic,Unripe,0.9998888
+56,-1,Unripe,Logistic,Overripe,0.4239103
+57,-1,Unripe,Logistic,Unripe,0.8578763
+60,-1,Unripe,Logistic,Unripe,0.9560847
+61,-1,Unripe,Logistic,Unripe,0.7546187
+62,-1,Unripe,Logistic,Unripe,0.8303525
+68,-1,Unripe,Logistic,Unripe,0.9996489
+72,-1,Unripe,Logistic,Unripe,0.94825137
+75,-1,Unripe,Logistic,Unripe,0.9626511
+79,-1,Unripe,Logistic,Unripe,0.99915636
+82,-1,Unripe,Logistic,Unripe,0.94560176
+89,-1,Unripe,Logistic,Overripe,0.7796766
+98,-1,Unripe,Logistic,Unripe,0.9346752
+102,-1,Unripe,Logistic,Unripe,0.9313642
+114,-1,Unripe,Logistic,Unripe,0.8557379
+130,-1,Unripe,Logistic,Ripe,0.54297686
+141,-1,Unripe,Logistic,Ripe,0.8608585
+146,-1,Unripe,Logistic,Unripe,0.6627132
+154,-1,Unripe,Logistic,Unripe,0.6269994
+169,-1,Unripe,Logistic,Unripe,0.9459196
+172,-1,Unripe,Logistic,Ripe,0.7721519
+177,-1,Unripe,Logistic,Ripe,0.6362397
+178,-1,Unripe,Logistic,Unripe,0.9982589
+183,-1,Unripe,Logistic,Unripe,0.4940086
+186,-1,Unripe,Logistic,Unripe,0.9929913
+188,-1,Unripe,Logistic,Ripe,0.53621125
+189,-1,Unripe,Logistic,Overripe,0.50743276
+200,-1,Unripe,Logistic,Unripe,0.7955596
+202,-1,Unripe,Logistic,Unripe,0.9703752
+210,-1,Unripe,Logistic,Unripe,0.70051765
+215,-1,Unripe,Logistic,Unripe,0.6844721
+216,-1,Unripe,Logistic,Unripe,0.9873655
+221,-1,Unripe,Logistic,Unripe,0.781531
+224,-1,Unripe,Logistic,Unripe,0.99325985
+228,-1,Unripe,Logistic,Ripe,0.7030655
+231,-1,Unripe,Logistic,Unripe,0.93999255
+240,-1,Unripe,Logistic,Ripe,0.6926597
+242,-1,Unripe,Logistic,Unripe,0.9616588
+260,-1,Unripe,Logistic,Overripe,0.6298921
+261,-1,Unripe,Logistic,Unripe,0.9935033
+266,-1,Unripe,Logistic,Overripe,0.61409986
+269,-1,Unripe,Logistic,Unripe,0.9842016
+273,-1,Unripe,Logistic,Unripe,0.9899941
+277,-1,Unripe,Logistic,Unripe,0.77845997
+298,-1,Unripe,Logistic,Ripe,0.72599274
+299,-1,Unripe,Logistic,Ripe,0.68163824
+300,-1,Unripe,Logistic,Unripe,0.9979679
+303,-1,Unripe,Logistic,Unripe,0.543661
+306,-1,Unripe,Logistic,Unripe,0.72829163
+308,-1,Unripe,Logistic,Unripe,0.84351826
+309,-1,Unripe,Logistic,Unripe,0.99067944
+312,-1,Unripe,Logistic,Unripe,0.985607
+313,-1,Unripe,Logistic,Unripe,0.99304646
+314,-1,Unripe,Logistic,Unripe,0.7989306
+320,-1,Unripe,Logistic,Ripe,0.46313518
+326,-1,Unripe,Logistic,Unripe,0.9999913
+327,-1,Unripe,Logistic,Unripe,0.94419223
+328,-1,Unripe,Logistic,Unripe,0.99010324
+354,-1,Ripe,Logistic,Ripe,0.6836484
+361,-1,Ripe,Logistic,Ripe,0.66061836
+373,-1,Ripe,Logistic,Ripe,0.4938138
+374,-1,Ripe,Logistic,Overripe,0.5366643
+380,-1,Ripe,Logistic,Ripe,0.9917589
+387,-1,Ripe,Logistic,Overripe,0.8562542
+389,-1,Ripe,Logistic,Ripe,0.990177
+393,-1,Ripe,Logistic,Overripe,0.7727503
+395,-1,Ripe,Logistic,Ripe,0.62744325
+407,-1,Ripe,Logistic,Ripe,0.6886233
+412,-1,Ripe,Logistic,Unripe,0.4410873
+414,-1,Ripe,Logistic,Ripe,0.75091064
+419,-1,Ripe,Logistic,Overripe,0.6081648
+423,-1,Ripe,Logistic,Ripe,0.95475507
+425,-1,Ripe,Logistic,Ripe,0.8216987
+427,-1,Ripe,Logistic,Ripe,0.5966899
+428,-1,Ripe,Logistic,Ripe,0.9232821
+433,-1,Ripe,Logistic,Overripe,0.63547546
+434,-1,Ripe,Logistic,Overripe,0.95281047
+436,-1,Ripe,Logistic,Overripe,0.57712996
+439,-1,Ripe,Logistic,Overripe,0.932695
+441,-1,Ripe,Logistic,Ripe,0.98335224
+444,-1,Ripe,Logistic,Ripe,0.8128585
+450,-1,Ripe,Logistic,Ripe,0.9855026
+451,-1,Ripe,Logistic,Ripe,0.9339948
+468,-1,Ripe,Logistic,Ripe,0.9987675
+472,-1,Ripe,Logistic,Ripe,0.45837274
+481,-1,Ripe,Logistic,Ripe,0.73493767
+482,-1,Ripe,Logistic,Ripe,0.9492913
+484,-1,Ripe,Logistic,Ripe,0.9894231
+496,-1,Ripe,Logistic,Ripe,0.5332138
+498,-1,Ripe,Logistic,Ripe,0.99747145
+504,-1,Ripe,Logistic,Overripe,0.9290458
+505,-1,Ripe,Logistic,Ripe,0.7609479
+506,-1,Ripe,Logistic,Ripe,0.99879104
+507,-1,Ripe,Logistic,Unripe,0.9808369
+512,-1,Ripe,Logistic,Overripe,0.37135226
+515,-1,Ripe,Logistic,Ripe,0.9115829
+516,-1,Ripe,Logistic,Ripe,0.98797613
+517,-1,Ripe,Logistic,Ripe,0.9878186
+518,-1,Ripe,Logistic,Ripe,0.90373844
+519,-1,Ripe,Logistic,Ripe,0.8564606
+520,-1,Ripe,Logistic,Ripe,0.8645904
+521,-1,Ripe,Logistic,Unripe,0.9970317
+523,-1,Ripe,Logistic,Ripe,0.65102005
+538,-1,Ripe,Logistic,Ripe,0.6879693
+547,-1,Ripe,Logistic,Ripe,0.68481445
+548,-1,Ripe,Logistic,Ripe,0.6148887
+553,-1,Ripe,Logistic,Ripe,0.4808222
+555,-1,Ripe,Logistic,Ripe,0.887008
+566,-1,Ripe,Logistic,Overripe,0.96151304
+574,-1,Ripe,Logistic,Overripe,0.5061173
+577,-1,Ripe,Logistic,Overripe,0.7101349
+578,-1,Ripe,Logistic,Ripe,0.78933275
+580,-1,Ripe,Logistic,Ripe,0.9934232
+594,-1,Ripe,Logistic,Ripe,0.909206
+605,-1,Ripe,Logistic,Ripe,0.98124737
+611,-1,Ripe,Logistic,Ripe,0.5917965
+617,-1,Ripe,Logistic,Overripe,0.9594527
+625,-1,Ripe,Logistic,Overripe,0.7165314
+628,-1,Ripe,Logistic,Ripe,0.6253546
+630,-1,Ripe,Logistic,Ripe,0.8696877
+638,-1,Ripe,Logistic,Ripe,0.6896616
+647,-1,Ripe,Logistic,Ripe,0.99036217
+651,-1,Ripe,Logistic,Ripe,0.9982986
+653,-1,Ripe,Logistic,Ripe,0.56435
+657,-1,Ripe,Logistic,Ripe,0.93459105
+665,-1,Ripe,Logistic,Ripe,0.9974922
+671,-1,Ripe,Logistic,Ripe,0.9997384
+698,-1,Ripe,Logistic,Ripe,0.8381365
+700,-1,Ripe,Logistic,Ripe,0.9994605
+703,-1,Ripe,Logistic,Ripe,0.99769396
+705,-1,Ripe,Logistic,Ripe,0.79211044
+711,-1,Ripe,Logistic,Ripe,0.8163571
+716,-1,Ripe,Logistic,Ripe,0.70426625
+717,-1,Ripe,Logistic,Ripe,0.5043974
+719,-1,Ripe,Logistic,Ripe,0.98147935
+749,-1,Ripe,Logistic,Ripe,0.9233338
+752,-1,Ripe,Logistic,Overripe,0.6653916
+758,-1,Ripe,Logistic,Ripe,0.99062973
+761,-1,Ripe,Logistic,Overripe,0.9944882
+762,-1,Ripe,Logistic,Ripe,0.5337384
+764,-1,Ripe,Logistic,Ripe,0.576692
+765,-1,Ripe,Logistic,Ripe,0.9087916
+770,-1,Ripe,Logistic,Overripe,0.7005902
+771,-1,Ripe,Logistic,Overripe,0.8305913
+775,-1,Ripe,Logistic,Ripe,0.61551297
+777,-1,Ripe,Logistic,Ripe,0.4541988
+779,-1,Ripe,Logistic,Overripe,0.62135655
+786,-1,Overripe,Logistic,Overripe,0.99441457
+790,-1,Overripe,Logistic,Overripe,0.98973185
+791,-1,Overripe,Logistic,Overripe,0.9425689
+796,-1,Overripe,Logistic,Overripe,0.999539
+807,-1,Overripe,Logistic,Overripe,0.62788254
+811,-1,Overripe,Logistic,Overripe,0.66961086
+822,-1,Overripe,Logistic,Overripe,0.9976211
+824,-1,Overripe,Logistic,Overripe,0.87781626
+833,-1,Overripe,Logistic,Overripe,0.98939764
+849,-1,Overripe,Logistic,Overripe,0.999851
+855,-1,Overripe,Logistic,Overripe,0.8841934
+856,-1,Overripe,Logistic,Overripe,0.99202174
+860,-1,Overripe,Logistic,Overripe,0.72806287
+872,-1,Overripe,Logistic,Overripe,0.9259471
+892,-1,Overripe,Logistic,Overripe,0.7830568
+896,-1,Overripe,Logistic,Overripe,0.8069633
+897,-1,Overripe,Logistic,Overripe,0.89686644
+903,-1,Overripe,Logistic,Overripe,0.999488
+905,-1,Overripe,Logistic,Overripe,0.5952608
+910,-1,Overripe,Logistic,Ripe,0.97990525
+917,-1,Overripe,Logistic,Ripe,0.57688475
+922,-1,Overripe,Logistic,Overripe,0.9405079
+924,-1,Overripe,Logistic,Overripe,0.53863025
+926,-1,Overripe,Logistic,Overripe,0.9980075
+938,-1,Overripe,Logistic,Overripe,0.7210692
+940,-1,Overripe,Logistic,Ripe,0.7290171
+950,-1,Overripe,Logistic,Overripe,0.6986918
+960,-1,Overripe,Logistic,Ripe,0.7471467
+965,-1,Overripe,Logistic,Overripe,0.62075204
+966,-1,Overripe,Logistic,Overripe,0.6226943
+967,-1,Overripe,Logistic,Overripe,0.655976
+983,-1,Overripe,Logistic,Overripe,0.7934788
+984,-1,Overripe,Logistic,Unripe,0.68191427
+990,-1,Overripe,Logistic,Ripe,0.6079245
+991,-1,Overripe,Logistic,Overripe,0.5395899
+997,-1,Overripe,Logistic,Ripe,0.6050075
+1007,-1,Overripe,Logistic,Ripe,0.5391557
+1010,-1,Overripe,Logistic,Ripe,0.735966
+1011,-1,Overripe,Logistic,Overripe,0.78673863
+1028,-1,Overripe,Logistic,Overripe,0.3882881
+1033,-1,Overripe,Logistic,Overripe,0.663891
+1034,-1,Overripe,Logistic,Ripe,0.82826614
+1037,-1,Overripe,Logistic,Unripe,0.8217747
+1040,-1,Overripe,Logistic,Overripe,0.98787296
+1044,-1,Overripe,Logistic,Overripe,0.98696357
+1045,-1,Overripe,Logistic,Overripe,0.6226335
+1048,-1,Overripe,Logistic,Unripe,0.9366159
+1049,-1,Overripe,Logistic,Overripe,0.8581977
+1052,-1,Overripe,Logistic,Ripe,0.6725164
+1054,-1,Overripe,Logistic,Ripe,0.710313
+1063,-1,Overripe,Logistic,Overripe,0.8487244
+1065,-1,Overripe,Logistic,Overripe,0.938925
+1067,-1,Overripe,Logistic,Overripe,0.6069819
+1068,-1,Overripe,Logistic,Overripe,0.97912395
+1073,-1,Overripe,Logistic,Overripe,0.6494813
+1083,-1,Overripe,Logistic,Ripe,0.9234152
+1086,-1,Overripe,Logistic,Overripe,0.77753496
+1089,-1,Overripe,Logistic,Ripe,0.9034702
+1096,-1,Overripe,Logistic,Overripe,0.9131951
+1100,-1,Overripe,Logistic,Overripe,0.9940969
+1104,-1,Overripe,Logistic,Unripe,0.7402801
+1107,-1,Overripe,Logistic,Overripe,0.9711121
+1109,-1,Overripe,Logistic,Overripe,0.98076
+1114,-1,Overripe,Logistic,Overripe,0.96033466
+1122,-1,Overripe,Logistic,Overripe,0.99579275
+1123,-1,Overripe,Logistic,Overripe,0.923439
+1126,-1,Overripe,Logistic,Unripe,0.81920177
+1129,-1,Overripe,Logistic,Overripe,0.72284275
+1132,-1,Overripe,Logistic,Overripe,0.9705898
+1133,-1,Overripe,Logistic,Overripe,0.9733261
+1137,-1,Overripe,Logistic,Unripe,0.9331827
+1140,-1,Overripe,Logistic,Overripe,0.99947864
+1150,-1,Overripe,Logistic,Overripe,0.6987844
+1153,-1,Overripe,Logistic,Ripe,0.56024444
+1174,-1,Overripe,Logistic,Overripe,0.99997246
+1180,-1,Overripe,Logistic,Ripe,0.9861929
+1182,-1,Overripe,Logistic,Overripe,0.6110103
+1186,-1,Overripe,Logistic,Ripe,0.5499341
+1187,-1,Overripe,Logistic,Overripe,0.7676809
+1189,-1,Overripe,Logistic,Overripe,0.77602595
+1192,-1,Overripe,Logistic,Unripe,0.8225953
+1194,-1,Overripe,Logistic,Overripe,0.7824366
+1198,-1,Overripe,Logistic,Overripe,0.6212972
+1200,-1,Overripe,Logistic,Ripe,0.6620313
+1206,-1,Overripe,Logistic,Overripe,0.9957371
+1211,-1,Overripe,Logistic,Overripe,0.68527865
+1220,-1,Overripe,Logistic,Overripe,0.98515135
+1221,-1,Overripe,Logistic,Overripe,0.9812909
+17,-1,Unripe,Colour logistic,Unripe,0.999148
+21,-1,Unripe,Colour logistic,Unripe,0.99997425
+22,-1,Unripe,Colour logistic,Unripe,0.9704362
+36,-1,Unripe,Colour logistic,Unripe,0.96851504
+41,-1,Unripe,Colour logistic,Unripe,0.99900156
+42,-1,Unripe,Colour logistic,Unripe,0.9880167
+47,-1,Unripe,Colour logistic,Unripe,0.99680305
+49,-1,Unripe,Colour logistic,Unripe,0.9953081
+50,-1,Unripe,Colour logistic,Unripe,0.98128855
+52,-1,Unripe,Colour logistic,Unripe,0.9951185
+55,-1,Unripe,Colour logistic,Unripe,0.9998165
+56,-1,Unripe,Colour logistic,Ripe,0.55790627
+57,-1,Unripe,Colour logistic,Unripe,0.92799234
+60,-1,Unripe,Colour logistic,Unripe,0.99834704
+61,-1,Unripe,Colour logistic,Unripe,0.9989813
+62,-1,Unripe,Colour logistic,Overripe,0.99184155
+68,-1,Unripe,Colour logistic,Unripe,0.9484939
+72,-1,Unripe,Colour logistic,Unripe,0.9922233
+75,-1,Unripe,Colour logistic,Unripe,0.8370981
+79,-1,Unripe,Colour logistic,Unripe,0.9999503
+82,-1,Unripe,Colour logistic,Unripe,0.9997009
+89,-1,Unripe,Colour logistic,Unripe,0.9970366
+98,-1,Unripe,Colour logistic,Unripe,0.99934894
+102,-1,Unripe,Colour logistic,Unripe,0.776623
+114,-1,Unripe,Colour logistic,Unripe,0.9910725
+130,-1,Unripe,Colour logistic,Unripe,0.9847313
+141,-1,Unripe,Colour logistic,Unripe,0.6688998
+146,-1,Unripe,Colour logistic,Unripe,0.9976497
+154,-1,Unripe,Colour logistic,Unripe,0.573696
+169,-1,Unripe,Colour logistic,Unripe,0.9882427
+172,-1,Unripe,Colour logistic,Unripe,0.88099295
+177,-1,Unripe,Colour logistic,Unripe,0.9985287
+178,-1,Unripe,Colour logistic,Unripe,0.99987006
+183,-1,Unripe,Colour logistic,Ripe,0.92271227
+186,-1,Unripe,Colour logistic,Unripe,0.9918358
+188,-1,Unripe,Colour logistic,Ripe,0.8567744
+189,-1,Unripe,Colour logistic,Unripe,0.713546
+200,-1,Unripe,Colour logistic,Unripe,0.9906943
+202,-1,Unripe,Colour logistic,Unripe,0.9207315
+210,-1,Unripe,Colour logistic,Unripe,0.9986255
+215,-1,Unripe,Colour logistic,Unripe,0.9921731
+216,-1,Unripe,Colour logistic,Unripe,0.99894243
+221,-1,Unripe,Colour logistic,Unripe,0.8154503
+224,-1,Unripe,Colour logistic,Unripe,0.99989545
+228,-1,Unripe,Colour logistic,Unripe,0.8683252
+231,-1,Unripe,Colour logistic,Unripe,0.9400469
+240,-1,Unripe,Colour logistic,Unripe,0.6110789
+242,-1,Unripe,Colour logistic,Unripe,0.9424118
+260,-1,Unripe,Colour logistic,Unripe,0.9415492
+261,-1,Unripe,Colour logistic,Unripe,0.99950624
+266,-1,Unripe,Colour logistic,Unripe,0.9219607
+269,-1,Unripe,Colour logistic,Unripe,0.96135247
+273,-1,Unripe,Colour logistic,Unripe,0.9981224
+277,-1,Unripe,Colour logistic,Unripe,0.83099717
+298,-1,Unripe,Colour logistic,Unripe,0.99947864
+299,-1,Unripe,Colour logistic,Unripe,0.9903694
+300,-1,Unripe,Colour logistic,Unripe,0.9998976
+303,-1,Unripe,Colour logistic,Unripe,0.995363
+306,-1,Unripe,Colour logistic,Unripe,0.98643386
+308,-1,Unripe,Colour logistic,Unripe,0.981233
+309,-1,Unripe,Colour logistic,Unripe,0.99531627
+312,-1,Unripe,Colour logistic,Unripe,0.99544865
+313,-1,Unripe,Colour logistic,Unripe,0.9830253
+314,-1,Unripe,Colour logistic,Unripe,0.9520911
+320,-1,Unripe,Colour logistic,Unripe,0.9676739
+326,-1,Unripe,Colour logistic,Ripe,0.8049267
+327,-1,Unripe,Colour logistic,Unripe,1.0
+328,-1,Unripe,Colour logistic,Unripe,0.9994785
+354,-1,Ripe,Colour logistic,Ripe,0.8601048
+361,-1,Ripe,Colour logistic,Ripe,0.9978357
+373,-1,Ripe,Colour logistic,Ripe,0.7343325
+374,-1,Ripe,Colour logistic,Ripe,0.9183711
+380,-1,Ripe,Colour logistic,Ripe,0.9690466
+387,-1,Ripe,Colour logistic,Ripe,0.9912593
+389,-1,Ripe,Colour logistic,Ripe,0.98758334
+393,-1,Ripe,Colour logistic,Ripe,0.9485931
+395,-1,Ripe,Colour logistic,Ripe,0.99885786
+407,-1,Ripe,Colour logistic,Ripe,0.67772615
+412,-1,Ripe,Colour logistic,Unripe,0.6616704
+414,-1,Ripe,Colour logistic,Ripe,0.93644124
+419,-1,Ripe,Colour logistic,Ripe,0.9960078
+423,-1,Ripe,Colour logistic,Ripe,0.5835025
+425,-1,Ripe,Colour logistic,Ripe,0.9762862
+427,-1,Ripe,Colour logistic,Ripe,0.9819589
+428,-1,Ripe,Colour logistic,Ripe,0.98620284
+433,-1,Ripe,Colour logistic,Ripe,0.90406406
+434,-1,Ripe,Colour logistic,Overripe,0.7876856
+436,-1,Ripe,Colour logistic,Ripe,0.9554097
+439,-1,Ripe,Colour logistic,Ripe,0.73891115
+441,-1,Ripe,Colour logistic,Ripe,0.9505451
+444,-1,Ripe,Colour logistic,Ripe,0.9632648
+450,-1,Ripe,Colour logistic,Ripe,0.9972299
+451,-1,Ripe,Colour logistic,Unripe,0.53960323
+468,-1,Ripe,Colour logistic,Ripe,0.99928963
+472,-1,Ripe,Colour logistic,Ripe,0.88455003
+481,-1,Ripe,Colour logistic,Ripe,0.58035445
+482,-1,Ripe,Colour logistic,Ripe,0.8739488
+484,-1,Ripe,Colour logistic,Ripe,0.9971078
+496,-1,Ripe,Colour logistic,Ripe,0.7965477
+498,-1,Ripe,Colour logistic,Ripe,0.99977475
+504,-1,Ripe,Colour logistic,Ripe,0.70938057
+505,-1,Ripe,Colour logistic,Unripe,0.5807461
+506,-1,Ripe,Colour logistic,Ripe,0.99978584
+507,-1,Ripe,Colour logistic,Unripe,0.96091497
+512,-1,Ripe,Colour logistic,Unripe,0.9582415
+515,-1,Ripe,Colour logistic,Ripe,0.9237383
+516,-1,Ripe,Colour logistic,Unripe,0.75370395
+517,-1,Ripe,Colour logistic,Ripe,0.97701025
+518,-1,Ripe,Colour logistic,Ripe,0.9654731
+519,-1,Ripe,Colour logistic,Ripe,0.9636046
+520,-1,Ripe,Colour logistic,Ripe,0.99727553
+521,-1,Ripe,Colour logistic,Unripe,0.8660412
+523,-1,Ripe,Colour logistic,Ripe,0.8685728
+538,-1,Ripe,Colour logistic,Ripe,0.99719656
+547,-1,Ripe,Colour logistic,Overripe,0.57902455
+548,-1,Ripe,Colour logistic,Ripe,0.6617034
+553,-1,Ripe,Colour logistic,Ripe,0.9923609
+555,-1,Ripe,Colour logistic,Ripe,0.99998605
+566,-1,Ripe,Colour logistic,Overripe,0.70926297
+574,-1,Ripe,Colour logistic,Ripe,0.98363435
+577,-1,Ripe,Colour logistic,Overripe,0.53759176
+578,-1,Ripe,Colour logistic,Ripe,0.9596052
+580,-1,Ripe,Colour logistic,Ripe,0.9559517
+594,-1,Ripe,Colour logistic,Overripe,0.9993587
+605,-1,Ripe,Colour logistic,Ripe,0.99799466
+611,-1,Ripe,Colour logistic,Ripe,0.98798543
+617,-1,Ripe,Colour logistic,Overripe,0.7449721
+625,-1,Ripe,Colour logistic,Ripe,0.93308306
+628,-1,Ripe,Colour logistic,Ripe,0.8870751
+630,-1,Ripe,Colour logistic,Overripe,0.5863416
+638,-1,Ripe,Colour logistic,Ripe,0.89863515
+647,-1,Ripe,Colour logistic,Ripe,0.99550384
+651,-1,Ripe,Colour logistic,Overripe,0.74696636
+653,-1,Ripe,Colour logistic,Overripe,0.99732924
+657,-1,Ripe,Colour logistic,Ripe,0.9998671
+665,-1,Ripe,Colour logistic,Ripe,0.8308671
+671,-1,Ripe,Colour logistic,Ripe,0.99965274
+698,-1,Ripe,Colour logistic,Ripe,0.9991824
+700,-1,Ripe,Colour logistic,Ripe,0.9999653
+703,-1,Ripe,Colour logistic,Ripe,0.6686459
+705,-1,Ripe,Colour logistic,Ripe,0.9828615
+711,-1,Ripe,Colour logistic,Ripe,0.99873096
+716,-1,Ripe,Colour logistic,Ripe,0.9963264
+717,-1,Ripe,Colour logistic,Ripe,0.9190785
+719,-1,Ripe,Colour logistic,Ripe,0.8983645
+749,-1,Ripe,Colour logistic,Ripe,0.7180965
+752,-1,Ripe,Colour logistic,Ripe,0.95499444
+758,-1,Ripe,Colour logistic,Ripe,0.9997795
+761,-1,Ripe,Colour logistic,Ripe,0.9935958
+762,-1,Ripe,Colour logistic,Ripe,0.99995995
+764,-1,Ripe,Colour logistic,Ripe,0.49268878
+765,-1,Ripe,Colour logistic,Ripe,0.7165296
+770,-1,Ripe,Colour logistic,Ripe,0.99999547
+771,-1,Ripe,Colour logistic,Ripe,0.99964833
+775,-1,Ripe,Colour logistic,Ripe,0.972774
+777,-1,Ripe,Colour logistic,Ripe,0.9980861
+779,-1,Ripe,Colour logistic,Ripe,0.99713874
+786,-1,Overripe,Colour logistic,Overripe,0.9923781
+790,-1,Overripe,Colour logistic,Overripe,0.81639296
+791,-1,Overripe,Colour logistic,Overripe,0.9484629
+796,-1,Overripe,Colour logistic,Overripe,0.9999137
+807,-1,Overripe,Colour logistic,Overripe,0.9999652
+811,-1,Overripe,Colour logistic,Overripe,0.99943084
+822,-1,Overripe,Colour logistic,Overripe,0.9964663
+824,-1,Overripe,Colour logistic,Overripe,0.99873143
+833,-1,Overripe,Colour logistic,Overripe,0.99632096
+849,-1,Overripe,Colour logistic,Overripe,0.9980562
+855,-1,Overripe,Colour logistic,Overripe,0.99916005
+856,-1,Overripe,Colour logistic,Overripe,0.9999268
+860,-1,Overripe,Colour logistic,Overripe,0.9832644
+872,-1,Overripe,Colour logistic,Overripe,0.9967225
+892,-1,Overripe,Colour logistic,Overripe,0.9861436
+896,-1,Overripe,Colour logistic,Overripe,0.99846077
+897,-1,Overripe,Colour logistic,Overripe,0.99802834
+903,-1,Overripe,Colour logistic,Overripe,0.97571623
+905,-1,Overripe,Colour logistic,Overripe,0.96535283
+910,-1,Overripe,Colour logistic,Overripe,0.97455907
+917,-1,Overripe,Colour logistic,Overripe,0.9992442
+922,-1,Overripe,Colour logistic,Overripe,0.94881874
+924,-1,Overripe,Colour logistic,Overripe,0.99981755
+926,-1,Overripe,Colour logistic,Overripe,0.9607381
+938,-1,Overripe,Colour logistic,Overripe,0.9882671
+940,-1,Overripe,Colour logistic,Overripe,0.78472173
+950,-1,Overripe,Colour logistic,Overripe,0.9891332
+960,-1,Overripe,Colour logistic,Overripe,0.95119786
+965,-1,Overripe,Colour logistic,Overripe,0.74617404
+966,-1,Overripe,Colour logistic,Overripe,0.98206896
+967,-1,Overripe,Colour logistic,Overripe,0.9623979
+983,-1,Overripe,Colour logistic,Overripe,0.76948917
+984,-1,Overripe,Colour logistic,Overripe,0.94917625
+990,-1,Overripe,Colour logistic,Overripe,0.9159386
+991,-1,Overripe,Colour logistic,Overripe,0.6155549
+997,-1,Overripe,Colour logistic,Overripe,0.67103297
+1007,-1,Overripe,Colour logistic,Overripe,0.6495953
+1010,-1,Overripe,Colour logistic,Overripe,0.9290957
+1011,-1,Overripe,Colour logistic,Overripe,0.9082809
+1028,-1,Overripe,Colour logistic,Overripe,0.98418796
+1033,-1,Overripe,Colour logistic,Overripe,0.9083431
+1034,-1,Overripe,Colour logistic,Overripe,0.96221215
+1037,-1,Overripe,Colour logistic,Overripe,0.9235789
+1040,-1,Overripe,Colour logistic,Overripe,0.94101495
+1044,-1,Overripe,Colour logistic,Overripe,0.8824119
+1045,-1,Overripe,Colour logistic,Overripe,0.8424247
+1048,-1,Overripe,Colour logistic,Overripe,0.8134457
+1049,-1,Overripe,Colour logistic,Overripe,0.98532283
+1052,-1,Overripe,Colour logistic,Overripe,0.89400864
+1054,-1,Overripe,Colour logistic,Overripe,0.9072153
+1063,-1,Overripe,Colour logistic,Overripe,0.98811185
+1065,-1,Overripe,Colour logistic,Overripe,0.90704244
+1067,-1,Overripe,Colour logistic,Overripe,0.9977186
+1068,-1,Overripe,Colour logistic,Overripe,0.99962616
+1073,-1,Overripe,Colour logistic,Overripe,0.9604464
+1083,-1,Overripe,Colour logistic,Overripe,0.9236549
+1086,-1,Overripe,Colour logistic,Overripe,0.99813324
+1089,-1,Overripe,Colour logistic,Overripe,0.99646384
+1096,-1,Overripe,Colour logistic,Unripe,0.52433354
+1100,-1,Overripe,Colour logistic,Overripe,0.9949739
+1104,-1,Overripe,Colour logistic,Overripe,0.9743872
+1107,-1,Overripe,Colour logistic,Overripe,0.99037945
+1109,-1,Overripe,Colour logistic,Overripe,0.74388146
+1114,-1,Overripe,Colour logistic,Overripe,0.9999988
+1122,-1,Overripe,Colour logistic,Overripe,0.9978497
+1123,-1,Overripe,Colour logistic,Overripe,0.9982943
+1126,-1,Overripe,Colour logistic,Overripe,0.93785304
+1129,-1,Overripe,Colour logistic,Overripe,0.98655856
+1132,-1,Overripe,Colour logistic,Overripe,0.9928329
+1133,-1,Overripe,Colour logistic,Overripe,0.96845055
+1137,-1,Overripe,Colour logistic,Overripe,0.703949
+1140,-1,Overripe,Colour logistic,Overripe,0.96131766
+1150,-1,Overripe,Colour logistic,Overripe,0.9979311
+1153,-1,Overripe,Colour logistic,Overripe,0.9926742
+1174,-1,Overripe,Colour logistic,Overripe,0.9988034
+1180,-1,Overripe,Colour logistic,Overripe,0.9744408
+1182,-1,Overripe,Colour logistic,Overripe,0.7819319
+1186,-1,Overripe,Colour logistic,Overripe,0.66212577
+1187,-1,Overripe,Colour logistic,Overripe,0.8596455
+1189,-1,Overripe,Colour logistic,Overripe,0.80966806
+1192,-1,Overripe,Colour logistic,Overripe,0.76594174
+1194,-1,Overripe,Colour logistic,Overripe,0.99206805
+1198,-1,Overripe,Colour logistic,Ripe,0.65540874
+1200,-1,Overripe,Colour logistic,Overripe,0.9315466
+1206,-1,Overripe,Colour logistic,Overripe,0.9980702
+1211,-1,Overripe,Colour logistic,Overripe,0.9995726
+1220,-1,Overripe,Colour logistic,Overripe,0.9999429
+1221,-1,Overripe,Colour logistic,Overripe,0.9817993
+17,-1,Unripe,Initial dense,Unripe,0.99999416
+21,-1,Unripe,Initial dense,Unripe,0.99966824
+22,-1,Unripe,Initial dense,Unripe,0.99221945
+36,-1,Unripe,Initial dense,Unripe,0.9926944
+41,-1,Unripe,Initial dense,Unripe,0.99984145
+42,-1,Unripe,Initial dense,Unripe,0.9999914
+47,-1,Unripe,Initial dense,Unripe,0.9999964
+49,-1,Unripe,Initial dense,Unripe,0.9999987
+50,-1,Unripe,Initial dense,Unripe,0.9997634
+52,-1,Unripe,Initial dense,Unripe,0.9995815
+55,-1,Unripe,Initial dense,Unripe,0.99953496
+56,-1,Unripe,Initial dense,Unripe,0.98095465
+57,-1,Unripe,Initial dense,Unripe,0.9107586
+60,-1,Unripe,Initial dense,Unripe,1.0
+61,-1,Unripe,Initial dense,Unripe,0.9999999
+62,-1,Unripe,Initial dense,Unripe,0.9998
+68,-1,Unripe,Initial dense,Unripe,0.999977
+72,-1,Unripe,Initial dense,Unripe,0.99994123
+75,-1,Unripe,Initial dense,Unripe,0.99938357
+79,-1,Unripe,Initial dense,Unripe,1.0
+82,-1,Unripe,Initial dense,Unripe,0.9992872
+89,-1,Unripe,Initial dense,Unripe,0.96028453
+98,-1,Unripe,Initial dense,Unripe,0.999998
+102,-1,Unripe,Initial dense,Unripe,0.998331
+114,-1,Unripe,Initial dense,Unripe,0.99967086
+130,-1,Unripe,Initial dense,Unripe,0.95777434
+141,-1,Unripe,Initial dense,Unripe,0.85549176
+146,-1,Unripe,Initial dense,Unripe,0.97598016
+154,-1,Unripe,Initial dense,Unripe,0.99672407
+169,-1,Unripe,Initial dense,Unripe,0.69786507
+172,-1,Unripe,Initial dense,Unripe,0.8351543
+177,-1,Unripe,Initial dense,Unripe,0.9999199
+178,-1,Unripe,Initial dense,Unripe,0.99999774
+183,-1,Unripe,Initial dense,Overripe,0.8272328
+186,-1,Unripe,Initial dense,Unripe,0.822982
+188,-1,Unripe,Initial dense,Unripe,0.99481505
+189,-1,Unripe,Initial dense,Ripe,0.720349
+200,-1,Unripe,Initial dense,Unripe,0.8460228
+202,-1,Unripe,Initial dense,Unripe,0.9999082
+210,-1,Unripe,Initial dense,Unripe,0.9473074
+215,-1,Unripe,Initial dense,Unripe,0.6899623
+216,-1,Unripe,Initial dense,Unripe,0.99998224
+221,-1,Unripe,Initial dense,Unripe,0.9966961
+224,-1,Unripe,Initial dense,Unripe,0.9999094
+228,-1,Unripe,Initial dense,Ripe,0.65237373
+231,-1,Unripe,Initial dense,Unripe,0.92475075
+240,-1,Unripe,Initial dense,Ripe,0.70506644
+242,-1,Unripe,Initial dense,Unripe,0.9912798
+260,-1,Unripe,Initial dense,Overripe,0.9648041
+261,-1,Unripe,Initial dense,Unripe,0.9999465
+266,-1,Unripe,Initial dense,Overripe,0.9924349
+269,-1,Unripe,Initial dense,Unripe,0.9990656
+273,-1,Unripe,Initial dense,Unripe,0.9975357
+277,-1,Unripe,Initial dense,Unripe,0.82906556
+298,-1,Unripe,Initial dense,Unripe,0.9824389
+299,-1,Unripe,Initial dense,Unripe,0.98813325
+300,-1,Unripe,Initial dense,Unripe,0.9999995
+303,-1,Unripe,Initial dense,Ripe,0.93491936
+306,-1,Unripe,Initial dense,Unripe,0.55491024
+308,-1,Unripe,Initial dense,Unripe,0.9744187
+309,-1,Unripe,Initial dense,Unripe,0.99929965
+312,-1,Unripe,Initial dense,Unripe,0.99808407
+313,-1,Unripe,Initial dense,Unripe,0.9985234
+314,-1,Unripe,Initial dense,Unripe,0.6947138
+320,-1,Unripe,Initial dense,Ripe,0.94962853
+326,-1,Unripe,Initial dense,Unripe,1.0
+327,-1,Unripe,Initial dense,Unripe,0.8986444
+328,-1,Unripe,Initial dense,Unripe,0.9937737
+354,-1,Ripe,Initial dense,Ripe,0.9701072
+361,-1,Ripe,Initial dense,Ripe,0.9931212
+373,-1,Ripe,Initial dense,Ripe,0.9561259
+374,-1,Ripe,Initial dense,Ripe,0.6811936
+380,-1,Ripe,Initial dense,Ripe,0.98245287
+387,-1,Ripe,Initial dense,Ripe,0.98738676
+389,-1,Ripe,Initial dense,Ripe,0.99408937
+393,-1,Ripe,Initial dense,Overripe,0.96116763
+395,-1,Ripe,Initial dense,Ripe,0.9931681
+407,-1,Ripe,Initial dense,Ripe,0.6396818
+412,-1,Ripe,Initial dense,Ripe,0.97539943
+414,-1,Ripe,Initial dense,Overripe,0.967553
+419,-1,Ripe,Initial dense,Ripe,0.708007
+423,-1,Ripe,Initial dense,Ripe,0.9728457
+425,-1,Ripe,Initial dense,Ripe,0.998941
+427,-1,Ripe,Initial dense,Ripe,0.72416747
+428,-1,Ripe,Initial dense,Ripe,0.84907037
+433,-1,Ripe,Initial dense,Ripe,0.6846445
+434,-1,Ripe,Initial dense,Overripe,0.9638329
+436,-1,Ripe,Initial dense,Ripe,0.7398404
+439,-1,Ripe,Initial dense,Ripe,0.77613914
+441,-1,Ripe,Initial dense,Ripe,0.99972075
+444,-1,Ripe,Initial dense,Ripe,0.9843387
+450,-1,Ripe,Initial dense,Ripe,0.9999924
+451,-1,Ripe,Initial dense,Ripe,0.736939
+468,-1,Ripe,Initial dense,Ripe,0.9997975
+472,-1,Ripe,Initial dense,Unripe,0.8729134
+481,-1,Ripe,Initial dense,Ripe,0.98724014
+482,-1,Ripe,Initial dense,Ripe,0.9992017
+484,-1,Ripe,Initial dense,Ripe,0.9971259
+496,-1,Ripe,Initial dense,Ripe,0.99529946
+498,-1,Ripe,Initial dense,Ripe,0.999995
+504,-1,Ripe,Initial dense,Ripe,0.8207723
+505,-1,Ripe,Initial dense,Ripe,0.99054796
+506,-1,Ripe,Initial dense,Ripe,0.9999999
+507,-1,Ripe,Initial dense,Unripe,0.9999999
+512,-1,Ripe,Initial dense,Unripe,0.9259969
+515,-1,Ripe,Initial dense,Ripe,0.9990319
+516,-1,Ripe,Initial dense,Ripe,0.9988673
+517,-1,Ripe,Initial dense,Ripe,0.99964595
+518,-1,Ripe,Initial dense,Ripe,0.99915004
+519,-1,Ripe,Initial dense,Ripe,0.9980591
+520,-1,Ripe,Initial dense,Ripe,0.99731797
+521,-1,Ripe,Initial dense,Unripe,0.9998605
+523,-1,Ripe,Initial dense,Ripe,0.99399734
+538,-1,Ripe,Initial dense,Ripe,0.9959235
+547,-1,Ripe,Initial dense,Ripe,0.97088933
+548,-1,Ripe,Initial dense,Ripe,0.98987293
+553,-1,Ripe,Initial dense,Ripe,0.641215
+555,-1,Ripe,Initial dense,Ripe,0.9998179
+566,-1,Ripe,Initial dense,Overripe,0.9697252
+574,-1,Ripe,Initial dense,Overripe,0.9732921
+577,-1,Ripe,Initial dense,Overripe,0.98774743
+578,-1,Ripe,Initial dense,Ripe,0.9995116
+580,-1,Ripe,Initial dense,Ripe,0.99999595
+594,-1,Ripe,Initial dense,Ripe,0.99915767
+605,-1,Ripe,Initial dense,Ripe,0.9923465
+611,-1,Ripe,Initial dense,Ripe,0.9021356
+617,-1,Ripe,Initial dense,Overripe,0.99928576
+625,-1,Ripe,Initial dense,Overripe,0.9894695
+628,-1,Ripe,Initial dense,Ripe,0.82997745
+630,-1,Ripe,Initial dense,Ripe,0.5750103
+638,-1,Ripe,Initial dense,Overripe,0.99942005
+647,-1,Ripe,Initial dense,Ripe,0.9998659
+651,-1,Ripe,Initial dense,Ripe,0.99996734
+653,-1,Ripe,Initial dense,Ripe,0.7792089
+657,-1,Ripe,Initial dense,Ripe,0.99738187
+665,-1,Ripe,Initial dense,Ripe,0.9999981
+671,-1,Ripe,Initial dense,Ripe,1.0
+698,-1,Ripe,Initial dense,Ripe,0.9893295
+700,-1,Ripe,Initial dense,Ripe,0.99999845
+703,-1,Ripe,Initial dense,Ripe,0.99993503
+705,-1,Ripe,Initial dense,Ripe,0.55592376
+711,-1,Ripe,Initial dense,Ripe,0.99820817
+716,-1,Ripe,Initial dense,Overripe,0.55627185
+717,-1,Ripe,Initial dense,Ripe,0.7074687
+719,-1,Ripe,Initial dense,Ripe,0.86402553
+749,-1,Ripe,Initial dense,Ripe,0.999808
+752,-1,Ripe,Initial dense,Ripe,0.9963961
+758,-1,Ripe,Initial dense,Ripe,0.9999993
+761,-1,Ripe,Initial dense,Overripe,0.9999994
+762,-1,Ripe,Initial dense,Ripe,0.98085773
+764,-1,Ripe,Initial dense,Ripe,0.6996837
+765,-1,Ripe,Initial dense,Ripe,0.99969745
+770,-1,Ripe,Initial dense,Ripe,0.994266
+771,-1,Ripe,Initial dense,Overripe,0.8339052
+775,-1,Ripe,Initial dense,Overripe,0.7455778
+777,-1,Ripe,Initial dense,Overripe,0.780923
+779,-1,Ripe,Initial dense,Ripe,0.9803884
+786,-1,Overripe,Initial dense,Overripe,0.99999714
+790,-1,Overripe,Initial dense,Overripe,0.9999962
+791,-1,Overripe,Initial dense,Overripe,0.9993426
+796,-1,Overripe,Initial dense,Overripe,0.99999964
+807,-1,Overripe,Initial dense,Overripe,0.97342324
+811,-1,Overripe,Initial dense,Overripe,0.98871475
+822,-1,Overripe,Initial dense,Overripe,1.0
+824,-1,Overripe,Initial dense,Overripe,0.99997807
+833,-1,Overripe,Initial dense,Overripe,0.9998919
+849,-1,Overripe,Initial dense,Overripe,1.0
+855,-1,Overripe,Initial dense,Overripe,0.99999785
+856,-1,Overripe,Initial dense,Overripe,0.99999845
+860,-1,Overripe,Initial dense,Overripe,0.9999887
+872,-1,Overripe,Initial dense,Overripe,1.0
+892,-1,Overripe,Initial dense,Overripe,0.9994893
+896,-1,Overripe,Initial dense,Overripe,0.9999999
+897,-1,Overripe,Initial dense,Overripe,0.9999832
+903,-1,Overripe,Initial dense,Overripe,1.0
+905,-1,Overripe,Initial dense,Overripe,0.84963435
+910,-1,Overripe,Initial dense,Ripe,0.9173052
+917,-1,Overripe,Initial dense,Overripe,0.99746025
+922,-1,Overripe,Initial dense,Overripe,0.9999174
+924,-1,Overripe,Initial dense,Overripe,0.85844517
+926,-1,Overripe,Initial dense,Overripe,0.999985
+938,-1,Overripe,Initial dense,Overripe,0.9953679
+940,-1,Overripe,Initial dense,Ripe,0.5555927
+950,-1,Overripe,Initial dense,Overripe,0.98763186
+960,-1,Overripe,Initial dense,Ripe,0.9202583
+965,-1,Overripe,Initial dense,Ripe,0.7023602
+966,-1,Overripe,Initial dense,Overripe,0.7108826
+967,-1,Overripe,Initial dense,Ripe,0.7873017
+983,-1,Overripe,Initial dense,Ripe,0.8412674
+984,-1,Overripe,Initial dense,Overripe,0.9839728
+990,-1,Overripe,Initial dense,Ripe,0.78556937
+991,-1,Overripe,Initial dense,Ripe,0.80860233
+997,-1,Overripe,Initial dense,Overripe,0.8987762
+1007,-1,Overripe,Initial dense,Overripe,0.88758665
+1010,-1,Overripe,Initial dense,Ripe,0.5998575
+1011,-1,Overripe,Initial dense,Ripe,0.9123484
+1028,-1,Overripe,Initial dense,Unripe,0.54926413
+1033,-1,Overripe,Initial dense,Overripe,0.9006044
+1034,-1,Overripe,Initial dense,Ripe,0.92123646
+1037,-1,Overripe,Initial dense,Overripe,0.94975364
+1040,-1,Overripe,Initial dense,Ripe,0.5005556
+1044,-1,Overripe,Initial dense,Ripe,0.6292274
+1045,-1,Overripe,Initial dense,Overripe,0.53041583
+1048,-1,Overripe,Initial dense,Unripe,0.9980792
+1049,-1,Overripe,Initial dense,Overripe,0.98555297
+1052,-1,Overripe,Initial dense,Ripe,0.9788801
+1054,-1,Overripe,Initial dense,Ripe,0.9784606
+1063,-1,Overripe,Initial dense,Ripe,0.81775415
+1065,-1,Overripe,Initial dense,Overripe,0.9998795
+1067,-1,Overripe,Initial dense,Overripe,0.5549983
+1068,-1,Overripe,Initial dense,Ripe,0.6007822
+1073,-1,Overripe,Initial dense,Overripe,0.69388455
+1083,-1,Overripe,Initial dense,Ripe,0.9999578
+1086,-1,Overripe,Initial dense,Overripe,0.9998865
+1089,-1,Overripe,Initial dense,Overripe,0.9583627
+1096,-1,Overripe,Initial dense,Overripe,0.88289225
+1100,-1,Overripe,Initial dense,Overripe,0.999961
+1104,-1,Overripe,Initial dense,Ripe,0.4995291
+1107,-1,Overripe,Initial dense,Overripe,0.9999988
+1109,-1,Overripe,Initial dense,Overripe,0.9957628
+1114,-1,Overripe,Initial dense,Overripe,0.99999166
+1122,-1,Overripe,Initial dense,Overripe,0.9999924
+1123,-1,Overripe,Initial dense,Overripe,0.9999999
+1126,-1,Overripe,Initial dense,Overripe,0.9495254
+1129,-1,Overripe,Initial dense,Overripe,0.99998736
+1132,-1,Overripe,Initial dense,Overripe,0.99999976
+1133,-1,Overripe,Initial dense,Overripe,0.99998486
+1137,-1,Overripe,Initial dense,Unripe,0.99781275
+1140,-1,Overripe,Initial dense,Overripe,1.0
+1150,-1,Overripe,Initial dense,Overripe,0.984056
+1153,-1,Overripe,Initial dense,Overripe,0.997663
+1174,-1,Overripe,Initial dense,Overripe,1.0
+1180,-1,Overripe,Initial dense,Ripe,0.9778641
+1182,-1,Overripe,Initial dense,Overripe,0.9253842
+1186,-1,Overripe,Initial dense,Ripe,0.5483751
+1187,-1,Overripe,Initial dense,Ripe,0.5628239
+1189,-1,Overripe,Initial dense,Ripe,0.96616113
+1192,-1,Overripe,Initial dense,Overripe,0.9777736
+1194,-1,Overripe,Initial dense,Overripe,0.997718
+1198,-1,Overripe,Initial dense,Ripe,0.9918366
+1200,-1,Overripe,Initial dense,Ripe,0.63301986
+1206,-1,Overripe,Initial dense,Overripe,0.9986085
+1211,-1,Overripe,Initial dense,Overripe,0.999985
+1220,-1,Overripe,Initial dense,Overripe,0.9993931
+1221,-1,Overripe,Initial dense,Overripe,0.99885106
+17,-1,Unripe,Tuned dense,Unripe,0.99941826
+21,-1,Unripe,Tuned dense,Unripe,0.99926525
+22,-1,Unripe,Tuned dense,Unripe,0.97735023
+36,-1,Unripe,Tuned dense,Unripe,0.98340076
+41,-1,Unripe,Tuned dense,Unripe,0.99648094
+42,-1,Unripe,Tuned dense,Unripe,0.99063313
+47,-1,Unripe,Tuned dense,Unripe,0.9889994
+49,-1,Unripe,Tuned dense,Unripe,0.99263096
+50,-1,Unripe,Tuned dense,Unripe,0.996756
+52,-1,Unripe,Tuned dense,Unripe,0.99658394
+55,-1,Unripe,Tuned dense,Unripe,0.9994754
+56,-1,Unripe,Tuned dense,Unripe,0.61185175
+57,-1,Unripe,Tuned dense,Unripe,0.9959764
+60,-1,Unripe,Tuned dense,Unripe,0.99819213
+61,-1,Unripe,Tuned dense,Unripe,0.9981357
+62,-1,Unripe,Tuned dense,Overripe,0.95880306
+68,-1,Unripe,Tuned dense,Unripe,0.99463767
+72,-1,Unripe,Tuned dense,Unripe,0.99433845
+75,-1,Unripe,Tuned dense,Unripe,0.9651181
+79,-1,Unripe,Tuned dense,Unripe,0.9995932
+82,-1,Unripe,Tuned dense,Unripe,0.9990042
+89,-1,Unripe,Tuned dense,Unripe,0.9988193
+98,-1,Unripe,Tuned dense,Unripe,0.9955379
+102,-1,Unripe,Tuned dense,Unripe,0.9094231
+114,-1,Unripe,Tuned dense,Unripe,0.9134586
+130,-1,Unripe,Tuned dense,Unripe,0.97862774
+141,-1,Unripe,Tuned dense,Unripe,0.878047
+146,-1,Unripe,Tuned dense,Unripe,0.9856251
+154,-1,Unripe,Tuned dense,Unripe,0.7160769
+169,-1,Unripe,Tuned dense,Unripe,0.96304905
+172,-1,Unripe,Tuned dense,Unripe,0.84251046
+177,-1,Unripe,Tuned dense,Unripe,0.995535
+178,-1,Unripe,Tuned dense,Unripe,0.9990945
+183,-1,Unripe,Tuned dense,Ripe,0.94059795
+186,-1,Unripe,Tuned dense,Unripe,0.99310476
+188,-1,Unripe,Tuned dense,Ripe,0.7029514
+189,-1,Unripe,Tuned dense,Unripe,0.9136259
+200,-1,Unripe,Tuned dense,Unripe,0.98438317
+202,-1,Unripe,Tuned dense,Unripe,0.9711457
+210,-1,Unripe,Tuned dense,Unripe,0.9944512
+215,-1,Unripe,Tuned dense,Unripe,0.992965
+216,-1,Unripe,Tuned dense,Unripe,0.9948462
+221,-1,Unripe,Tuned dense,Unripe,0.67588127
+224,-1,Unripe,Tuned dense,Unripe,0.99933064
+228,-1,Unripe,Tuned dense,Unripe,0.9480452
+231,-1,Unripe,Tuned dense,Unripe,0.98356676
+240,-1,Unripe,Tuned dense,Unripe,0.87415123
+242,-1,Unripe,Tuned dense,Unripe,0.98052394
+260,-1,Unripe,Tuned dense,Unripe,0.9672501
+261,-1,Unripe,Tuned dense,Unripe,0.9958746
+266,-1,Unripe,Tuned dense,Unripe,0.9053055
+269,-1,Unripe,Tuned dense,Unripe,0.9922504
+273,-1,Unripe,Tuned dense,Unripe,0.99722016
+277,-1,Unripe,Tuned dense,Unripe,0.9704
+298,-1,Unripe,Tuned dense,Unripe,0.9995338
+299,-1,Unripe,Tuned dense,Unripe,0.9977258
+300,-1,Unripe,Tuned dense,Unripe,0.9994311
+303,-1,Unripe,Tuned dense,Unripe,0.99549246
+306,-1,Unripe,Tuned dense,Unripe,0.9918208
+308,-1,Unripe,Tuned dense,Unripe,0.9924541
+309,-1,Unripe,Tuned dense,Unripe,0.9977634
+312,-1,Unripe,Tuned dense,Unripe,0.9985071
+313,-1,Unripe,Tuned dense,Unripe,0.9981573
+314,-1,Unripe,Tuned dense,Unripe,0.98758507
+320,-1,Unripe,Tuned dense,Unripe,0.9476399
+326,-1,Unripe,Tuned dense,Unripe,0.99769944
+327,-1,Unripe,Tuned dense,Unripe,0.99997056
+328,-1,Unripe,Tuned dense,Unripe,0.99931777
+354,-1,Ripe,Tuned dense,Ripe,0.88870716
+361,-1,Ripe,Tuned dense,Ripe,0.9974401
+373,-1,Ripe,Tuned dense,Ripe,0.9049667
+374,-1,Ripe,Tuned dense,Ripe,0.9728028
+380,-1,Ripe,Tuned dense,Ripe,0.9798037
+387,-1,Ripe,Tuned dense,Ripe,0.9595901
+389,-1,Ripe,Tuned dense,Ripe,0.9846336
+393,-1,Ripe,Tuned dense,Ripe,0.97215635
+395,-1,Ripe,Tuned dense,Ripe,0.9985903
+407,-1,Ripe,Tuned dense,Ripe,0.6956191
+412,-1,Ripe,Tuned dense,Unripe,0.7200474
+414,-1,Ripe,Tuned dense,Ripe,0.9556328
+419,-1,Ripe,Tuned dense,Ripe,0.9943452
+423,-1,Ripe,Tuned dense,Ripe,0.5651646
+425,-1,Ripe,Tuned dense,Ripe,0.9824217
+427,-1,Ripe,Tuned dense,Ripe,0.9901155
+428,-1,Ripe,Tuned dense,Ripe,0.98413587
+433,-1,Ripe,Tuned dense,Ripe,0.9529133
+434,-1,Ripe,Tuned dense,Ripe,0.54623675
+436,-1,Ripe,Tuned dense,Ripe,0.9852939
+439,-1,Ripe,Tuned dense,Ripe,0.86713225
+441,-1,Ripe,Tuned dense,Ripe,0.9723193
+444,-1,Ripe,Tuned dense,Ripe,0.95620567
+450,-1,Ripe,Tuned dense,Ripe,0.94939667
+451,-1,Ripe,Tuned dense,Unripe,0.79860806
+468,-1,Ripe,Tuned dense,Ripe,0.99993956
+472,-1,Ripe,Tuned dense,Ripe,0.9697156
+481,-1,Ripe,Tuned dense,Ripe,0.7301653
+482,-1,Ripe,Tuned dense,Ripe,0.9713964
+484,-1,Ripe,Tuned dense,Ripe,0.99849296
+496,-1,Ripe,Tuned dense,Ripe,0.9430382
+498,-1,Ripe,Tuned dense,Ripe,0.9999713
+504,-1,Ripe,Tuned dense,Ripe,0.56546044
+505,-1,Ripe,Tuned dense,Ripe,0.7023746
+506,-1,Ripe,Tuned dense,Ripe,0.999803
+507,-1,Ripe,Tuned dense,Unripe,0.86675745
+512,-1,Ripe,Tuned dense,Unripe,0.9452161
+515,-1,Ripe,Tuned dense,Ripe,0.94947815
+516,-1,Ripe,Tuned dense,Ripe,0.60967827
+517,-1,Ripe,Tuned dense,Ripe,0.9509167
+518,-1,Ripe,Tuned dense,Ripe,0.9214192
+519,-1,Ripe,Tuned dense,Ripe,0.8952559
+520,-1,Ripe,Tuned dense,Ripe,0.9611567
+521,-1,Ripe,Tuned dense,Unripe,0.9801956
+523,-1,Ripe,Tuned dense,Ripe,0.9755456
+538,-1,Ripe,Tuned dense,Ripe,0.9996519
+547,-1,Ripe,Tuned dense,Ripe,0.8039514
+548,-1,Ripe,Tuned dense,Ripe,0.94070625
+553,-1,Ripe,Tuned dense,Ripe,0.9925057
+555,-1,Ripe,Tuned dense,Ripe,0.999984
+566,-1,Ripe,Tuned dense,Ripe,0.6654333
+574,-1,Ripe,Tuned dense,Ripe,0.98013604
+577,-1,Ripe,Tuned dense,Overripe,0.5977812
+578,-1,Ripe,Tuned dense,Ripe,0.9833071
+580,-1,Ripe,Tuned dense,Ripe,0.99667525
+594,-1,Ripe,Tuned dense,Overripe,0.99047333
+605,-1,Ripe,Tuned dense,Ripe,0.9986355
+611,-1,Ripe,Tuned dense,Ripe,0.99741554
+617,-1,Ripe,Tuned dense,Overripe,0.95647335
+625,-1,Ripe,Tuned dense,Overripe,0.6172145
+628,-1,Ripe,Tuned dense,Ripe,0.97100544
+630,-1,Ripe,Tuned dense,Overripe,0.55571747
+638,-1,Ripe,Tuned dense,Ripe,0.96016574
+647,-1,Ripe,Tuned dense,Ripe,0.99729675
+651,-1,Ripe,Tuned dense,Overripe,0.55956167
+653,-1,Ripe,Tuned dense,Overripe,0.9805681
+657,-1,Ripe,Tuned dense,Ripe,0.99980575
+665,-1,Ripe,Tuned dense,Ripe,0.63916653
+671,-1,Ripe,Tuned dense,Ripe,0.9846171
+698,-1,Ripe,Tuned dense,Ripe,0.9986725
+700,-1,Ripe,Tuned dense,Ripe,0.9998698
+703,-1,Ripe,Tuned dense,Overripe,0.7847033
+705,-1,Ripe,Tuned dense,Ripe,0.9892105
+711,-1,Ripe,Tuned dense,Ripe,0.9943401
+716,-1,Ripe,Tuned dense,Ripe,0.992638
+717,-1,Ripe,Tuned dense,Ripe,0.807452
+719,-1,Ripe,Tuned dense,Ripe,0.81923294
+749,-1,Ripe,Tuned dense,Ripe,0.6443229
+752,-1,Ripe,Tuned dense,Ripe,0.9747536
+758,-1,Ripe,Tuned dense,Ripe,0.99979776
+761,-1,Ripe,Tuned dense,Ripe,0.98197067
+762,-1,Ripe,Tuned dense,Ripe,0.999746
+764,-1,Ripe,Tuned dense,Ripe,0.50157404
+765,-1,Ripe,Tuned dense,Overripe,0.5845708
+770,-1,Ripe,Tuned dense,Ripe,0.99999094
+771,-1,Ripe,Tuned dense,Ripe,0.9983234
+775,-1,Ripe,Tuned dense,Ripe,0.9779218
+777,-1,Ripe,Tuned dense,Ripe,0.9958027
+779,-1,Ripe,Tuned dense,Ripe,0.9853262
+786,-1,Overripe,Tuned dense,Overripe,0.9913804
+790,-1,Overripe,Tuned dense,Overripe,0.8140554
+791,-1,Overripe,Tuned dense,Overripe,0.8765294
+796,-1,Overripe,Tuned dense,Overripe,0.99901986
+807,-1,Overripe,Tuned dense,Overripe,0.9996965
+811,-1,Overripe,Tuned dense,Overripe,0.999532
+822,-1,Overripe,Tuned dense,Overripe,0.9991079
+824,-1,Overripe,Tuned dense,Overripe,0.99710625
+833,-1,Overripe,Tuned dense,Overripe,0.9953838
+849,-1,Overripe,Tuned dense,Overripe,0.9975182
+855,-1,Overripe,Tuned dense,Overripe,0.99954873
+856,-1,Overripe,Tuned dense,Overripe,0.99972767
+860,-1,Overripe,Tuned dense,Overripe,0.9981079
+872,-1,Overripe,Tuned dense,Overripe,0.99933404
+892,-1,Overripe,Tuned dense,Overripe,0.9948986
+896,-1,Overripe,Tuned dense,Overripe,0.9995522
+897,-1,Overripe,Tuned dense,Overripe,0.9993957
+903,-1,Overripe,Tuned dense,Overripe,0.9972868
+905,-1,Overripe,Tuned dense,Overripe,0.93814886
+910,-1,Overripe,Tuned dense,Overripe,0.989641
+917,-1,Overripe,Tuned dense,Overripe,0.9981516
+922,-1,Overripe,Tuned dense,Overripe,0.99473166
+924,-1,Overripe,Tuned dense,Overripe,0.99801135
+926,-1,Overripe,Tuned dense,Overripe,0.99036294
+938,-1,Overripe,Tuned dense,Overripe,0.9890085
+940,-1,Overripe,Tuned dense,Overripe,0.86294967
+950,-1,Overripe,Tuned dense,Overripe,0.9643744
+960,-1,Overripe,Tuned dense,Overripe,0.88389975
+965,-1,Overripe,Tuned dense,Overripe,0.59081006
+966,-1,Overripe,Tuned dense,Overripe,0.9717875
+967,-1,Overripe,Tuned dense,Overripe,0.9065779
+983,-1,Overripe,Tuned dense,Overripe,0.74907714
+984,-1,Overripe,Tuned dense,Overripe,0.9399202
+990,-1,Overripe,Tuned dense,Overripe,0.8012893
+991,-1,Overripe,Tuned dense,Overripe,0.6480889
+997,-1,Overripe,Tuned dense,Overripe,0.927011
+1007,-1,Overripe,Tuned dense,Overripe,0.72725594
+1010,-1,Overripe,Tuned dense,Overripe,0.8867066
+1011,-1,Overripe,Tuned dense,Overripe,0.8403383
+1028,-1,Overripe,Tuned dense,Overripe,0.9757726
+1033,-1,Overripe,Tuned dense,Overripe,0.9001694
+1034,-1,Overripe,Tuned dense,Overripe,0.9495868
+1037,-1,Overripe,Tuned dense,Overripe,0.94159174
+1040,-1,Overripe,Tuned dense,Overripe,0.9819879
+1044,-1,Overripe,Tuned dense,Overripe,0.9772909
+1045,-1,Overripe,Tuned dense,Overripe,0.9551269
+1048,-1,Overripe,Tuned dense,Overripe,0.8725802
+1049,-1,Overripe,Tuned dense,Overripe,0.99122614
+1052,-1,Overripe,Tuned dense,Overripe,0.97673595
+1054,-1,Overripe,Tuned dense,Overripe,0.9729945
+1063,-1,Overripe,Tuned dense,Overripe,0.9932075
+1065,-1,Overripe,Tuned dense,Overripe,0.9303065
+1067,-1,Overripe,Tuned dense,Overripe,0.9975889
+1068,-1,Overripe,Tuned dense,Overripe,0.9991948
+1073,-1,Overripe,Tuned dense,Overripe,0.9957326
+1083,-1,Overripe,Tuned dense,Overripe,0.9859443
+1086,-1,Overripe,Tuned dense,Overripe,0.9975321
+1089,-1,Overripe,Tuned dense,Overripe,0.99344844
+1096,-1,Overripe,Tuned dense,Unripe,0.6080476
+1100,-1,Overripe,Tuned dense,Overripe,0.99934775
+1104,-1,Overripe,Tuned dense,Overripe,0.9686252
+1107,-1,Overripe,Tuned dense,Overripe,0.9961145
+1109,-1,Overripe,Tuned dense,Overripe,0.83540654
+1114,-1,Overripe,Tuned dense,Overripe,0.99986875
+1122,-1,Overripe,Tuned dense,Overripe,0.9947213
+1123,-1,Overripe,Tuned dense,Overripe,0.99875534
+1126,-1,Overripe,Tuned dense,Overripe,0.9466067
+1129,-1,Overripe,Tuned dense,Overripe,0.99821776
+1132,-1,Overripe,Tuned dense,Overripe,0.9988104
+1133,-1,Overripe,Tuned dense,Overripe,0.9314832
+1137,-1,Overripe,Tuned dense,Overripe,0.8271716
+1140,-1,Overripe,Tuned dense,Overripe,0.9958033
+1150,-1,Overripe,Tuned dense,Overripe,0.9971687
+1153,-1,Overripe,Tuned dense,Overripe,0.948602
+1174,-1,Overripe,Tuned dense,Overripe,0.9984517
+1180,-1,Overripe,Tuned dense,Overripe,0.87394154
+1182,-1,Overripe,Tuned dense,Overripe,0.80601025
+1186,-1,Overripe,Tuned dense,Overripe,0.6408676
+1187,-1,Overripe,Tuned dense,Overripe,0.8931932
+1189,-1,Overripe,Tuned dense,Overripe,0.87375766
+1192,-1,Overripe,Tuned dense,Overripe,0.96727383
+1194,-1,Overripe,Tuned dense,Overripe,0.9799871
+1198,-1,Overripe,Tuned dense,Overripe,0.58948284
+1200,-1,Overripe,Tuned dense,Overripe,0.9590329
+1206,-1,Overripe,Tuned dense,Overripe,0.9966659
+1211,-1,Overripe,Tuned dense,Overripe,0.99397224
+1220,-1,Overripe,Tuned dense,Overripe,0.99941266
+1221,-1,Overripe,Tuned dense,Overripe,0.9506235
