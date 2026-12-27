@@ -52,12 +52,23 @@ class ProjectTests(unittest.TestCase):
     def test_story(self):
         app = AppTest.from_file(str(APP), default_timeout=30).run()
         self.assertFalse(app.exception)
+        self.assertEqual(app.session_state.story, "Home")
+        self.assertFalse(app.file_uploader)
+        for asset in ("harvest", "63", "510", "1171"):
+            with Image.open(ROOT / "static" / f"{asset}.webp") as image:
+                image.verify()
+        # Browser navigation sets this key through the cover component.
+        app.session_state.story = "Problem"
+        app.run()
+        self.assertIn("inspect first", app.title[0].value)
         for page, key, options in [("Data", "grade", LABELS),
                                    ("Models", "model", ["Logistic", "Initial dense", "Colour logistic", "Tuned dense"]),
                                    ("Diagnosis", "stage", ["Initial", "Tuned"]),
                                    ("Insights", "clusters", [2, 3, 4]),
-                                   ("Recommendation", "demo", LABELS)]:
-            app.segmented_control(key="story").set_value(page).run()
+                                   ("Recommendation", "demo", LABELS),
+                                   ("Try a photo", "demo", LABELS)]:
+            app.session_state.story = page
+            app.run()
             self.assertFalse(app.exception)
             for opt in options:
                 app.segmented_control(key=key).set_value(opt).run()

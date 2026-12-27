@@ -1,6 +1,12 @@
 [browser]
 gatherUsageStats = false
 
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "auto"
+
 [theme]
 base = "light"
 headingFont = "serif"
@@ -10,7 +16,7 @@ metricValueFontSize = "1.85rem"
 baseRadius = "large"
 buttonRadius = "full"
 showWidgetBorder = true
-paddingTop = "2.5rem"
+paddingTop = "0"
 paddingBottom = "3rem"
 primaryColor = "#006753"
 backgroundColor = "#FBFAF5"

@@ -11,7 +11,11 @@ Open the SunwayOilPalmers folder in PyCharm. Select the interpreter at `.venv\Sc
 .\.venv\Scripts\python.exe main.py
 ```
 
-Open the local URL shown by Streamlit (usually http://127.0.0.1:8501). Stop with Ctrl+C. The app loads the saved network, tables and images from `results/`. There is no training or Kaggle connection during the demo. Select **Recommendation** to try a JPEG or PNG. Uploads are processed in memory. The prediction is a research demonstration. Unrelated images can receive high scores.
+Open the local URL shown by Streamlit (usually http://127.0.0.1:8501). Stop with Ctrl+C. On **Home**, choose **Explore the study** for the six assessment sections, **Explore the data** for the photo gallery, or **Try a photo** to grade a JPEG or PNG. The classifier also appears in **Recommendation**. Select the palm logo to return home. On small screens, use the menu beside **Try a photo**.
+
+The app loads the saved network, tables and images from `results/`. There is no training or Kaggle connection during the demo. Uploads are processed in memory. The prediction is a research demonstration. Unrelated images can receive high scores.
+
+The cover image is AI-generated and excluded from the modelling data. The three labelled examples below it are Kaggle development photos 63, 510 and 1171. The four WebP files live under `static/` and Streamlit serves them locally. Launch from the project root so Streamlit reads `.streamlit/config.toml`.
 
 ## On a different computer
 
@@ -55,4 +59,4 @@ After removing 158 exact duplicates, 1,222 usable photos remained. Of 245 held-o
 
 The project archive contains the executed report, code, saved model, sample images and results. The raw Kaggle ZIP, cache, R installation, Python environment and IDE settings stay local. The Kaggle metadata returned an unknown licence. Confirm permission to redistribute the sample images and embedded figures before public hosting. The app has been tested locally. No public deployment has been created.
 
-For an approved Streamlit host use `Group6_SunwayOilPalmers_FinalProjectApp.py` as the entry point, Python 3.12, `requirements.txt`, `palm.py`, `.streamlit/config.toml` and the complete `results/` tree. The hosted app does not need R. Check the live link, try all six sections and confirm predictions before using it for an assessment. Review the work against course rules on assistance and attribution.
+For an approved Streamlit host use `Group6_SunwayOilPalmers_FinalProjectApp.py` as the entry point, Python 3.12, `requirements.txt`, `palm.py`, `front.py`, `.streamlit/config.toml` and the complete `results/` and `static/` folders. The hosted app does not need R. Check the live link, try all six sections and confirm predictions before using it for an assessment. Review the work against course rules on assistance and attribution.
